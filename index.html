@@ -356,6 +356,7 @@ h1 {
   border: 1px solid var(--line);
   border-radius: var(--radius);
   padding: 20px 18px;
+  scroll-margin-top: 74px;
 }
 .section-head {
   display: flex;
@@ -698,6 +699,192 @@ h1 {
 @media (max-width: 480px) {
   .coach-section .section-head { flex-direction: column; gap: 2px; }
 }
+
+/* 회원가입 · 이용권 신청 */
+.btn-gold {
+  background: linear-gradient(135deg, var(--gold) 0%, var(--gold-strong) 100%);
+  color: var(--accent-ink);
+}
+.nav-links a.nav-signup { color: var(--gold); }
+.nav-links a.nav-signup:hover, .nav-links a.nav-signup:active { color: var(--ink); }
+.signup-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 16px;
+  padding: 15px 16px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, rgba(230, 194, 122, 0.20) 0%, rgba(207, 159, 74, 0.08) 55%, rgba(48, 50, 59, 0.92) 100%);
+  border: 1px solid rgba(230, 194, 122, 0.48);
+  text-decoration: none;
+  color: var(--ink);
+  transition: border-color 0.12s ease, transform 0.12s ease;
+}
+.signup-cta:hover, .signup-cta:active { border-color: var(--gold); transform: translateY(-1px); }
+.signup-cta-text { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.signup-cta-label { font-size: 15.5px; font-weight: 800; letter-spacing: -0.01em; }
+.signup-cta-label .gold { color: var(--gold); }
+.signup-cta-sub { font-size: 12.5px; color: var(--muted); }
+.signup-cta-arrow {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--gold) 0%, var(--gold-strong) 100%);
+  color: var(--accent-ink);
+  font-size: 18px;
+  font-weight: 800;
+}
+.signup-section {
+  background: linear-gradient(165deg, #34333b 0%, #2d2e36 100%);
+  border-color: rgba(230, 194, 122, 0.34);
+}
+.signup-info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+  background: var(--surface-2);
+  border: 1px solid var(--gold-soft);
+  border-radius: 12px;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+}
+.signup-info p { margin: 0; flex: 1 1 220px; font-size: 13px; color: var(--muted); }
+.signup-pill {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: var(--accent-ink);
+  background: linear-gradient(135deg, var(--gold) 0%, var(--gold-strong) 100%);
+  padding: 3px 9px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+.field label .req {
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 800;
+  margin-left: 4px;
+}
+.field label .opt {
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 700;
+  margin-left: 4px;
+}
+.field input::placeholder, .field textarea::placeholder { color: #9aa0ab; }
+.seg-group { display: flex; gap: 8px; flex-wrap: wrap; }
+.seg-opt { position: relative; flex: 1 1 0; min-width: 86px; margin: 0; }
+.seg-opt input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+}
+.seg-opt span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--surface-2);
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: border-color 0.12s ease;
+}
+.seg-opt input:checked + span {
+  background: linear-gradient(135deg, var(--gold) 0%, var(--gold-strong) 100%);
+  border-color: transparent;
+  color: var(--accent-ink);
+}
+.seg-opt input:focus-visible + span { outline: 2px solid var(--gold); outline-offset: 2px; }
+.consent-box {
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+.consent-box label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 0;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--ink);
+  cursor: pointer;
+}
+.consent-box input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  min-height: 20px;
+  margin: 1px 0 0;
+  padding: 0;
+  accent-color: var(--gold-strong);
+  flex-shrink: 0;
+}
+.consent-box label .req { color: var(--gold); font-size: 11px; font-weight: 800; margin-left: 4px; }
+.consent-detail {
+  margin: 8px 0 0 30px;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.signup-error {
+  display: none;
+  margin: 0;
+  padding: 11px 12px;
+  border-radius: 10px;
+  background: rgba(248, 113, 113, 0.14);
+  border: 1px solid rgba(248, 113, 113, 0.42);
+  color: #fecaca;
+  font-size: 13.5px;
+  font-weight: 600;
+}
+.signup-done {
+  display: none;
+  text-align: center;
+  padding: 26px 16px;
+  border-radius: 14px;
+  background: linear-gradient(160deg, rgba(230, 194, 122, 0.18) 0%, rgba(48, 50, 59, 0.92) 100%);
+  border: 1px solid rgba(230, 194, 122, 0.5);
+}
+.signup-done .done-icon { font-size: 34px; line-height: 1; margin-bottom: 10px; }
+.signup-done h3 { margin: 0 0 6px; font-size: 18px; font-weight: 800; }
+.signup-done p { margin: 0 0 14px; font-size: 13.5px; color: var(--muted); }
+.signup-done .done-summary {
+  margin: 0 auto 16px;
+  max-width: 460px;
+  text-align: left;
+  background: var(--surface-2);
+  border: 1px solid var(--gold-soft);
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-size: 13px;
+  color: var(--ink);
+  display: grid;
+  gap: 4px;
+}
+.signup-done .done-summary .sum-row { display: flex; gap: 8px; flex-wrap: wrap; }
+.signup-done .done-summary .sum-k { color: var(--muted); min-width: 72px; font-weight: 700; }
+.signup-done .cta-row { justify-content: center; margin-bottom: 0; }
+@media (max-width: 480px) {
+  .signup-section .section-head { flex-direction: column; gap: 2px; }
+  .signup-done .cta-row .btn { flex: 1 1 100%; }
+}
 </style>
 </head>
 <body>
@@ -711,6 +898,7 @@ h1 {
     <div class="nav-links">
       <a href="#programs">프로그램</a>
       <a href="#pricing">이용권</a>
+      <a href="#signup" class="nav-signup">회원가입</a>
       <a href="#coaching">코칭·상담</a>
       <a href="#notices">공지·FAQ</a>
       <a href="#apply">수강·이용 신청</a>
@@ -743,6 +931,7 @@ h1 {
     </div>
     <div class="cta-row">
       <a class="btn btn-primary" href="#apply">수강 · 이용 상담 신청</a>
+      <a class="btn btn-gold" href="#signup">회원가입 · 이용권 신청</a>
       <a class="btn btn-ghost" href="tel:0414250455">전화 문의 · 041-425-0455</a>
       <a class="btn btn-ghost" href="#location">오시는 길 보기</a>
     </div>
@@ -750,6 +939,15 @@ h1 {
       <img src="exterior.png" alt="솔랩 스터디카페(SOLLAB) 매장 외관 — 충청남도 아산시 충무로20번길 22">
     </div>
   </header>
+
+  <!-- 빠른 회원가입 배너 -->
+  <a class="signup-cta" href="#signup" aria-label="회원가입 · 이용권 신청 바로가기">
+    <span class="signup-cta-text">
+      <span class="signup-cta-label"><span class="gold">회원가입</span> · 이용권 신청</span>
+      <span class="signup-cta-sub">비밀번호 없이 이름·휴대폰 번호만으로 간편 회원 등록 →</span>
+    </span>
+    <span class="signup-cta-arrow" aria-hidden="true">→</span>
+  </a>
 
   <!-- Quick Icons (PEEC style) -->
   <div class="quick-grid" aria-label="빠른 메뉴">
@@ -1049,6 +1247,7 @@ h1 {
     <p class="coach-note">* 온라인 무한대와 심리상담(곁에잇다)은 별도 안내드립니다. 자율학습(독서실)은 스터디카페 이용권 8종이 그대로 적용됩니다.</p>
     <div class="coach-actions">
       <a class="btn btn-primary" href="#apply" onclick="preselectProgram('선생님 방문 1회 + 코칭 1회 (20,000원)')">코칭·상담 신청하기</a>
+      <a class="btn btn-gold" href="#signup" onclick="preselectSignupProgram('선생님 방문 1회 + 코칭 1회 (20,000원)')">회원가입 · 이용권 신청</a>
       <a class="btn btn-ghost" href="tel:0414250455">전화 문의 · 041-425-0455</a>
     </div>
   </section>
@@ -1176,6 +1375,104 @@ h1 {
     <div id="saved-list" class="saved-list"></div>
   </section>
 
+  <!-- 회원가입 · 이용권 신청 (간편 회원등록) -->
+  <section class="section signup-section" id="signup">
+    <div class="section-head">
+      <h2 class="section-title">회원가입 · 이용권 신청</h2>
+      <span class="section-sub">비밀번호 없는 간편 회원등록</span>
+    </div>
+    <div class="signup-info">
+      <span class="signup-pill">간편 회원등록</span>
+      <p>이름과 휴대폰 번호만 입력하면 접수됩니다. 비밀번호는 받지 않으며, 접수 후 원장님이 확인 연락을 드립니다.</p>
+    </div>
+    <form id="signup-form" class="form-grid" novalidate onsubmit="submitSignup(event)">
+      <div class="form-grid form-grid-2">
+        <div class="field">
+          <label for="s-name">이름 <span class="req">필수</span></label>
+          <input id="s-name" name="이름" type="text" placeholder="예: 홍길동" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="s-phone">휴대폰 번호 <span class="req">필수</span></label>
+          <input id="s-phone" name="휴대폰" type="tel" inputmode="numeric" placeholder="010-0000-0000" maxlength="13" autocomplete="tel" required>
+        </div>
+      </div>
+      <div class="field">
+        <label id="s-member-label">회원 구분 <span class="req">필수</span></label>
+        <div class="seg-group" role="radiogroup" aria-labelledby="s-member-label">
+          <label class="seg-opt"><input type="radio" name="s-member" value="성인" required><span>성인</span></label>
+          <label class="seg-opt"><input type="radio" name="s-member" value="학생"><span>학생</span></label>
+          <label class="seg-opt"><input type="radio" name="s-member" value="학부모"><span>학부모</span></label>
+        </div>
+      </div>
+      <div class="form-grid form-grid-2">
+        <div class="field">
+          <label for="s-email">이메일 <span class="opt">선택</span></label>
+          <input id="s-email" name="이메일" type="email" placeholder="예: name@example.com" autocomplete="email">
+        </div>
+        <div class="field">
+          <label for="s-program">희망 이용권 · 프로그램 <span class="opt">선택</span></label>
+          <select id="s-program" name="희망 프로그램">
+            <option value="">선택해 주세요 (상담 후 결정 가능)</option>
+            <optgroup label="스터디카페 이용권">
+              <option value="4주 자유석 (77,000원)">4주 자유석 (77,000원)</option>
+              <option value="4주 1인 지정석 (100,000원)">4주 1인 지정석 (100,000원)</option>
+              <option value="시간권 (첫 1시간 1,000원 · 추가 500원)">시간권 (첫 1시간 1,000원 · 추가 500원)</option>
+              <option value="당일 일일권 · 12시간 (6,000원)">당일 일일권 · 12시간 (6,000원)</option>
+              <option value="50시간 충전권 (35,000원)">50시간 충전권 (35,000원)</option>
+              <option value="100시간 충전권 (60,000원)">100시간 충전권 (60,000원)</option>
+            </optgroup>
+            <optgroup label="자율학습 · 코칭·상담">
+              <option value="자율학습 + 선생님 방문 1회 + 코칭 1회 (20,000원)">자율학습 + 선생님 방문 1회 + 코칭 1회 (20,000원)</option>
+              <option value="선생님 방문 1회 + 코칭 1회 (20,000원)">선생님 방문 1회 + 코칭 1회 (20,000원)</option>
+              <option value="온라인 영어회화 (1회 3,999원)">온라인 영어회화 (1회 3,999원)</option>
+              <option value="온라인 무한대 (별도 문의)">온라인 무한대 (별도 문의)</option>
+              <option value="진로·적성 코칭 — 서울대 앱티핏 (100,000원)">진로·적성 코칭 — 서울대 앱티핏 (100,000원)</option>
+              <option value="진로·적성 코칭 — 일반 (50,000원)">진로·적성 코칭 — 일반 (50,000원)</option>
+              <option value="심리상담 — 곁에잇다 (별도 안내)">심리상담 — 곁에잇다 (별도 안내)</option>
+            </optgroup>
+            <optgroup label="영어 프로그램">
+              <option value="대치영어 &amp; 수능영어 8,000단어">대치영어 &amp; 수능영어 8,000단어</option>
+              <option value="토킹스타 · 통번역사 프로그램">토킹스타 · 통번역사 프로그램</option>
+              <option value="성인 영어회화">성인 영어회화</option>
+              <option value="1:1 맞춤 영어 과외">1:1 맞춤 영어 과외</option>
+            </optgroup>
+            <optgroup label="기타">
+              <option value="아직 정하지 못했어요 (상담 후 결정)">아직 정하지 못했어요 (상담 후 결정)</option>
+            </optgroup>
+          </select>
+        </div>
+      </div>
+      <div class="consent-box">
+        <label for="s-consent">
+          <input id="s-consent" name="동의" type="checkbox" required>
+          <span>개인정보 수집·이용에 동의합니다. <span class="req">필수</span></span>
+        </label>
+        <p class="consent-detail">
+          · 수집 항목: 이름, 휴대폰 번호, 회원 구분, 이메일(선택), 희망 이용권·프로그램<br>
+          · 이용 목적: 회원 등록 및 이용권 안내·상담 연락<br>
+          · 보유 기간: 회원 등록 후 1년 (원하실 때 언제든 삭제 요청 가능)
+        </p>
+      </div>
+      <p id="signup-error" class="signup-error" role="alert"></p>
+      <div class="cta-row" style="margin-bottom:0;">
+        <button class="btn btn-gold" type="submit">회원 등록 신청하기</button>
+        <a class="btn btn-ghost" href="tel:0414250455">전화로 문의</a>
+      </div>
+      <p class="form-note">* 비밀번호는 받지 않는 번호 기반 간편 회원등록입니다. 신청 내용은 원장님 확인 후 이용권 등록에 사용됩니다.</p>
+    </form>
+
+    <div id="signup-done" class="signup-done" role="status" aria-live="polite">
+      <div class="done-icon" aria-hidden="true">✅</div>
+      <h3>회원 등록 신청이 접수되었습니다.</h3>
+      <p>문자 보내기 버튼으로 원장님께 바로 알릴 수도 있어요.</p>
+      <div id="signup-summary" class="done-summary"></div>
+      <div class="cta-row" style="margin-bottom:0;">
+        <a class="btn btn-gold" id="signup-sms" href="sms:0414250455">문자로 원장님께 알리기</a>
+        <button class="btn btn-ghost" type="button" onclick="resetSignup()">다른 회원 추가 등록</button>
+      </div>
+    </div>
+  </section>
+
   <!-- Location -->
   <section class="section" id="location">
     <div class="section-head">
@@ -1202,6 +1499,15 @@ h1 {
 </div>
 
 <script>
+/* ============================================================
+   회원가입 · 이용권 신청 접수 설정
+   - 아래 SIGNUP_SHEET_WEBHOOK_URL 에 Google Apps Script 웹 앱 URL을 붙여 넣으면
+     회원 등록 신청이 구글 시트에 한 줄씩 자동 저장됩니다.
+   - 비어 있어도 신청은 정상 접수됩니다(브라우저 임시 보관 + 문자 알림 버튼).
+   ============================================================ */
+var SIGNUP_SHEET_WEBHOOK_URL = '';
+var SIGNUP_SMS_NUMBER = '0414250455';
+
 var PROG_KEYS = ['cafe', 'coaching', 'aptifit', 'vocab', 'talking', 'adult', 'tutoring'];
 
 function showProg(key, btn) {
@@ -1235,6 +1541,188 @@ function preselectProgram(val) {
   var sel = document.getElementById('f-prog');
   if (sel) sel.value = val;
 }
+
+function preselectSignupProgram(val) {
+  var sel = document.getElementById('s-program');
+  if (!sel) return;
+  for (var i = 0; i < sel.options.length; i++) {
+    if (sel.options[i].value === val) { sel.selectedIndex = i; return; }
+  }
+}
+
+/* ---------- 회원가입 · 이용권 신청 ---------- */
+function escapeHtml(s) {
+  return String(s == null ? '' : s)
+    .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+}
+
+function formatPhone(raw) {
+  var d = String(raw || '').replace(/[^0-9]/g, '').slice(0, 11);
+  if (d.length < 4) return d;
+  var head = d.slice(0, 3);
+  if (/^01[016789]$/.test(head)) {
+    if (d.length <= 7) return head + '-' + d.slice(3);
+    if (head === '010') {
+      return head + '-' + d.slice(3, 7) + (d.length > 7 ? '-' + d.slice(7) : '');
+    }
+    if (d.length <= 10) return head + '-' + d.slice(3, 6) + (d.length > 6 ? '-' + d.slice(6) : '');
+    return head + '-' + d.slice(3, 7) + '-' + d.slice(7);
+  }
+  return d;
+}
+
+function nowStamp() {
+  var d = new Date();
+  function p(n) { return String(n).padStart(2, '0'); }
+  return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate()) + ' ' + p(d.getHours()) + ':' + p(d.getMinutes()) + ':' + p(d.getSeconds());
+}
+
+function readSignup() {
+  var memberEl = document.querySelector('input[name="s-member"]:checked');
+  var programEl = document.getElementById('s-program');
+  return {
+    name: document.getElementById('s-name').value.trim(),
+    phone: document.getElementById('s-phone').value.trim(),
+    phoneDigits: document.getElementById('s-phone').value.replace(/[^0-9]/g, ''),
+    member: memberEl ? memberEl.value : '',
+    email: document.getElementById('s-email').value.trim(),
+    program: programEl && programEl.value ? programEl.value : '미선택 (상담 후 결정)',
+    consent: document.getElementById('s-consent').checked
+  };
+}
+
+function signupError(msg, el) {
+  var box = document.getElementById('signup-error');
+  if (!msg) { box.style.display = 'none'; box.textContent = ''; return; }
+  box.textContent = msg;
+  box.style.display = 'block';
+  if (el && el.focus) el.focus();
+}
+
+function validateSignup(v) {
+  if (!v.name) return { msg: '이름을 입력해 주세요.', el: document.getElementById('s-name') };
+  if (!v.phoneDigits) return { msg: '휴대폰 번호를 입력해 주세요.', el: document.getElementById('s-phone') };
+  if (!/^01[016789][0-9]{7,8}$/.test(v.phoneDigits)) {
+    return { msg: '휴대폰 번호를 정확히 입력해 주세요. (예: 010-1234-5678)', el: document.getElementById('s-phone') };
+  }
+  if (!v.member) return { msg: '회원 구분(성인 / 학생 / 학부모)을 선택해 주세요.', el: document.querySelector('input[name="s-member"]') };
+  if (v.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.email)) {
+    return { msg: '이메일 형식을 확인해 주세요. (예: name@example.com)', el: document.getElementById('s-email') };
+  }
+  if (!v.consent) return { msg: '개인정보 수집·이용 동의에 체크해 주세요.', el: document.getElementById('s-consent') };
+  return null;
+}
+
+function saveSignupLocal(record) {
+  try {
+    var count = parseInt(localStorage.getItem('sollab_signup_count') || '0', 10) + 1;
+    localStorage.setItem('sollab_signup_count', String(count));
+    localStorage.setItem('sollab_signup_' + count, JSON.stringify(record));
+  } catch (err) {
+    /* 저장 공간이 막혀 있어도 접수 흐름은 계속 진행합니다. */
+  }
+}
+
+function sendSignupToSheet(record) {
+  var url = (typeof SIGNUP_SHEET_WEBHOOK_URL === 'string') ? SIGNUP_SHEET_WEBHOOK_URL.trim() : '';
+  if (!url) return;
+  var payload = {
+    '접수일시': record.at,
+    '이름': record.name,
+    '휴대폰': record.phone,
+    '회원구분': record.member,
+    '이메일': record.email,
+    '희망 프로그램': record.program,
+    '상태': '신규 접수'
+  };
+  try {
+    fetch(url, {
+      method: 'POST',
+      mode: 'no-cors',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify(payload),
+      keepalive: true
+    }).catch(function () { /* no-cors 응답은 읽을 수 없습니다. 전송만 시도합니다. */ });
+  } catch (err) {
+    /* 네트워크가 막혀 있어도 로컬 보관과 완료 안내는 유지합니다. */
+  }
+}
+
+function buildSignupSmsBody(record) {
+  return '[솔랩 회원가입] 이름: ' + record.name +
+    ' / 휴대폰: ' + record.phone +
+    ' / 구분: ' + record.member +
+    (record.email ? ' / 이메일: ' + record.email : '') +
+    ' / 희망: ' + record.program;
+}
+
+function submitSignup(e) {
+  e.preventDefault();
+  var v = readSignup();
+  var problem = validateSignup(v);
+  if (problem) { signupError(problem.msg, problem.el); return; }
+  signupError('');
+
+  var record = {
+    at: nowStamp(),
+    name: v.name,
+    phone: formatPhone(v.phoneDigits),
+    member: v.member,
+    email: v.email,
+    program: v.program,
+    status: '신규 접수'
+  };
+  saveSignupLocal(record);
+  sendSignupToSheet(record);
+
+  document.getElementById('signup-summary').innerHTML =
+    '<div class="sum-row"><span class="sum-k">이름</span><span>' + escapeHtml(record.name) + '</span></div>' +
+    '<div class="sum-row"><span class="sum-k">휴대폰</span><span>' + escapeHtml(record.phone) + '</span></div>' +
+    '<div class="sum-row"><span class="sum-k">회원 구분</span><span>' + escapeHtml(record.member) + '</span></div>' +
+    (record.email ? '<div class="sum-row"><span class="sum-k">이메일</span><span>' + escapeHtml(record.email) + '</span></div>' : '') +
+    '<div class="sum-row"><span class="sum-k">희망</span><span>' + escapeHtml(record.program) + '</span></div>' +
+    '<div class="sum-row"><span class="sum-k">접수일시</span><span>' + escapeHtml(record.at) + '</span></div>';
+  document.getElementById('signup-sms').setAttribute(
+    'href', 'sms:' + SIGNUP_SMS_NUMBER + '?body=' + encodeURIComponent(buildSignupSmsBody(record))
+  );
+
+  document.getElementById('signup-form').style.display = 'none';
+  var done = document.getElementById('signup-done');
+  done.style.display = 'block';
+  if (done.scrollIntoView) done.scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+
+function resetSignup() {
+  var form = document.getElementById('signup-form');
+  form.reset();
+  signupError('');
+  document.getElementById('signup-done').style.display = 'none';
+  form.style.display = 'grid';
+  var nameEl = document.getElementById('s-name');
+  if (nameEl) nameEl.focus();
+}
+
+(function bindSignup() {
+  var phoneEl = document.getElementById('s-phone');
+  if (phoneEl) {
+    phoneEl.addEventListener('input', function () {
+      var formatted = formatPhone(phoneEl.value);
+      if (phoneEl.value !== formatted) phoneEl.value = formatted;
+    });
+  }
+  var formEl = document.getElementById('signup-form');
+  if (formEl) {
+    formEl.addEventListener('input', function () {
+      var box = document.getElementById('signup-error');
+      if (box && box.style.display === 'block') signupError('');
+    });
+    formEl.addEventListener('change', function () {
+      var box = document.getElementById('signup-error');
+      if (box && box.style.display === 'block') signupError('');
+    });
+  }
+})();
 
 function renderSaved() {
   var box = document.getElementById('saved-list');
