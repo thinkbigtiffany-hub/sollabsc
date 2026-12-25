@@ -1097,6 +1097,88 @@ h1 {
   .apt-carousel-live { animation: none; }
   .apt-carousel-dot::after { transition: none; }
 }
+
+/* APT MEMORY 3단어 3초 연상 퀴즈 영상 */
+.apt-reel {
+  position: relative;
+  margin: 4px 0 20px;
+  padding: 14px 12px 12px;
+  border-radius: 22px;
+  border: 1px solid var(--apt-line-soft);
+  background:
+    radial-gradient(120% 60% at 50% 0%, rgba(255, 46, 154, 0.16) 0%, rgba(255, 46, 154, 0) 60%),
+    #0b0b0f;
+}
+.apt-reel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+  padding: 0 2px;
+}
+.apt-reel-headtext { min-width: 0; }
+.apt-reel-title {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14.5px;
+  font-weight: 900;
+  color: #fff;
+}
+.apt-reel-play {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  padding-left: 2px;
+  border-radius: 50%;
+  background: #ff2e9a;
+  color: #16000c;
+  font-size: 9px;
+  line-height: 1;
+  box-shadow: 0 0 10px rgba(255, 46, 154, 0.8);
+}
+.apt-reel-hint { margin: 3px 0 0; font-size: 11.5px; font-weight: 700; color: #ff6cbb; }
+.apt-reel-badge {
+  flex: 0 0 auto;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #ff2e9a;
+  color: #16000c;
+  font-size: 11.5px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+.apt-reel-frame {
+  max-width: 320px;
+  margin: 0 auto;
+  border-radius: 26px;
+  overflow: hidden;
+  background: #050507;
+  box-shadow: 0 0 0 1px rgba(255, 46, 154, 0.28), 0 18px 44px rgba(0, 0, 0, 0.55), 0 0 28px rgba(255, 46, 154, 0.16);
+}
+.apt-reel-frame video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 9 / 16;
+  background: #050507;
+  object-fit: cover;
+}
+.apt-reel-frame video:focus-visible { outline: 2px solid #ff2e9a; outline-offset: -4px; }
+.apt-reel-cap {
+  margin: 10px 0 0;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.72);
+}
+.apt-reel-cap b { color: #ff6cbb; }
 .apt-subhead {
   display: flex;
   align-items: center;
@@ -1662,6 +1744,24 @@ h1 {
         <button class="apt-carousel-arrow" id="apt-carousel-next" type="button" aria-label="다음 단어 카드" aria-controls="apt-carousel-track">›</button>
       </div>
       <p class="apt-carousel-counter"><b id="apt-carousel-counter-now">01</b> / 06 · <span lang="en" id="apt-carousel-counter-word">roof</span></p>
+    </div>
+
+    <!-- APT MEMORY 3단어 3초 연상 퀴즈 영상 -->
+    <div class="apt-reel" id="apt-reel">
+      <div class="apt-reel-head">
+        <div class="apt-reel-headtext">
+          <h3 class="apt-reel-title"><span class="apt-reel-play" aria-hidden="true">▶</span>3단어 3초 연상 퀴즈 영상</h3>
+          <p class="apt-reel-hint">roof · hide · connect · 31초 · 소리를 켜고 보세요</p>
+        </div>
+        <span class="apt-reel-badge">릴스</span>
+      </div>
+      <div class="apt-reel-frame">
+        <video controls playsinline preload="metadata" width="1080" height="1920" poster="assets/videos/apt-3words-poster.jpg" aria-label="APT MEMORY 3단어 3초 연상 퀴즈 릴스 — roof, hide, connect">
+          <source src="assets/videos/apt-3words-reel.mp4" type="video/mp4">
+          <a href="assets/videos/apt-3words-reel.mp4">영상 내려받기 (mp4)</a>
+        </video>
+      </div>
+      <p class="apt-reel-cap">3초 안에 뜻을 맞혀보고, 이어지는 <b>연상 카드</b>로 외워요.</p>
     </div>
 
     <h3 class="apt-subhead">무료 미리보기 단어 카드 · 스펠링 퀴즈</h3>
