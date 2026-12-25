@@ -937,6 +937,177 @@ h1 {
 .apt-lead { margin: 0 0 14px; font-size: 13.5px; color: rgba(255, 255, 255, 0.74); }
 .apt-lead strong { color: #fff; }
 
+/* APT MEMORY 쇼츠 카드 자동 캐러셀 */
+.apt-carousel {
+  position: relative;
+  margin: 4px 0 20px;
+  padding: 14px 12px 12px;
+  border-radius: 22px;
+  border: 1px solid var(--apt-line-soft);
+  background:
+    radial-gradient(120% 60% at 50% 0%, rgba(255, 46, 154, 0.16) 0%, rgba(255, 46, 154, 0) 60%),
+    #0b0b0f;
+}
+.apt-carousel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+  padding: 0 2px;
+}
+.apt-carousel-headtext { min-width: 0; }
+.apt-carousel-title {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14.5px;
+  font-weight: 900;
+  color: #fff;
+}
+.apt-carousel-live {
+  flex: 0 0 auto;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ff2e9a;
+  box-shadow: 0 0 10px rgba(255, 46, 154, 0.9);
+  animation: aptLivePulse 1.6s ease-in-out infinite;
+}
+.apt-carousel.paused .apt-carousel-live { animation: none; opacity: 0.45; box-shadow: none; }
+@keyframes aptLivePulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.4; transform: scale(0.8); } }
+.apt-carousel-hint { margin: 3px 0 0; font-size: 11.5px; font-weight: 700; color: #ff6cbb; }
+.apt-carousel-toggle {
+  flex: 0 0 auto;
+  min-height: 34px;
+  padding: 6px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--apt-line-soft);
+  background: #17171d;
+  color: #fff;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.apt-carousel-toggle:hover, .apt-carousel-toggle:focus-visible { border-color: #ff2e9a; outline: none; }
+.apt-carousel-toggle:focus-visible { box-shadow: 0 0 0 2px rgba(255, 46, 154, 0.55); }
+.apt-carousel-viewport {
+  max-width: 320px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 26px;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: grab;
+}
+.apt-carousel-viewport:focus-visible { outline: 2px solid #ff2e9a; outline-offset: 4px; }
+.apt-carousel-viewport.dragging { cursor: grabbing; }
+.apt-carousel-track {
+  display: flex;
+  will-change: transform;
+  transition: transform 0.55s cubic-bezier(0.22, 0.8, 0.26, 1);
+}
+.apt-carousel-track.no-anim { transition: none; }
+.apt-slide {
+  flex: 0 0 100%;
+  margin: 0;
+  padding: 0 3px;
+  box-sizing: border-box;
+}
+.apt-slide img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 9 / 16;
+  border-radius: 22px;
+  background: #050507;
+  box-shadow: 0 0 0 1px rgba(255, 46, 154, 0.28), 0 18px 44px rgba(0, 0, 0, 0.55), 0 0 28px rgba(255, 46, 154, 0.16);
+  pointer-events: none;
+  -webkit-user-drag: none;
+}
+.apt-carousel-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+.apt-carousel-arrow {
+  flex: 0 0 auto;
+  width: 42px;
+  height: 42px;
+  padding: 0 0 3px;
+  border-radius: 50%;
+  border: 1px solid var(--apt-line);
+  background: #17171d;
+  color: #ff2e9a;
+  font-family: inherit;
+  font-size: 24px;
+  font-weight: 900;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.apt-carousel-arrow:hover { border-color: #ff2e9a; background: rgba(255, 46, 154, 0.16); }
+.apt-carousel-arrow:active { transform: scale(0.96); }
+.apt-carousel-arrow:focus-visible { outline: 2px solid #ff2e9a; outline-offset: 2px; }
+.apt-carousel-dots { display: flex; align-items: center; gap: 0; }
+.apt-carousel-dot {
+  position: relative;
+  width: 22px;
+  height: 26px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+.apt-carousel-dot::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.3);
+  transition: width 0.25s ease, background 0.25s ease;
+}
+.apt-carousel-dot:hover::after { background: rgba(255, 255, 255, 0.6); }
+.apt-carousel-dot.active::after { width: 22px; background: #ff2e9a; box-shadow: 0 0 10px rgba(255, 46, 154, 0.7); }
+.apt-carousel-dot:focus-visible { outline: 2px solid #ff2e9a; outline-offset: -4px; border-radius: 999px; }
+.apt-carousel-counter {
+  margin: 8px 0 0;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: rgba(255, 255, 255, 0.72);
+}
+.apt-carousel-counter b { color: #ff2e9a; }
+.apt-carousel-counter span[lang="en"] { margin-left: 2px; color: #fff; font-size: 13px; letter-spacing: 0; }
+@media (prefers-reduced-motion: reduce) {
+  .apt-carousel-track { transition: none; }
+  .apt-carousel-live { animation: none; }
+  .apt-carousel-dot::after { transition: none; }
+}
+.apt-subhead {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0 10px;
+  font-size: 14.5px;
+  font-weight: 900;
+  color: #fff;
+}
+.apt-subhead::before { content: ''; width: 4px; height: 15px; border-radius: 999px; background: #ff2e9a; }
+
 /* 카드 + 스펠링 보조 */
 .apt-stage-wrap { display: flex; flex-direction: column; align-items: center; gap: 12px; }
 .apt-stage { width: 100%; display: flex; justify-content: center; scroll-margin-top: 72px; }
@@ -1453,6 +1624,47 @@ h1 {
       <span class="apt-tagline">기억을 디자인하다 · by SOLLAB</span>
     </div>
     <p class="apt-lead">쇼츠로 만나는 영단어 <strong>APT MEMORY</strong>를 카드로 볼 수 있게 준비하고 있습니다. 지금은 첫 번째 단어만 무료 미리보기로 열려 있고, 나머지 9개는 결제 연동이 끝나는 대로 열립니다.</p>
+
+    <!-- APT MEMORY 쇼츠 카드 자동 캐러셀 -->
+    <div class="apt-carousel" id="apt-carousel" role="region" aria-roledescription="carousel" aria-label="APT MEMORY 영단어 쇼츠 카드 자동 슬라이드">
+      <div class="apt-carousel-head">
+        <div class="apt-carousel-headtext">
+          <h3 class="apt-carousel-title"><span class="apt-carousel-live" aria-hidden="true"></span>APT MEMORY 쇼츠 카드</h3>
+          <p class="apt-carousel-hint" id="apt-carousel-hint">자동 재생 중 · 4초마다 넘어갑니다</p>
+        </div>
+        <button class="apt-carousel-toggle" id="apt-carousel-toggle" type="button" aria-pressed="false" aria-label="자동 넘김 일시정지">⏸ 일시정지</button>
+      </div>
+      <div class="apt-carousel-viewport" id="apt-carousel-viewport" tabindex="0" aria-label="영단어 카드 슬라이드 — 좌우 버튼, 아래 점, 터치로 넘길 수 있습니다">
+        <div class="apt-carousel-track" id="apt-carousel-track">
+          <figure class="apt-slide" data-word="roof">
+            <img src="assets/apt-cards/roof-card.webp" width="640" height="1138" draggable="false" decoding="async" alt="roof 단어 카드 — /ruːf/, 루돌프에서 '돌'을 빼면 바로 지붕, roof! 뜻: 지붕 · 옥상">
+          </figure>
+          <figure class="apt-slide" data-word="hide">
+            <img src="assets/apt-cards/hide-card.webp" width="640" height="1138" draggable="false" decoding="async" alt="hide 단어 카드 — /haɪd/, 하이! 하고 인사하곤 드르륵~ 커튼 뒤에 숨기다 hide! 뜻: 숨기다 · 숨다">
+          </figure>
+          <figure class="apt-slide" data-word="connect">
+            <img src="assets/apt-cards/connect-card.webp" width="640" height="1138" draggable="false" decoding="async" alt="connect 단어 카드 — /kəˈnekt/, 커다란 넥타이로 현대 트럭을 연결하다 connect! 뜻: 연결하다 · 이어 주다">
+          </figure>
+          <figure class="apt-slide" data-word="army">
+            <img src="assets/apt-cards/army-card.webp" width="640" height="1138" draggable="false" decoding="async" alt="army 단어 카드 — /ˈɑːrmi/, 팔(arm)이 두툼한 사람들이 모이면 군대 army! 뜻: 군대 · 군인들">
+          </figure>
+          <figure class="apt-slide" data-word="asset">
+            <img src="assets/apt-cards/asset-card.webp" width="640" height="1138" draggable="false" decoding="async" alt="asset 단어 카드 — /ˈæset/, 세 쌍둥이(애 셋) = 자산. 뜻: 자산 · 재산">
+          </figure>
+          <figure class="apt-slide" data-word="popular">
+            <img src="assets/apt-cards/popular-card.webp" width="640" height="1138" draggable="false" decoding="async" alt="popular 단어 카드 — /ˈpɑːpjələr/, 팝 가수가 옷을 풀러 가며 노래하니 인기 짱! 뜻: 인기 있는 · 대중적인">
+          </figure>
+        </div>
+      </div>
+      <div class="apt-carousel-controls">
+        <button class="apt-carousel-arrow" id="apt-carousel-prev" type="button" aria-label="이전 단어 카드" aria-controls="apt-carousel-track">‹</button>
+        <div class="apt-carousel-dots" id="apt-carousel-dots" role="group" aria-label="슬라이드 선택"></div>
+        <button class="apt-carousel-arrow" id="apt-carousel-next" type="button" aria-label="다음 단어 카드" aria-controls="apt-carousel-track">›</button>
+      </div>
+      <p class="apt-carousel-counter"><b id="apt-carousel-counter-now">01</b> / 06 · <span lang="en" id="apt-carousel-counter-word">roof</span></p>
+    </div>
+
+    <h3 class="apt-subhead">무료 미리보기 단어 카드 · 스펠링 퀴즈</h3>
 
     <!-- 단어 카드 + 스펠링 보조 -->
     <div class="apt-stage-wrap">
@@ -2199,6 +2411,268 @@ function checkAptSpell(e) {
       if (fb) { fb.className = 'apt-quiz-feedback'; fb.textContent = ''; }
     });
   }
+})();
+
+/* ---------- APT MEMORY 쇼츠 카드 자동 캐러셀 ---------- */
+(function initAptCarousel() {
+  var root = document.getElementById('apt-carousel');
+  if (!root) return;
+  var viewport = document.getElementById('apt-carousel-viewport');
+  var track = document.getElementById('apt-carousel-track');
+  var dotsBox = document.getElementById('apt-carousel-dots');
+  var prevBtn = document.getElementById('apt-carousel-prev');
+  var nextBtn = document.getElementById('apt-carousel-next');
+  var counterNow = document.getElementById('apt-carousel-counter-now');
+  var counterWord = document.getElementById('apt-carousel-counter-word');
+  var hint = document.getElementById('apt-carousel-hint');
+  var toggleBtn = document.getElementById('apt-carousel-toggle');
+  if (!viewport || !track) return;
+
+  var realSlides = Array.prototype.slice.call(track.querySelectorAll('.apt-slide'));
+  var N = realSlides.length;
+  if (N < 2) return;
+
+  var AUTOPLAY_MS = 4000;
+  var reduced = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  var autoOn = !reduced;
+  var hover = false, focusIn = false, dragging = false, inView = true;
+  var pos = 1; /* 1..N = 실제 슬라이드, 0 / N+1 = 복제 */
+  var timer = null;
+
+  /* 무한 루프: 마지막 복제를 맨 앞에, 첫 복제를 맨 뒤에 둔다 */
+  var firstClone = realSlides[0].cloneNode(true);
+  var lastClone = realSlides[N - 1].cloneNode(true);
+  [firstClone, lastClone].forEach(function (c) {
+    c.setAttribute('data-clone', 'true');
+    c.setAttribute('aria-hidden', 'true');
+    var img = c.querySelector('img');
+    if (img) img.alt = '';
+  });
+  track.insertBefore(lastClone, realSlides[0]);
+  track.appendChild(firstClone);
+  var allSlides = Array.prototype.slice.call(track.querySelectorAll('.apt-slide'));
+
+  function realIndex() { return ((pos - 1) % N + N) % N; }
+
+  function applyTransform(posVal, dx) {
+    track.style.transform = 'translate3d(calc(' + (-posVal * 100) + '% + ' + (dx || 0) + 'px), 0, 0)';
+  }
+
+  function jumpTo(p) {
+    pos = p;
+    track.classList.add('no-anim');
+    applyTransform(pos, 0);
+    void track.offsetWidth;
+    track.classList.remove('no-anim');
+    updateUI();
+  }
+
+  function animateTo(p) {
+    pos = p;
+    track.classList.remove('no-anim');
+    applyTransform(pos, 0);
+    updateUI();
+  }
+
+  function normalizeEdge() {
+    if (pos === 0) jumpTo(N);
+    else if (pos === N + 1) jumpTo(1);
+  }
+
+  function step(delta) {
+    normalizeEdge();
+    animateTo(pos + delta);
+    if (reduced) normalizeEdge();
+    schedule();
+  }
+
+  function goTo(realIdx) {
+    normalizeEdge();
+    if (realIdx === realIndex()) { schedule(); return; }
+    animateTo(realIdx + 1);
+    if (reduced) normalizeEdge();
+    schedule();
+  }
+
+  function updateUI() {
+    var idx = realIndex();
+    if (dotsBox) {
+      var dots = dotsBox.querySelectorAll('.apt-carousel-dot');
+      for (var i = 0; i < dots.length; i++) {
+        var on = i === idx;
+        dots[i].classList.toggle('active', on);
+        if (on) dots[i].setAttribute('aria-current', 'true');
+        else dots[i].removeAttribute('aria-current');
+      }
+    }
+    if (counterNow) counterNow.textContent = aptPadNo(idx + 1);
+    if (counterWord) counterWord.textContent = realSlides[idx].getAttribute('data-word') || '';
+    for (var k = 0; k < allSlides.length; k++) {
+      var r = ((k - 1) % N + N) % N;
+      allSlides[k].setAttribute('aria-hidden', r === idx ? 'false' : 'true');
+    }
+  }
+
+  function shouldRun() {
+    return autoOn && !reduced && !hover && !focusIn && !dragging && !document.hidden && inView;
+  }
+
+  function updateHint() {
+    var text;
+    if (reduced) text = '모션 최소화 설정 · 자동 넘김 꺼짐 (버튼으로 넘겨 보세요)';
+    else if (!autoOn) text = '일시 정지됨 · ▶ 재생을 누르면 다시 넘어갑니다';
+    else if (hover || focusIn || dragging) text = '일시 정지 중 · 벗어나면 이어서 넘어갑니다';
+    else if (document.hidden || !inView) text = '화면에 보이면 자동으로 넘어갑니다';
+    else text = '자동 재생 중 · ' + (AUTOPLAY_MS / 1000) + '초마다 넘어갑니다';
+    if (hint) hint.textContent = text;
+    root.classList.toggle('paused', !shouldRun());
+  }
+
+  function pauseNow() {
+    if (timer) { clearTimeout(timer); timer = null; }
+    updateHint();
+  }
+
+  function schedule() {
+    if (timer) { clearTimeout(timer); timer = null; }
+    updateHint();
+    if (!shouldRun()) return;
+    timer = setTimeout(function () {
+      timer = null;
+      if (!shouldRun()) { updateHint(); return; }
+      step(1);
+    }, AUTOPLAY_MS);
+  }
+
+  function updateToggle() {
+    if (!toggleBtn) return;
+    if (reduced) { toggleBtn.hidden = true; return; }
+    toggleBtn.textContent = autoOn ? '⏸ 일시정지' : '▶ 재생';
+    toggleBtn.setAttribute('aria-pressed', autoOn ? 'false' : 'true');
+    toggleBtn.setAttribute('aria-label', autoOn ? '자동 넘김 일시정지' : '자동 넘김 재생');
+  }
+
+  /* 점(indicator) 생성 */
+  if (dotsBox) {
+    realSlides.forEach(function (s, i) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'apt-carousel-dot' + (i === 0 ? ' active' : '');
+      b.setAttribute('aria-label', (i + 1) + ' / ' + N + ' — ' + (s.getAttribute('data-word') || '') + ' 카드 보기');
+      if (i === 0) b.setAttribute('aria-current', 'true');
+      b.addEventListener('click', function () { goTo(i); });
+      dotsBox.appendChild(b);
+    });
+  }
+
+  if (prevBtn) prevBtn.addEventListener('click', function () { step(-1); });
+  if (nextBtn) nextBtn.addEventListener('click', function () { step(1); });
+  if (toggleBtn) toggleBtn.addEventListener('click', function () {
+    autoOn = !autoOn;
+    updateToggle();
+    if (autoOn) schedule(); else pauseNow();
+  });
+
+  viewport.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); }
+    else if (e.key === 'ArrowRight') { e.preventDefault(); step(1); }
+  });
+
+  /* 마우스 호버 · 키보드 포커스: 잠시 멈춤, 벗어나면 재개 (터치 호버는 무시) */
+  root.addEventListener('pointerenter', function (e) {
+    if (e.pointerType !== 'mouse') return;
+    hover = true;
+    pauseNow();
+  });
+  root.addEventListener('pointerleave', function (e) {
+    if (e.pointerType !== 'mouse') return;
+    hover = false;
+    schedule();
+  });
+  root.addEventListener('focusin', function (e) {
+    if (toggleBtn && e.target === toggleBtn) return;
+    var kb = false;
+    try { kb = !!(e.target && e.target.matches && e.target.matches(':focus-visible')); } catch (err) { kb = false; }
+    if (!kb) return;
+    focusIn = true;
+    pauseNow();
+  });
+  root.addEventListener('focusout', function (e) {
+    if (e.relatedTarget && root.contains(e.relatedTarget)) return;
+    if (!focusIn) return;
+    focusIn = false;
+    schedule();
+  });
+
+  /* 터치 · 마우스 드래그 스와이프 */
+  var drag = null;
+  viewport.addEventListener('pointerdown', function (e) {
+    if (e.pointerType === 'mouse' && e.button !== 0) return;
+    if (drag) return;
+    drag = { id: e.pointerId, x: e.clientX, y: e.clientY, dx: 0, axis: null };
+    dragging = true;
+    viewport.classList.add('dragging');
+    track.classList.add('no-anim');
+    try { viewport.setPointerCapture(e.pointerId); } catch (err) {}
+    pauseNow();
+  });
+  viewport.addEventListener('pointermove', function (e) {
+    if (!drag || e.pointerId !== drag.id) return;
+    var x = e.clientX - drag.x;
+    var y = e.clientY - drag.y;
+    if (!drag.axis) {
+      if (Math.abs(x) < 8 && Math.abs(y) < 8) return;
+      drag.axis = Math.abs(x) >= Math.abs(y) ? 'x' : 'y';
+    }
+    if (drag.axis !== 'x') return;
+    drag.dx = x;
+    applyTransform(pos, x);
+    if (e.cancelable) e.preventDefault();
+  });
+  function finishDrag(e) {
+    if (!drag || (e && e.pointerId !== drag.id)) return;
+    var d = drag;
+    drag = null;
+    dragging = false;
+    viewport.classList.remove('dragging');
+    track.classList.remove('no-anim');
+    try { viewport.releasePointerCapture(d.id); } catch (err) {}
+    if (d.axis === 'x') {
+      var w = viewport.clientWidth || 320;
+      var threshold = Math.min(60, Math.max(36, w * 0.16));
+      normalizeEdge();
+      if (Math.abs(d.dx) > threshold) animateTo(pos + (d.dx < 0 ? 1 : -1));
+      else animateTo(pos);
+      if (reduced) normalizeEdge();
+    } else {
+      normalizeEdge();
+    }
+    schedule();
+  }
+  viewport.addEventListener('pointerup', finishDrag);
+  viewport.addEventListener('pointercancel', finishDrag);
+
+  /* 루프 끝(복제 슬라이드)에 도착하면 실제 슬라이드로 순간 이동 */
+  track.addEventListener('transitionend', function (e) {
+    if (e.target !== track || e.propertyName !== 'transform') return;
+    normalizeEdge();
+  });
+
+  /* 화면을 벗어났거나 탭이 숨겨지면 타이머 정지 */
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) pauseNow(); else schedule();
+  });
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (entries) {
+      inView = entries[0].isIntersecting;
+      if (inView) schedule(); else pauseNow();
+    }, { threshold: 0.2 }).observe(root);
+  }
+
+  /* 시작 */
+  jumpTo(1);
+  updateToggle();
+  schedule();
 })();
 
 function preselectProgram(val) {
