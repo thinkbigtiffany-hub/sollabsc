@@ -1,0 +1,337 @@
+<!doctype html>
+<!-- 초안(Draft): 2026-12-25 작성. 정식 판매·결제(PG 심사) 전에 법률 검토와 사업자 정보 확정을 거쳐 개정합니다. -->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>이용약관 (초안) · APT MEMORY 영단어 — 솔넷</title>
+<meta name="description" content="APT MEMORY 영단어 유료 판매 이용약관 초안. 디지털 콘텐츠, 결제 수단(네이버페이·카카오페이·토스페이), 청약철회 및 환불 규정을 담았습니다.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#26272e">
+<link rel="canonical" href="https://sollabsc.site/terms.html">
+<style>
+:root {
+  --bg: #26272e;
+  --surface: #30323b;
+  --surface-2: #3a3d48;
+  --ink: #f9fafb;
+  --muted: #d1d5db;
+  --accent: #f472b6;
+  --accent-strong: #ec4899;
+  --accent-ink: #1f1b24;
+  --line: rgba(244, 114, 182, 0.22);
+  --gold: #e6c27a;
+  --gold-strong: #cf9f4a;
+  --gold-soft: rgba(230, 194, 122, 0.16);
+  --radius: 18px;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--gold); }
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(38, 39, 46, 0.94);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+.topbar-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: var(--ink);
+  font-weight: 800;
+  font-size: 15px;
+  white-space: nowrap;
+}
+.logo-badge {
+  background: linear-gradient(135deg, var(--gold) 0%, var(--gold-strong) 100%);
+  color: var(--accent-ink);
+  font-size: 11px;
+  font-weight: 800;
+  padding: 3px 7px;
+  border-radius: 6px;
+  letter-spacing: 0.04em;
+}
+.back-link {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 7px 10px;
+  border-radius: 8px;
+  white-space: nowrap;
+}
+.back-link:hover, .back-link:active { color: var(--ink); background: var(--surface-2); }
+.wrap {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 20px 16px calc(40px + env(safe-area-inset-bottom));
+}
+.draft-banner {
+  background: rgba(230, 194, 122, 0.16);
+  border: 1px solid rgba(230, 194, 122, 0.55);
+  border-radius: 14px;
+  padding: 14px 16px;
+  margin-bottom: 16px;
+  font-size: 13.5px;
+  color: var(--ink);
+}
+.draft-badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: var(--accent-ink);
+  background: linear-gradient(135deg, var(--gold) 0%, var(--gold-strong) 100%);
+  padding: 3px 9px;
+  border-radius: 6px;
+  margin-right: 6px;
+  vertical-align: 1px;
+}
+.doc {
+  background: linear-gradient(165deg, #34333b 0%, #2d2e36 100%);
+  border: 1px solid rgba(230, 194, 122, 0.34);
+  border-radius: var(--radius);
+  padding: 22px 18px;
+}
+.doc h1 {
+  margin: 0 0 4px;
+  font-size: clamp(22px, 5vw, 30px);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+.doc .sub { margin: 0 0 6px; color: var(--muted); font-size: 13.5px; }
+.doc .tagline { margin: 0 0 18px; color: var(--gold); font-size: 12.5px; font-weight: 700; letter-spacing: 0.02em; }
+.doc h2 {
+  margin: 24px 0 8px;
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--gold);
+  padding-top: 16px;
+  border-top: 1px solid var(--gold-soft);
+}
+.doc p { margin: 0 0 10px; font-size: 14px; color: var(--ink); }
+.doc p.muted, .doc li { color: var(--muted); font-size: 13.5px; }
+.doc ol, .doc ul { margin: 0 0 10px; padding-left: 20px; }
+.doc li { margin-bottom: 4px; }
+.doc strong { color: var(--ink); }
+.biz-list {
+  display: grid;
+  gap: 6px;
+  margin: 0 0 12px;
+  padding: 12px 14px;
+  background: var(--surface-2);
+  border: 1px solid var(--gold-soft);
+  border-radius: 12px;
+  font-size: 13.5px;
+}
+.biz-list div { display: flex; flex-wrap: wrap; gap: 4px 10px; }
+.biz-list dt { color: var(--muted); font-weight: 700; min-width: 104px; margin: 0; }
+.biz-list dd { margin: 0; color: var(--ink); }
+.table-wrap { overflow-x: auto; border: 1px solid var(--gold-soft); border-radius: 12px; margin: 0 0 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 13.5px; min-width: 300px; }
+caption { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--gold-soft); }
+thead th { font-size: 12px; font-weight: 700; color: var(--muted); background: rgba(230, 194, 122, 0.08); }
+tbody tr:last-child td { border-bottom: 0; }
+td.num, th.num { text-align: right; white-space: nowrap; }
+td.price { text-align: right; white-space: nowrap; font-weight: 800; color: var(--gold); }
+thead th.price { color: var(--muted); font-weight: 700; }
+.pay-methods { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 10px; }
+.pay-method {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--ink);
+  background: rgba(230, 194, 122, 0.12);
+  border: 1px solid rgba(230, 194, 122, 0.28);
+  border-radius: 999px;
+  padding: 4px 11px;
+}
+.todo {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--accent-ink);
+  background: var(--gold);
+  padding: 1px 7px;
+  border-radius: 5px;
+  margin-left: 4px;
+  vertical-align: 1px;
+}
+.back-box { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 10px; }
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  border: 1px solid transparent;
+}
+.btn-gold { background: linear-gradient(135deg, var(--gold) 0%, var(--gold-strong) 100%); color: var(--accent-ink); }
+.btn-ghost { background: var(--surface-2); color: var(--ink); border-color: var(--gold-soft); }
+.site-footer {
+  text-align: center;
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 12px;
+}
+.footer-biz { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 10px; margin-top: 8px; }
+.footer-copy { margin: 10px 0 0; }
+</style>
+</head>
+<body>
+
+<nav class="topbar" aria-label="상단 메뉴">
+  <div class="topbar-inner">
+    <a class="logo" href="index.html#apt-memory">
+      <span class="logo-badge">SOLLAB</span>
+      <span>APT MEMORY 영단어</span>
+    </a>
+    <a class="back-link" href="index.html#apt-memory">← 솔랩 홈으로</a>
+  </div>
+</nav>
+
+<div class="wrap">
+  <div class="draft-banner" role="note">
+    <span class="draft-badge">초안 · DRAFT</span>
+    이 문서는 <strong>2026-12-25 작성한 이용약관 초안</strong>입니다. 정식 판매·결제(PG 심사) 전에 사업자 정보, 이용 기간, 환불 기준을 확정하고 법률 검토를 거쳐 개정합니다. 현재 이 페이지에는 실제 결제 기능이 연결되어 있지 않습니다.
+  </div>
+
+  <main class="doc">
+    <h1>이용약관 <span style="font-size:0.55em; color: var(--muted); font-weight:700;">(초안)</span></h1>
+    <p class="sub">솔넷 온라인 영단어 학습 콘텐츠 「APT MEMORY 영단어」</p>
+    <p class="tagline">기억을 디자인하다 · by SOLLAB</p>
+
+    <h2>제1조 (목적)</h2>
+    <p>이 약관은 솔넷(이하 “회사”)이 제공하는 온라인 영단어 학습 콘텐츠 「APT MEMORY 영단어」(이하 “콘텐츠”)의 이용 조건과 절차, 회사와 이용자의 권리·의무 및 책임 사항을 정하는 것을 목적으로 합니다.</p>
+
+    <h2>제2조 (사업자 정보)</h2>
+    <dl class="biz-list">
+      <div><dt>상호</dt><dd>솔넷</dd></div>
+      <div><dt>대표자</dt><dd>김태희</dd></div>
+      <div><dt>사업자등록번호</dt><dd>470-57-00988</dd></div>
+      <div><dt>주소</dt><dd>충청남도 아산시 충무로20번길 22</dd></div>
+      <div><dt>연락처</dt><dd>041-425-0455</dd></div>
+    </dl>
+    <p class="muted">* 위 사업자 정보는 솔랩 홈페이지에 안내된 내용을 기준으로 적었습니다. 정식 오픈 전에 사업자등록증 기준 정보로 최종 확인합니다.</p>
+
+    <h2>제3조 (콘텐츠의 내용)</h2>
+    <ol>
+      <li>콘텐츠는 중학 영단어 1,500개에서 시작해 수능까지 8,000개로 이어지는 영단어 학습 자료로, 단계별로 순차 공개됩니다.</li>
+      <li>제공 범위는 이용자가 결제한 상품(낱개, 묶음, 전체)에 따릅니다.</li>
+      <li>전체 8,000개 상품은 결제일로부터 12개월 동안 열람할 수 있습니다. 낱개·묶음 상품의 이용 기간은 정식 오픈 시 상품 안내에 표시합니다. <span class="todo">확정 필요</span></li>
+      <li>콘텐츠는 회사가 제작한 영상·단어 카드·뜻풀이로 구성되며, 사정에 따라 구성과 순서가 조정될 수 있습니다.</li>
+    </ol>
+
+    <h2>제4조 (가격 및 결제)</h2>
+    <p>① 콘텐츠의 판매 가격은 다음과 같습니다.</p>
+    <div class="table-wrap">
+      <table>
+        <caption>APT MEMORY 영단어 이용약관 요금표</caption>
+        <thead>
+          <tr><th scope="col">구성</th><th scope="col" class="num">단어 수</th><th scope="col" class="price">가격</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>낱개</td><td class="num">1개</td><td class="price">100원</td></tr>
+          <tr><td>10개 묶음</td><td class="num">10개</td><td class="price">900원</td></tr>
+          <tr><td>100개 묶음</td><td class="num">100개</td><td class="price">8,000원</td></tr>
+          <tr><td>1,000개 묶음</td><td class="num">1,000개</td><td class="price">70,000원</td></tr>
+          <tr><td>전체 · 12개월</td><td class="num">8,000개</td><td class="price">500,000원</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>② 결제 수단은 다음과 같습니다.</p>
+    <div class="pay-methods">
+      <span class="pay-method">네이버페이</span>
+      <span class="pay-method">카카오페이</span>
+      <span class="pay-method">토스페이</span>
+    </div>
+    <p class="muted">* 결제 수단은 PG 심사를 거쳐 정식 오픈 시 연동하며, 사정에 따라 변경될 수 있습니다.</p>
+    <p><strong>해외 결제 예정 — PayPal</strong> (연동 준비 중). 해외 이용자를 위한 PayPal 결제는 정식 오픈 후 지원할 예정입니다.</p>
+    <ol>
+      <li>결제는 상품 선택 → 결제 수단 선택 → 결제 완료 순서로 진행하며, 실제 결제가 완료된 뒤 해당 상품이 열립니다.</li>
+      <li>표시 가격과 실제 결제 금액이 다를 경우 결제 전에 안내합니다.</li>
+    </ol>
+
+    <h2>제5조 (이용 개시)</h2>
+    <ol>
+      <li>콘텐츠는 결제 완료 후 이용자가 지정한 계정 또는 연락처로 열람 권한을 부여하는 방식으로 제공합니다. <span class="todo">확정 필요</span></li>
+      <li>회사는 결제 완료 사실을 확인한 뒤 지체 없이 콘텐츠를 이용할 수 있도록 합니다.</li>
+    </ol>
+
+    <h2>제6조 (청약철회 및 환불)</h2>
+    <ol>
+      <li>이용자는 결제한 콘텐츠를 열람하기 전에는 청약을 철회하고 결제 금액 전액을 환불받을 수 있습니다.</li>
+      <li>콘텐츠는 무료 미리보기(첫 단어)와 상품 설명을 제공한 뒤 결제 즉시 열람이 시작되는 디지털 콘텐츠입니다. 청약철회가 제한되는 경우 「전자상거래 등에서의 소비자보호에 관한 법률」 제17조 제2항에 따라 결제 전에 그 사실을 알리고 동의를 받습니다.</li>
+      <li>콘텐츠에 하자가 있거나 표시·광고한 내용과 다르게 제공된 경우, 이용자는 해당 상품의 정정 또는 환불을 요청할 수 있습니다.</li>
+      <li>환불은 결제한 수단과 같은 방법으로 처리하며, 결제대행사(PG)의 처리 일정에 따라 환불 완료까지 시간이 걸릴 수 있습니다.</li>
+      <li>이용자가 이 약관을 위반해 이용이 정지된 경우 등 회사의 귀책 사유가 아닌 경우에는 환불이 제한될 수 있습니다.</li>
+      <li>열람을 시작한 뒤의 부분 환불 기준 등 구체적인 환불 기준은 정식 오픈 전에 확정해 이 약관에 반영합니다. <span class="todo">확정 필요</span></li>
+    </ol>
+
+    <h2>제7조 (이용자의 의무 및 저작권)</h2>
+    <ol>
+      <li>콘텐츠의 저작권은 회사에 있습니다.</li>
+      <li>이용자는 콘텐츠를 캡처·복제·녹화·재배포·판매하거나 다른 사람과 계정을 공유할 수 없습니다.</li>
+      <li>이를 위반한 경우 회사는 이용을 정지하고 필요한 법적 조치를 취할 수 있습니다.</li>
+    </ol>
+
+    <h2>제8조 (개인정보)</h2>
+    <p>회사는 결제와 콘텐츠 제공에 필요한 최소한의 정보(이름, 휴대폰 번호, 이메일 등)만 수집하며, 결제 정보는 결제대행사가 처리합니다. 개인정보 처리에 관한 자세한 사항은 정식 오픈 전에 별도의 개인정보처리방침으로 안내합니다. <span class="todo">별도 문서 준비 필요</span></p>
+
+    <h2>제9조 (분쟁 해결)</h2>
+    <p>이 약관은 대한민국 법률을 따르며, 콘텐츠 이용과 관련한 분쟁은 「전자상거래 등에서의 소비자보호에 관한 법률」 및 「소비자분쟁해결기준」에 따라 해결합니다.</p>
+
+    <h2>부칙</h2>
+    <ul>
+      <li>이 약관은 2026-12-25 작성한 초안이며, 정식 판매·결제 오픈 전에 개정·공지합니다.</li>
+      <li>시행일: 정식 판매 오픈 시 공지 <span class="todo">미정</span></li>
+    </ul>
+
+    <div class="back-box">
+      <a class="btn btn-gold" href="index.html#apt-memory">APT MEMORY 영단어 보기</a>
+      <a class="btn btn-ghost" href="index.html">솔랩 홈으로</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <nav class="footer-biz" aria-label="사업자 정보">
+      <span>상호 솔넷</span>
+      <span>대표 김태희</span>
+      <span>사업자등록번호 470-57-00988</span>
+      <span>주소 충청남도 아산시 충무로20번길 22</span>
+      <span>문의 041-425-0455</span>
+    </nav>
+    <p class="footer-copy">© SOLLAB STUDY LOUNGE · 041-425-0455</p>
+  </footer>
+</div>
+
+</body>
+</html>

@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>솔랩 스터디카페 · 영어 아카데미 (SOLLAB)</title>
-<meta name="description" content="아산 온양온천역 도보 6분 24시간 솔랩 스터디카페 & 솔랩 영어(서울대 기술지주 앱티핏·대치영어 수능 8,000단어·토킹스타·성인회화·1:1 과외·녹음실·유튜브실). 첫 1시간 1,000원·추가 500원, 4주 자유석 77,000·지정석 100,000원. 자율학습·선생님 방문 코칭(20,000원)·온라인 영어회화(1회 3,999원)·진로·적성 코칭·심리상담(곁에잇다) 운영. 충남 아산시 충무로20번길 22.">
-<meta name="keywords" content="아산 스터디카페, 온양온천역 스터디카페, 솔랩 스터디카페, 아산 영어과외, 수능 8000단어, 대치영어, 앱티핏, 토킹스타, 성인 영어회화, 평택 세종 영어과외, 아산 자율학습 독서실, 선생님 방문 코칭, 온라인 영어회화, 진로적성 코칭, 서울대 앱티핏 코칭, 심리상담 곁에잇다">
+<meta name="description" content="아산 온양온천역 도보 6분 24시간 솔랩 스터디카페 & 솔랩 영어(서울대 기술지주 앱티핏·대치영어 수능 8,000단어·토킹스타·성인회화·1:1 과외·녹음실·유튜브실). 첫 1시간 1,000원·추가 500원, 4주 자유석 77,000·지정석 100,000원. 자율학습·선생님 방문 코칭(20,000원)·온라인 영어회화(1회 3,999원)·진로·적성 코칭·심리상담(곁에잇다) 운영. 충남 아산시 충무로20번길 22. APT MEMORY 영단어(중학 1,500→수능 8,000단어, 첫 단어 무료 미리보기)도 준비 중.">
+<meta name="keywords" content="아산 스터디카페, 온양온천역 스터디카페, 솔랩 스터디카페, 아산 영어과외, 수능 8000단어, 대치영어, 앱티핏, 토킹스타, 성인 영어회화, 평택 세종 영어과외, 아산 자율학습 독서실, 선생님 방문 코칭, 온라인 영어회화, 진로적성 코칭, 서울대 앱티핏 코칭, 심리상담 곁에잇다, APT MEMORY, APT MEMORY 영단어, 중학 영단어 1500, 영단어 카드">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#26272e">
 <meta name="geo.region" content="KR-44">
@@ -73,6 +73,21 @@
         {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "온라인 영어회화 1회"}, "price": "3999", "priceCurrency": "KRW"},
         {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "진로·적성 코칭 (서울대 앱티핏)"}, "price": "100000", "priceCurrency": "KRW"},
         {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "진로·적성 코칭 (일반)"}, "price": "50000", "priceCurrency": "KRW"}
+      ]
+    },
+    {
+      "@type": "Product",
+      "@id": "https://sollabsc.site/#apt-memory",
+      "name": "APT MEMORY 영단어",
+      "description": "기억을 디자인하다 · by SOLLAB. 중학 영단어 1,500개에서 수능까지 8,000개로 이어지는 온라인 영단어 학습 콘텐츠. 처음 10개 중 첫 단어는 무료 미리보기로 공개합니다.",
+      "brand": {"@type": "Brand", "name": "SOLLAB"},
+      "url": "https://sollabsc.site/#apt-memory",
+      "offers": [
+        {"@type": "Offer", "name": "낱개 1개", "price": "100", "priceCurrency": "KRW"},
+        {"@type": "Offer", "name": "10개 묶음", "price": "900", "priceCurrency": "KRW"},
+        {"@type": "Offer", "name": "100개 묶음", "price": "8000", "priceCurrency": "KRW"},
+        {"@type": "Offer", "name": "1,000개 묶음", "price": "70000", "priceCurrency": "KRW"},
+        {"@type": "Offer", "name": "전체 8,000개 (12개월)", "price": "500000", "priceCurrency": "KRW"}
       ]
     },
     {
@@ -885,6 +900,329 @@ h1 {
   .signup-section .section-head { flex-direction: column; gap: 2px; }
   .signup-done .cta-row .btn { flex: 1 1 100%; }
 }
+
+/* APT MEMORY 영단어 (검정 + 핫핑크 쇼츠 카드 스타일) */
+.nav-links a.nav-apt { color: var(--gold); }
+.nav-links a.nav-apt:hover, .nav-links a.nav-apt:active { color: var(--ink); }
+.apt-section {
+  --apt-pink: #ff2e9a;
+  --apt-pink-strong: #ff1f8e;
+  --apt-pink-soft: rgba(255, 46, 154, 0.14);
+  --apt-line: rgba(255, 46, 154, 0.40);
+  --apt-line-soft: rgba(255, 46, 154, 0.22);
+  --apt-panel: #141419;
+  background: linear-gradient(170deg, #101014 0%, #070709 100%);
+  border-color: var(--apt-line);
+  color: #fff;
+}
+.apt-section .section-title { color: #fff; }
+.apt-section .section-sub { color: rgba(255, 255, 255, 0.62); }
+.apt-brandbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 12px;
+  margin-bottom: 10px;
+}
+.apt-wordmark {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 900;
+  letter-spacing: 0.14em;
+  color: #fff;
+  line-height: 1.2;
+}
+.apt-tagline { font-size: 12.5px; font-weight: 700; color: #ff6cbb; letter-spacing: 0.01em; }
+.apt-lead { margin: 0 0 14px; font-size: 13.5px; color: rgba(255, 255, 255, 0.74); }
+.apt-lead strong { color: #fff; }
+
+/* 카드 + 스펠링 보조 */
+.apt-stage-wrap { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.apt-stage { width: 100%; display: flex; justify-content: center; scroll-margin-top: 72px; }
+.apt-short {
+  position: relative;
+  width: 100%;
+  max-width: 340px;
+  background: #050507;
+  border: 3px solid #ff2e9a;
+  border-radius: 26px;
+  padding: 18px 18px 14px;
+  text-align: center;
+  box-shadow: 0 0 0 1px rgba(255, 46, 154, 0.18), 0 18px 46px rgba(0, 0, 0, 0.55), 0 0 30px rgba(255, 46, 154, 0.16);
+}
+.apt-short[hidden] { display: none; }
+.apt-short-brandrow { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.apt-short-brand { font-size: 13px; font-weight: 900; letter-spacing: 0.3em; padding-left: 0.3em; color: #fff; }
+.apt-short-line { display: block; width: 46px; height: 3px; border-radius: 999px; background: #ff2e9a; }
+.apt-short-word {
+  margin-top: 8px;
+  font-size: clamp(44px, 13vw, 62px);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  line-height: 1.08;
+  color: #fff;
+  word-break: break-word;
+}
+.apt-short-pron { margin-top: 4px; font-size: 15px; font-weight: 700; color: #ff9fce; letter-spacing: 0.01em; }
+.apt-short-art {
+  margin: 12px 0;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 46, 154, 0.4);
+  background: #0c0c10;
+}
+.apt-short-art svg { display: block; width: 100%; height: auto; }
+.apt-short-tip { font-size: 21px; font-weight: 900; color: #ff2e9a; line-height: 1.3; }
+.apt-short-mean { margin-top: 2px; font-size: 18px; font-weight: 800; color: #fff; }
+.apt-short-foot {
+  margin-top: 14px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 46, 154, 0.3);
+  font-size: 13px;
+  font-weight: 800;
+  color: #ff2e9a;
+  letter-spacing: 0.06em;
+}
+
+/* 잠금 안내 카드 */
+.apt-lockcard { padding: 22px 18px 14px; }
+.apt-lockword { margin-top: 14px; font-size: 38px; font-weight: 900; color: #fff; letter-spacing: -0.01em; line-height: 1.1; word-break: break-word; }
+.apt-lockicon { margin-top: 10px; font-size: 38px; line-height: 1; }
+.apt-lock-title { margin-top: 8px; font-size: 20px; font-weight: 900; color: #ff2e9a; }
+.apt-lock-desc { margin: 8px 0 0; font-size: 13px; color: rgba(255, 255, 255, 0.78); }
+.apt-lock-sub {
+  margin: 10px 0 0;
+  padding: 8px 10px;
+  display: inline-block;
+  border-radius: 10px;
+  background: var(--apt-pink-soft);
+  border: 1px solid var(--apt-line-soft);
+  font-size: 12.5px;
+  font-weight: 800;
+  color: #fff;
+}
+.apt-lock-link { display: inline-block; margin-top: 10px; font-size: 12.5px; font-weight: 800; color: #ff2e9a; text-decoration: underline; }
+
+/* 스펠링 보조 */
+.apt-spell {
+  width: 100%;
+  max-width: 340px;
+  padding: 14px 14px 16px;
+  border-radius: 18px;
+  background: var(--apt-panel);
+  border: 1px solid var(--apt-line-soft);
+}
+.apt-spell[hidden] { display: none; }
+.apt-spell-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+  font-size: 14px;
+  font-weight: 900;
+  color: #fff;
+}
+.apt-spell-title span { font-size: 12px; font-weight: 800; color: #ff2e9a; letter-spacing: 0.04em; }
+.apt-spell-row { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+.apt-spell-k { flex: 0 0 62px; font-size: 11.5px; font-weight: 800; color: rgba(255, 255, 255, 0.6); }
+.apt-chunks { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.apt-chunk {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--apt-line);
+  background: rgba(255, 46, 154, 0.12);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+.apt-chunk-dot { color: #ff2e9a; font-weight: 900; }
+.apt-spell-line { font-size: 13.5px; font-weight: 700; color: #fff; }
+.apt-quiz { margin-top: 12px; padding-top: 12px; border-top: 1px dashed var(--apt-line-soft); }
+.apt-quiz-label { display: block; margin-bottom: 8px; font-size: 12.5px; font-weight: 800; color: rgba(255, 255, 255, 0.78); }
+.apt-quiz-mean {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 8px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  font-weight: 900;
+}
+.apt-quiz-row { display: flex; gap: 8px; }
+.apt-quiz-row input {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 44px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--apt-line);
+  background: #0b0b0e;
+  color: #fff;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+.apt-quiz-row input::placeholder { color: rgba(255, 255, 255, 0.38); font-weight: 600; letter-spacing: 0; }
+.apt-quiz-row input:focus { outline: 2px solid #ff2e9a; outline-offset: 1px; }
+.apt-quiz-btn {
+  flex: 0 0 auto;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 10px;
+  border: 0;
+  background: #ff2e9a;
+  color: #16000c;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 900;
+  cursor: pointer;
+}
+.apt-quiz-btn:active { transform: scale(0.98); }
+.apt-quiz-feedback { margin: 8px 0 0; min-height: 20px; font-size: 13px; font-weight: 800; }
+.apt-quiz-feedback.ok { color: #7dffb0; }
+.apt-quiz-feedback.err { color: #ffd166; }
+
+/* 단어 목록 (검색 + 10개 단위 페이지) */
+.apt-browser { margin-top: 18px; }
+.apt-search-row { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+.apt-search {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 46px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--apt-line);
+  background: #0b0b0e;
+  color: #fff;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+}
+.apt-search::placeholder { color: rgba(255, 255, 255, 0.4); }
+.apt-search:focus { outline: 2px solid #ff2e9a; outline-offset: 1px; }
+.apt-count { flex: 0 0 auto; font-size: 12px; font-weight: 700; color: rgba(255, 255, 255, 0.62); white-space: nowrap; }
+.apt-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  max-height: 296px;
+  overflow-y: auto;
+  padding: 10px;
+  border: 1px solid var(--apt-line-soft);
+  border-radius: 16px;
+  background: #0d0d11;
+}
+@media (min-width: 640px) {
+  .apt-list { grid-template-columns: repeat(5, 1fr); }
+}
+.apt-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  min-height: 48px;
+  padding: 9px 11px;
+  border-radius: 10px;
+  border: 1px solid var(--apt-line-soft);
+  background: #1a1a21;
+  color: #fff;
+  font-family: inherit;
+  cursor: pointer;
+  text-align: left;
+  transition: border-color 0.12s ease, background 0.12s ease;
+}
+.apt-item:hover, .apt-item:active { border-color: #ff2e9a; }
+.apt-item.active { border-color: #ff2e9a; background: rgba(255, 46, 154, 0.16); box-shadow: 0 0 0 1px #ff2e9a; }
+.apt-item-word { display: inline-flex; align-items: baseline; gap: 6px; min-width: 0; font-size: 15.5px; font-weight: 900; letter-spacing: -0.01em; }
+.apt-item-no { font-size: 10.5px; font-weight: 800; color: rgba(255, 255, 255, 0.42); letter-spacing: 0.04em; }
+.apt-item-tag { flex: 0 0 auto; font-size: 10.5px; font-weight: 900; padding: 2px 7px; border-radius: 999px; white-space: nowrap; }
+.tag-free { background: #ff2e9a; color: #16000c; }
+.tag-lock { background: rgba(255, 46, 154, 0.14); color: #ff2e9a; }
+.apt-empty { grid-column: 1 / -1; margin: 0; padding: 16px 8px; text-align: center; font-size: 13px; color: rgba(255, 255, 255, 0.62); }
+.apt-pager { display: flex; align-items: center; justify-content: center; gap: 12px; margin-top: 10px; }
+.apt-page-btn {
+  min-height: 40px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--apt-line-soft);
+  background: #1a1a21;
+  color: #fff;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+}
+.apt-page-btn:disabled { opacity: 0.35; cursor: default; }
+.apt-page-info { font-size: 12.5px; font-weight: 700; color: rgba(255, 255, 255, 0.7); white-space: nowrap; }
+
+/* 요금표 · 결제 안내 */
+.apt-price-title { margin: 22px 0 8px; font-size: 14.5px; font-weight: 900; color: #fff; }
+.apt-table-wrap { overflow-x: auto; border: 1px solid var(--apt-line-soft); border-radius: 12px; }
+.apt-price { width: 100%; border-collapse: collapse; font-size: 13.5px; min-width: 300px; }
+.apt-price caption { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.apt-price th, .apt-price td { padding: 11px 12px; text-align: left; border-bottom: 1px solid var(--apt-line-soft); color: #fff; }
+.apt-price thead th { font-size: 12px; font-weight: 700; color: rgba(255, 255, 255, 0.6); background: rgba(255, 46, 154, 0.08); }
+.apt-price tbody tr:last-child td { border-bottom: 0; }
+.apt-price .num { text-align: right; white-space: nowrap; }
+.apt-price .price { text-align: right; white-space: nowrap; font-weight: 900; color: #ff2e9a; }
+.apt-price thead th.price { color: rgba(255, 255, 255, 0.6); font-weight: 700; }
+.apt-price tr.apt-best td { background: rgba(255, 46, 154, 0.12); }
+.apt-note { margin: 10px 0 0; font-size: 12px; color: rgba(255, 255, 255, 0.62); }
+.apt-pay {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--apt-panel);
+  border: 1px solid var(--apt-line-soft);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.apt-pay-label { font-size: 12px; font-weight: 900; color: #ff2e9a; }
+.apt-pay-method {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #fff;
+  background: rgba(255, 46, 154, 0.12);
+  border: 1px solid var(--apt-line-soft);
+  border-radius: 999px;
+  padding: 4px 10px;
+}
+.apt-pay-state { flex: 1 1 100%; font-size: 12px; color: rgba(255, 255, 255, 0.66); }
+.apt-pay-overseas {
+  flex: 1 1 100%;
+  margin: 0;
+  padding-top: 8px;
+  border-top: 1px solid var(--apt-line-soft);
+  font-size: 12.5px;
+  font-weight: 800;
+  color: #ff6cbb;
+}
+.apt-links { margin: 12px 0 0; font-size: 12.5px; }
+.apt-links a { color: #ff2e9a; font-weight: 800; text-decoration: underline; }
+@media (max-width: 480px) {
+  .apt-section .section-head { flex-direction: column; gap: 2px; }
+}
+
+/* 사업자 정보 푸터 */
+.footer-biz {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 10px;
+  margin-top: 8px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.footer-biz a { color: var(--gold); font-weight: 700; text-decoration: underline; }
+.footer-copy { margin: 10px 0 0; }
 </style>
 </head>
 <body>
@@ -897,6 +1235,7 @@ h1 {
     </a>
     <div class="nav-links">
       <a href="#programs">프로그램</a>
+      <a href="#apt-memory" class="nav-apt">APT 단어</a>
       <a href="#pricing">이용권</a>
       <a href="#signup" class="nav-signup">회원가입</a>
       <a href="#coaching">코칭·상담</a>
@@ -1101,6 +1440,152 @@ h1 {
         <a class="btn btn-ghost" href="tel:0414250455">전화 문의 · 041-425-0455</a>
       </div>
     </div>
+  </section>
+
+  <!-- APT MEMORY 영단어 (검정 + 핫핑크 쇼츠 카드 스타일) -->
+  <section class="section apt-section" id="apt-memory">
+    <div class="section-head">
+      <h2 class="section-title">APT MEMORY 영단어</h2>
+      <span class="section-sub">중학 1,500단어 → 수능 8,000단어</span>
+    </div>
+    <div class="apt-brandbar">
+      <p class="apt-wordmark">APT MEMORY</p>
+      <span class="apt-tagline">기억을 디자인하다 · by SOLLAB</span>
+    </div>
+    <p class="apt-lead">쇼츠로 만나는 영단어 <strong>APT MEMORY</strong>를 카드로 볼 수 있게 준비하고 있습니다. 지금은 첫 번째 단어만 무료 미리보기로 열려 있고, 나머지 9개는 결제 연동이 끝나는 대로 열립니다.</p>
+
+    <!-- 단어 카드 + 스펠링 보조 -->
+    <div class="apt-stage-wrap">
+      <div class="apt-stage" id="apt-card-stage" aria-live="polite">
+        <article class="apt-short" id="apt-card-asset" aria-label="asset 단어 카드 — 무료 미리보기">
+          <div class="apt-short-brandrow">
+            <span class="apt-short-brand">APT MEMORY</span>
+            <span class="apt-short-line" aria-hidden="true"></span>
+          </div>
+          <div class="apt-short-word" id="apt-word-text" lang="en">asset</div>
+          <div class="apt-short-pron" id="apt-pron-text">/ˈæs.et/ · 애셋</div>
+          <div class="apt-short-art" id="apt-art-box" role="img" aria-label="아기 셋 — 애 셋">
+            <svg viewBox="0 0 320 150" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+              <rect width="320" height="150" rx="14" fill="#0c0c10"/>
+              <ellipse cx="160" cy="136" rx="118" ry="6" fill="#ff2e9a" opacity="0.25"/>
+              <g fill="#fff4fa" stroke="#ff2e9a" stroke-width="4">
+                <circle cx="62" cy="80" r="34"/>
+                <circle cx="160" cy="80" r="34"/>
+                <circle cx="258" cy="80" r="34"/>
+              </g>
+              <g fill="none" stroke="#ff2e9a" stroke-width="4" stroke-linecap="round">
+                <path d="M56 44 q6 -12 14 -8"/>
+                <path d="M154 44 q6 -12 14 -8"/>
+                <path d="M252 44 q6 -12 14 -8"/>
+              </g>
+              <g fill="#17171c">
+                <circle cx="50" cy="76" r="4"/>
+                <circle cx="74" cy="76" r="4"/>
+                <circle cx="148" cy="76" r="4"/>
+                <circle cx="172" cy="76" r="4"/>
+                <circle cx="246" cy="76" r="4"/>
+                <circle cx="270" cy="76" r="4"/>
+              </g>
+              <g fill="none" stroke="#17171c" stroke-width="3.2" stroke-linecap="round">
+                <path d="M54 92 q8 8 16 0"/>
+                <path d="M152 92 q8 8 16 0"/>
+                <path d="M250 92 q8 8 16 0"/>
+              </g>
+              <g fill="#ff7cc0" opacity="0.6">
+                <circle cx="43" cy="90" r="5.5"/>
+                <circle cx="81" cy="90" r="5.5"/>
+                <circle cx="141" cy="90" r="5.5"/>
+                <circle cx="179" cy="90" r="5.5"/>
+                <circle cx="239" cy="90" r="5.5"/>
+                <circle cx="277" cy="90" r="5.5"/>
+              </g>
+            </svg>
+          </div>
+          <div class="apt-short-tip" id="apt-tip-text">애 셋 = 자산</div>
+          <div class="apt-short-mean" id="apt-mean-text">자산 · 재산</div>
+          <div class="apt-short-foot">기억을 디자인하다.</div>
+        </article>
+
+        <div class="apt-short apt-lockcard" id="apt-lockcard" hidden>
+          <div class="apt-short-brandrow">
+            <span class="apt-short-brand">APT MEMORY</span>
+            <span class="apt-short-line" aria-hidden="true"></span>
+          </div>
+          <div class="apt-lockword" id="apt-lockword" lang="en">—</div>
+          <div class="apt-lockicon" aria-hidden="true">🔒</div>
+          <div class="apt-lock-title">결제 후 열람</div>
+          <p class="apt-lock-desc">이 단어의 카드(발음·그림·연상 문구·뜻)는 결제가 열리면 볼 수 있습니다.</p>
+          <p class="apt-lock-sub">결제 준비 중 — 준비되면 열립니다.</p>
+          <br>
+          <a class="apt-lock-link" href="#apt-price">요금표 보기 ↓</a>
+          <div class="apt-short-foot">기억을 디자인하다.</div>
+        </div>
+      </div>
+
+      <div class="apt-spell" id="apt-spell">
+        <div class="apt-spell-title">스펠링 보조 <span id="apt-spell-word">asset</span></div>
+        <div class="apt-spell-row">
+          <span class="apt-spell-k">소리 덩어리</span>
+          <span class="apt-chunks" id="apt-chunks"><span class="apt-chunk">as</span><span class="apt-chunk-dot" aria-hidden="true">·</span><span class="apt-chunk">set</span></span>
+        </div>
+        <div class="apt-spell-row">
+          <span class="apt-spell-k">철자 짚기</span>
+          <span class="apt-spell-line" id="apt-spellline">애 셋 = 자산 → as + set</span>
+        </div>
+        <form class="apt-quiz" id="apt-quiz" autocomplete="off" onsubmit="checkAptSpell(event)">
+          <label class="apt-quiz-label" for="apt-quiz-input">뜻을 보고 스펠링을 써 보세요 <span class="apt-quiz-mean" id="apt-quiz-mean">자산 · 재산</span></label>
+          <div class="apt-quiz-row">
+            <input id="apt-quiz-input" type="text" inputmode="latin" lang="en" placeholder="영어 스펠링 입력" autocapitalize="off" autocorrect="off" spellcheck="false">
+            <button class="apt-quiz-btn" type="submit">확인</button>
+          </div>
+          <p id="apt-quiz-feedback" class="apt-quiz-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+
+    <!-- 단어 목록: 검색 + 10개 단위 페이지 -->
+    <div class="apt-browser">
+      <div class="apt-search-row">
+        <input class="apt-search" id="apt-search" type="search" placeholder="영단어 검색 (예: asset)" aria-label="APT MEMORY 단어 검색" autocomplete="off" oninput="renderAptList(1)">
+        <span class="apt-count" id="apt-count" aria-live="polite"></span>
+      </div>
+      <div class="apt-list" id="apt-list" aria-label="APT MEMORY 단어 목록"></div>
+      <div class="apt-pager">
+        <button class="apt-page-btn" id="apt-prev" type="button" onclick="aptPage(-1)">← 이전</button>
+        <span class="apt-page-info" id="apt-pageinfo">1 / 1 페이지</span>
+        <button class="apt-page-btn" id="apt-next" type="button" onclick="aptPage(1)">다음 →</button>
+      </div>
+      <p class="apt-note">* 목록은 10개 단어씩 페이지로 나뉩니다. 지금은 처음 10개 단어만 공개되어 있고, 중학 영단어 1,500개 → 수능 8,000개가 순차 공개됩니다.</p>
+    </div>
+
+    <h3 class="apt-price-title" id="apt-price">APT MEMORY 영단어 요금표</h3>
+    <div class="apt-table-wrap">
+      <table class="apt-price">
+        <caption>APT MEMORY 영단어 요금표 — 낱개 100원부터 전체 8,000개 12개월 500,000원까지 5단계</caption>
+        <thead>
+          <tr><th scope="col">구성</th><th scope="col" class="num">단어 수</th><th scope="col" class="price">가격</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>낱개</td><td class="num">1개</td><td class="price">100원</td></tr>
+          <tr><td>10개 묶음</td><td class="num">10개</td><td class="price">900원</td></tr>
+          <tr><td>100개 묶음</td><td class="num">100개</td><td class="price">8,000원</td></tr>
+          <tr><td>1,000개 묶음</td><td class="num">1,000개</td><td class="price">70,000원</td></tr>
+          <tr class="apt-best"><td>전체 · 12개월</td><td class="num">8,000개</td><td class="price">500,000원</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="apt-note">* 1,500단어 → 8,000단어 순차 공개. 현재는 처음 10개의 단어 카드만 공개되어 있습니다.</p>
+    <p class="apt-note">* 전체 8,000개 상품은 결제일로부터 12개월 동안 열람합니다.</p>
+
+    <div class="apt-pay">
+      <span class="apt-pay-label">결제 수단</span>
+      <span class="apt-pay-method">네이버페이</span>
+      <span class="apt-pay-method">카카오페이</span>
+      <span class="apt-pay-method">토스페이</span>
+      <span class="apt-pay-state">결제 연동 준비 중입니다 (PG 심사 전). 심사가 끝나면 이 페이지에서 바로 결제하고 열람할 수 있습니다.</span>
+      <p class="apt-pay-overseas">해외 결제 예정 — PayPal (연동 준비 중)</p>
+    </div>
+    <p class="apt-links"><a href="terms.html">이용약관 초안 보기 →</a></p>
   </section>
 
   <!-- Why Sollab is comfortable -->
@@ -1495,7 +1980,17 @@ h1 {
     </div>
   </section>
 
-  <footer class="site-footer">© SOLLAB STUDY LOUNGE · 041-425-0455</footer>
+  <footer class="site-footer">
+    <nav class="footer-biz" aria-label="사업자 정보">
+      <span>상호 솔넷</span>
+      <span>대표 김태희</span>
+      <span>사업자등록번호 470-57-00988</span>
+      <span>주소 충청남도 아산시 충무로20번길 22</span>
+      <span>문의 041-425-0455</span>
+      <a href="terms.html">이용약관(초안)</a>
+    </nav>
+    <p class="footer-copy">© SOLLAB STUDY LOUNGE · 041-425-0455</p>
+  </footer>
 </div>
 
 <script>
@@ -1536,6 +2031,175 @@ function showPriceTab(key, btn) {
 function toggleNotice(btn) {
   btn.parentElement.classList.toggle('open');
 }
+
+/* ---------- APT MEMORY 영단어 ---------- */
+/* 10개 단어 골격 — 열린 단어에는 free: true 와 내용(phon, phonKo, chunks, spellline, tip, mean)을 채웁니다.
+   잠긴 단어에는 word 만 두고 내용(발음·그림·연상 문구·뜻·스펠링 보조)은 넣지 않습니다.
+   나중에 8,000개로 늘릴 때 이 배열에 항목을 이어 붙이면 목록·페이지 계산이 그대로 따라갑니다. */
+var APT_PAGE_SIZE = 10;
+var APT_WORDS = [
+  { no: 1, word: 'asset', free: true, phon: '/ˈæs.et/', phonKo: '애셋', chunks: ['as', 'set'], spellline: '애 셋 = 자산 → as + set', tip: '애 셋 = 자산', mean: '자산 · 재산' },
+  { no: 2, word: 'hide', free: false },
+  { no: 3, word: 'kill', free: false },
+  { no: 4, word: 'connect', free: false },
+  { no: 5, word: 'row', free: false },
+  { no: 6, word: 'low', free: false },
+  { no: 7, word: 'roof', free: false },
+  { no: 8, word: 'custom', free: false },
+  { no: 9, word: 'lesson', free: false },
+  { no: 10, word: 'rule', free: false }
+];
+var aptState = { page: 1, selected: 0 };
+
+function aptPadNo(n) { return n < 10 ? '0' + n : String(n); }
+
+function aptFiltered() {
+  var el = document.getElementById('apt-search');
+  var q = el ? el.value.trim().toLowerCase() : '';
+  if (!q) return APT_WORDS.slice();
+  return APT_WORDS.filter(function (w) { return w.word.toLowerCase().indexOf(q) !== -1; });
+}
+
+function renderAptList(page) {
+  var list = document.getElementById('apt-list');
+  if (!list) return;
+  var all = aptFiltered();
+  var pages = Math.max(1, Math.ceil(all.length / APT_PAGE_SIZE));
+  if (typeof page === 'number') aptState.page = page;
+  if (aptState.page > pages) aptState.page = pages;
+  if (aptState.page < 1) aptState.page = 1;
+  var start = (aptState.page - 1) * APT_PAGE_SIZE;
+  var slice = all.slice(start, start + APT_PAGE_SIZE);
+
+  if (!slice.length) {
+    list.innerHTML = '<p class="apt-empty">검색 결과가 없습니다. 다른 영단어로 검색해 보세요.</p>';
+  } else {
+    list.innerHTML = slice.map(function (w) {
+      var idx = APT_WORDS.indexOf(w);
+      var on = aptState.selected === idx;
+      var tag = w.free
+        ? '<span class="apt-item-tag tag-free">무료</span>'
+        : '<span class="apt-item-tag tag-lock" aria-hidden="true">🔒</span>';
+      var aria = aptPadNo(w.no) + '번 단어 ' + w.word + (w.free ? ' — 무료 미리보기' : ' — 결제 후 열람');
+      return '<button class="apt-item' + (on ? ' active' : '') + '" type="button" data-index="' + idx +
+        '" aria-pressed="' + (on ? 'true' : 'false') + '" onclick="selectAptWord(' + idx + ')" aria-label="' + escapeHtml(aria) + '">' +
+        '<span class="apt-item-word"><span class="apt-item-no">' + aptPadNo(w.no) + '</span><span lang="en">' + escapeHtml(w.word) + '</span></span>' +
+        tag + '</button>';
+    }).join('');
+  }
+
+  var count = document.getElementById('apt-count');
+  if (count) count.textContent = all.length ? (start + 1) + '–' + (start + slice.length) + ' / ' + all.length + '개' : '0개';
+  var info = document.getElementById('apt-pageinfo');
+  if (info) info.textContent = aptState.page + ' / ' + pages + ' 페이지';
+  var prev = document.getElementById('apt-prev');
+  var next = document.getElementById('apt-next');
+  if (prev) prev.disabled = aptState.page <= 1;
+  if (next) next.disabled = aptState.page >= pages;
+}
+
+function aptPage(delta) {
+  renderAptList(aptState.page + delta);
+}
+
+function resetAptQuiz() {
+  var input = document.getElementById('apt-quiz-input');
+  var fb = document.getElementById('apt-quiz-feedback');
+  if (input) input.value = '';
+  if (fb) { fb.className = 'apt-quiz-feedback'; fb.textContent = ''; }
+}
+
+function selectAptWord(i) {
+  var w = APT_WORDS[i];
+  if (!w) return;
+  aptState.selected = i;
+  var card = document.getElementById('apt-card-asset');
+  var lock = document.getElementById('apt-lockcard');
+  var spell = document.getElementById('apt-spell');
+  if (!card || !lock || !spell) return;
+
+  if (w.free) {
+    var set = function (id, text) { var el = document.getElementById(id); if (el) el.textContent = text; };
+    set('apt-word-text', w.word);
+    set('apt-pron-text', w.phon + ' · ' + w.phonKo);
+    set('apt-tip-text', w.tip);
+    set('apt-mean-text', w.mean);
+    set('apt-spell-word', w.word);
+    set('apt-spellline', w.spellline);
+    set('apt-quiz-mean', w.mean);
+    var chunks = document.getElementById('apt-chunks');
+    if (chunks) {
+      chunks.innerHTML = w.chunks.map(function (c) {
+        return '<span class="apt-chunk">' + escapeHtml(c) + '</span>';
+      }).join('<span class="apt-chunk-dot" aria-hidden="true">·</span>');
+    }
+    card.hidden = false;
+    lock.hidden = true;
+    spell.hidden = false;
+    resetAptQuiz();
+  } else {
+    var lw = document.getElementById('apt-lockword');
+    if (lw) lw.textContent = w.word;
+    card.hidden = true;
+    lock.hidden = false;
+    spell.hidden = true;
+  }
+
+  var items = document.querySelectorAll('#apt-list .apt-item');
+  for (var k = 0; k < items.length; k++) {
+    var on = Number(items[k].getAttribute('data-index')) === i;
+    items[k].classList.toggle('active', on);
+    items[k].setAttribute('aria-pressed', on ? 'true' : 'false');
+  }
+  aptRevealStage();
+}
+
+function aptRevealStage() {
+  var stage = document.getElementById('apt-card-stage');
+  if (!stage || !stage.getBoundingClientRect) return;
+  var r = stage.getBoundingClientRect();
+  if (r.top < 60 || r.bottom > window.innerHeight) {
+    stage.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+}
+
+function aptNormalizeSpell(s) {
+  return String(s || '').toLowerCase().replace(/[\s·.\-'’]/g, '');
+}
+
+function checkAptSpell(e) {
+  if (e && e.preventDefault) e.preventDefault();
+  var w = APT_WORDS[aptState.selected];
+  if (!w || !w.free) return;
+  var input = document.getElementById('apt-quiz-input');
+  var fb = document.getElementById('apt-quiz-feedback');
+  if (!input || !fb) return;
+  var val = input.value.trim();
+  if (!val) {
+    fb.className = 'apt-quiz-feedback err';
+    fb.textContent = '스펠링을 입력해 주세요.';
+    return;
+  }
+  if (aptNormalizeSpell(val) === w.word.toLowerCase()) {
+    fb.className = 'apt-quiz-feedback ok';
+    fb.textContent = '✓ 정답! ' + w.word + ' — ' + w.mean;
+  } else {
+    fb.className = 'apt-quiz-feedback err';
+    fb.textContent = '✗ 아쉬워요. 정답은 ' + w.word + ' — 소리 덩어리 ' + w.chunks.join(' + ');
+  }
+  if (input.focus) input.focus();
+}
+
+(function bindApt() {
+  renderAptList(1);
+  var input = document.getElementById('apt-quiz-input');
+  if (input) {
+    input.addEventListener('input', function () {
+      var fb = document.getElementById('apt-quiz-feedback');
+      if (fb) { fb.className = 'apt-quiz-feedback'; fb.textContent = ''; }
+    });
+  }
+})();
 
 function preselectProgram(val) {
   var sel = document.getElementById('f-prog');
