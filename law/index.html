@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e172a">
+<title>SOLLAB · APT MEMORY — 로스쿨 영어 핵심 60 암기 카드</title>
+<meta name="description" content="로스쿨·법학 영어 핵심 어원·단어 60장 — 어원·조립 20 · 민사·계약·소송 20 · 형사·헌법·라틴 20을 어원 쪼개기로 외우고 4지선다 스피드 퀴즈로 점검하는 무료 암기 카드. SOLLAB · APT MEMORY">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://sollabsc.site/law/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="솔랩 스터디카페 (SOLLAB)">
+<meta property="og:title" content="SOLLAB · APT MEMORY — 로스쿨 영어 핵심 60 암기 카드">
+<meta property="og:description" content="lawsuit · consideration · habeas corpus · stare decisis — 법률 영어·라틴 어원 60장을 카드 뒤집기와 스피드 퀴즈로. 무료 체험.">
+<meta property="og:url" content="https://sollabsc.site/law/">
+<meta name="twitter:card" content="summary">
+<style>
+:root{
+  --navy:#0e172a; --navy2:#16233d; --navy3:#1b2b49;
+  --gold:#c9a65d; --gold-l:#e9c98a; --gold-d:#9d7c38;
+  --ivory:#f7f3ea; --rose:#e8458a; --rose-l:#ff9ac7;
+  --ok:#3ecf8e; --ink:#0a1220;
+  --muted:#9aa6bf; --line:rgba(201,166,93,.32);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+html{background-color:#0a1220}
+body{
+  min-height:100vh; color:var(--ivory);
+  font-family:'Pretendard','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','Malgun Gothic',system-ui,-apple-system,'Segoe UI',sans-serif;
+  background-color:#0a1220;
+  background-image:radial-gradient(1100px 600px at 85% -10%, rgba(201,166,93,.16), transparent 60%),
+             radial-gradient(900px 600px at -10% 100%, rgba(232,69,138,.13), transparent 60%),
+             linear-gradient(180deg,#0e172a 0%,#0a1220 100%);
+  background-repeat:no-repeat;
+  background-size:cover;
+  line-height:1.45; word-break:keep-all; overflow-wrap:anywhere;
+}
+button{font-family:inherit}
+.app{max-width:940px;margin:0 auto;padding:20px 16px 36px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:2px 2px 14px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:800;font-size:12.5px;letter-spacing:.16em;color:var(--gold-l);white-space:nowrap}
+.brand .dot{width:8px;height:8px;border-radius:50%;background:var(--rose);display:inline-block;flex:0 0 auto}
+.top-right{font-size:11.5px;letter-spacing:.14em;color:rgba(233,201,138,.75);border:1px solid var(--line);padding:5px 10px;border-radius:999px;white-space:nowrap}
+.top-tools{display:flex;align-items:center;gap:8px}
+.home-link{display:inline-flex;align-items:center;font-size:11.5px;font-weight:800;letter-spacing:.03em;color:var(--gold-l);border:1px solid var(--line);padding:5px 11px;border-radius:999px;text-decoration:none;white-space:nowrap;background:rgba(201,166,93,.09);transition:background .18s ease,border-color .18s ease,color .18s ease}
+.home-link:hover,.home-link:focus-visible{background:rgba(201,166,93,.22);border-color:var(--gold);color:#fbf8f1}
+.home-link:focus-visible{outline:2px solid var(--gold-l);outline-offset:2px}
+.hero{text-align:center;padding:8px 0 16px}
+.hero h1{margin:0;font-size:clamp(28px,5.4vw,44px);font-weight:900;letter-spacing:-.02em;line-height:1.15;color:#fbf8f1}
+.hero h1 .gold{color:var(--gold-l)}
+.hero .sub{margin:9px auto 0;max-width:640px;font-size:clamp(12.5px,1.7vw,15px);color:#c3cde0}
+.tabs{display:flex;gap:8px;justify-content:center;margin:0 auto 14px;max-width:520px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.08);padding:5px;border-radius:999px}
+.tab{flex:1 1 0;border:0;background:transparent;color:#b9c4da;font-weight:800;font-size:15px;padding:11px 10px;border-radius:999px;cursor:pointer;transition:all .2s ease;white-space:nowrap}
+.tab.active{background:linear-gradient(180deg,#e9c98a,#c9a65d);color:#12203b;box-shadow:0 6px 18px rgba(201,166,93,.28)}
+.progress-wrap{max-width:760px;margin:0 auto 16px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:12px 16px 14px}
+.progress-top{display:flex;align-items:baseline;gap:6px;font-size:13px;color:#c3cde0}
+.progress-top b{font-size:18px;color:var(--gold-l);font-weight:900;letter-spacing:.01em}
+.progress-top .pct{margin-left:auto;font-weight:800;color:var(--gold-l);font-size:13px}
+.meter{height:8px;border-radius:999px;background:rgba(255,255,255,.09);overflow:hidden;margin-top:8px}
+.meter .fill{height:100%;width:0%;border-radius:999px;background:linear-gradient(90deg,#c9a65d,#e9c98a 55%,#ff9ac7);transition:width .45s cubic-bezier(.2,.7,.2,1)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;max-width:760px;margin:0 auto 14px}
+.chip{border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.05);color:#d7deec;font-weight:700;font-size:13.5px;padding:9px 14px;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:all .18s ease}
+.chip b{font-weight:800;font-size:12px;opacity:.85}
+.chip:hover{border-color:rgba(201,166,93,.55)}
+.chip.active{background:rgba(201,166,93,.18);border-color:var(--gold);color:var(--gold-l)}
+.panel{max-width:760px;margin:0 auto}
+.hidden{display:none !important}
+.searchwrap{position:relative;margin:0 auto 10px}
+.searchwrap svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);opacity:.55;pointer-events:none}
+#search{width:100%;height:46px;border-radius:14px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.055);color:var(--ivory);font-size:14.5px;padding:0 44px 0 42px;outline:none;font-family:inherit}
+#search::placeholder{color:#7f8ba3}
+#search:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,166,93,.16)}
+.clear-btn{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:32px;height:32px;border-radius:50%;border:0;background:rgba(255,255,255,.08);color:#c3cde0;font-size:15px;cursor:pointer;display:none}
+.clear-btn.show{display:block}
+.statusrow{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:2px 4px 8px;font-size:12.5px;color:var(--muted)}
+.counter{font-weight:800;color:var(--gold-l);letter-spacing:.04em;font-size:13px}
+.listnote{color:#93a0b9}
+
+/* ── 3D 플립 카드 ── */
+.stage{perspective:1600px}
+.flashcard{position:relative;cursor:pointer;outline:none;border-radius:24px;-webkit-user-select:none;user-select:none}
+.flashcard:focus-visible .flip-inner{box-shadow:0 0 0 3px rgba(233,201,138,.55),0 18px 46px rgba(0,0,0,.45)}
+.flip-inner{position:relative;display:grid;transform-style:preserve-3d;transition:transform .58s cubic-bezier(.2,.72,.2,1);border-radius:24px;will-change:transform}
+.flashcard.flipped .flip-inner{transform:rotateY(180deg)}
+.face{grid-area:1/1;display:flex;flex-direction:column;justify-content:space-between;gap:12px;min-height:430px;padding:22px 24px 18px;border-radius:24px;backface-visibility:hidden;-webkit-backface-visibility:hidden;border:1px solid var(--line);box-shadow:0 18px 46px rgba(0,0,0,.42);position:relative;overflow:hidden}
+.face.front{background:radial-gradient(520px 300px at 85% 0%, rgba(201,166,93,.14), transparent 62%), linear-gradient(155deg,#182742 0%,#0e172a 62%,#0b1425 100%)}
+.face.back{background:radial-gradient(520px 300px at 10% 100%, rgba(232,69,138,.10), transparent 60%), linear-gradient(155deg,#1a2a48 0%,#101b31 58%,#0c1527 100%);transform:rotateY(180deg)}
+.face::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,var(--gold),rgba(201,166,93,.15))}
+.flashcard.cat-root .face::before{background:linear-gradient(90deg,#f7f3ea,rgba(247,243,234,.12))}
+.flashcard.cat-suffix .face::before{background:linear-gradient(90deg,var(--rose),rgba(232,69,138,.15))}
+.face-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.badge{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:800;letter-spacing:.04em;padding:6px 11px;border-radius:999px;border:1px solid;white-space:nowrap;max-width:78%;overflow:hidden;text-overflow:ellipsis}
+.badge-prefix{color:var(--gold-l);border-color:rgba(201,166,93,.6);background:rgba(201,166,93,.14)}
+.badge-root{color:#f7f3ea;border-color:rgba(247,243,234,.4);background:rgba(247,243,234,.09)}
+.badge-suffix{color:#ff9ac7;border-color:rgba(232,69,138,.6);background:rgba(232,69,138,.15)}
+.fno{font-size:11.5px;font-weight:700;color:#8b98b1;letter-spacing:.06em;white-space:nowrap}
+.front-center{flex:1 1 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px;padding:6px 0}
+.term{font-weight:900;letter-spacing:-.025em;line-height:1.05;color:#fbf8f1;word-break:normal;overflow-wrap:normal;max-width:100%}
+.flashcard.cat-prefix .term{color:var(--gold-l)}
+.flashcard.cat-root .term{color:#fbf8f1}
+.flashcard.cat-suffix .term{color:#ff9ac7}
+.term-alt{font-weight:800;font-size:clamp(18px,2.6vw,24px);color:#c8d2e6;letter-spacing:.01em}
+.term-alt .plus{color:var(--gold);margin-right:6px;font-weight:700}
+.front-tap{margin-top:10px;font-size:12px;color:#8b98b1;letter-spacing:.02em}
+.face-bottom{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.speak{display:inline-flex;align-items:center;gap:7px;border:1px solid rgba(201,166,93,.45);background:rgba(201,166,93,.10);color:var(--gold-l);font-weight:800;font-size:13px;padding:9px 13px;border-radius:999px;cursor:pointer;transition:all .16s ease}
+.speak:hover{background:rgba(201,166,93,.2)}
+.speak:active{transform:scale(.97)}
+.flip-hint{font-size:11.5px;color:#7f8ba3}
+.back-main{flex:1 1 auto;display:flex;flex-direction:column;justify-content:center;gap:10px;padding:2px 0}
+.back-termrow{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.bterm{font-size:20px;font-weight:900;letter-spacing:-.01em;color:#fbf8f1}
+.bpron{font-size:13px;font-weight:700;color:var(--gold-l);background:rgba(201,166,93,.14);border:1px solid rgba(201,166,93,.35);padding:2px 9px;border-radius:999px}
+.bmeaning{font-size:clamp(20px,3.3vw,27px);font-weight:900;letter-spacing:-.01em;line-height:1.3;color:#fff}
+.bexample{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:10px 12px}
+.blabel{flex:0 0 auto;font-size:11px;font-weight:800;letter-spacing:.08em;color:var(--gold-l);border:1px solid rgba(201,166,93,.45);padding:2px 7px;border-radius:6px;background:rgba(201,166,93,.1)}
+.bword{font-size:clamp(19px,2.8vw,24px);font-weight:900;color:#fff;letter-spacing:-.01em;line-height:1.25}
+.bbreak{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:#d7deec;line-height:1.55}
+.bbreak .btxt{flex:1 1 auto;font-weight:600;min-width:0}
+.arr{color:var(--gold);font-weight:900;margin:0 2px}
+.plus{color:#8fa0c0;font-weight:800}
+.bgloss{font-size:14.5px;color:#c3cde0;line-height:1.5;padding-left:12px;border-left:3px solid var(--rose);font-weight:500}
+.btip{display:flex;gap:9px;align-items:flex-start;font-size:13px;color:#a9b6cd;line-height:1.5;background:rgba(201,166,93,.07);border:1px dashed rgba(201,166,93,.35);border-radius:12px;padding:9px 11px}
+.tippill{flex:0 0 auto;font-size:10.5px;font-weight:900;letter-spacing:.1em;color:#12203b;background:var(--gold-l);border-radius:6px;padding:2px 6px;margin-top:1px}
+.empty-face{flex:1 1 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:10px;padding:30px 10px;min-height:380px}
+.empty-face .emo{font-size:40px}
+.empty-face h3{margin:0;font-size:20px;color:#fbf8f1}
+.empty-face p{margin:0;font-size:14px;color:#9aa6bf}
+
+/* ── 조작 버튼 ── */
+.controls{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:14px}
+.btn{appearance:none;border-radius:13px;font-weight:800;font-size:14.5px;padding:12px 14px;cursor:pointer;transition:all .16s ease;border:1px solid transparent;white-space:nowrap}
+.btn:active{transform:translateY(1px)}
+.btn:focus-visible{outline:2px solid var(--gold-l);outline-offset:2px}
+.btn.ghost{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.16);color:#e4e9f4;flex:1 1 0;min-width:82px}
+.btn.ghost:hover:not(:disabled){border-color:rgba(201,166,93,.6);color:var(--gold-l)}
+.btn.ghost:disabled{opacity:.32;cursor:not-allowed}
+.btn.primary{background:linear-gradient(180deg,#e9c98a,#c9a65d);color:#12203b;flex:1.4 1 0;min-width:118px;box-shadow:0 8px 20px rgba(201,166,93,.24)}
+.btn.primary:hover{filter:brightness(1.05)}
+.btn.mastered{flex:1 1 170px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);color:#e4e9f4}
+.btn.mastered.on{background:rgba(62,207,142,.16);border-color:var(--ok);color:#8ff0c6}
+.mastered-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:10px}
+.mastered-row .hint{font-size:11.5px;color:#7f8ba3;flex:1 1 140px;text-align:right}
+
+/* ── 스피드 퀴즈 ── */
+.quiz-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px}
+.qstat{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:10px 6px;text-align:center}
+.qstat span{display:block;font-size:11px;color:#93a0b9;font-weight:700;letter-spacing:.04em}
+.qstat b{display:block;font-size:22px;font-weight:900;color:var(--gold-l);line-height:1.15;margin-top:2px}
+.qstat:nth-child(2) b{color:var(--rose-l)}
+.quiz-card{background:radial-gradient(520px 300px at 90% 0%, rgba(201,166,93,.13), transparent 60%), linear-gradient(155deg,#182742 0%,#0e172a 62%,#0b1425 100%);border:1px solid var(--line);border-radius:24px;padding:22px 22px 20px;box-shadow:0 18px 46px rgba(0,0,0,.42)}
+.qbadge{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.08em;color:#12203b;background:var(--gold-l);padding:4px 10px;border-radius:999px}
+.qprompt{margin:12px 0 16px;font-size:clamp(18px,2.7vw,23px);font-weight:800;line-height:1.42;color:#fbf8f1;letter-spacing:-.01em}
+.qprompt .qterm{color:var(--gold-l);font-size:1.22em;font-weight:900;letter-spacing:-.01em}
+.qprompt .qex{color:#ff9ac7;font-weight:900}
+.qoptions{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.qopt{text-align:left;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.055);color:#f0f3fa;font-size:15px;font-weight:700;line-height:1.38;padding:13px 14px;border-radius:14px;cursor:pointer;display:flex;align-items:center;gap:10px;transition:all .15s ease;min-height:54px}
+.qopt .kbd{flex:0 0 auto;width:22px;height:22px;border-radius:7px;background:rgba(255,255,255,.1);color:#c3cde0;font-size:11.5px;font-weight:800;display:inline-flex;align-items:center;justify-content:center}
+.qopt:hover:not(:disabled){border-color:var(--gold);background:rgba(201,166,93,.12)}
+.qopt:disabled{cursor:default}
+.qopt.correct{border-color:var(--ok);background:rgba(62,207,142,.16);color:#b7f5d9}
+.qopt.correct .kbd{background:var(--ok);color:#07281a}
+.qopt.wrong{border-color:var(--rose);background:rgba(232,69,138,.16);color:#ffc4de}
+.qopt.wrong .kbd{background:var(--rose);color:#300318}
+.qopt.dim{opacity:.5}
+.qfeedback{margin-top:14px;border-radius:14px;padding:13px 14px;font-size:14px;line-height:1.55;font-weight:500;border:1px solid}
+.qfeedback.ok{background:rgba(62,207,142,.09);border-color:rgba(62,207,142,.45);color:#c9f7e3}
+.qfeedback.bad{background:rgba(232,69,138,.09);border-color:rgba(232,69,138,.45);color:#ffd0e6}
+.qfeedback b{font-weight:900}
+.qfeedback .fb-title{display:block;font-size:15.5px;margin-bottom:4px}
+.qfeedback .fb-ans{color:#fff}
+.qfeedback .fb-small{display:block;margin-top:5px;color:#b7c3d9;font-size:13px}
+#qNext{margin-top:14px;width:100%}
+.quiz-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:12px}
+.quiz-foot .hint{font-size:12px;color:#8b98b1}
+.quiz-foot .btn.ghost{flex:0 0 auto;min-width:0;font-size:13px;padding:9px 13px;border-radius:11px}
+
+.foot{text-align:center;font-size:11.5px;color:#6f7c95;letter-spacing:.04em;margin-top:28px;padding-top:16px;border-top:1px solid rgba(255,255,255,.08)}
+.foot-link{display:inline-block;margin-top:10px;font-size:12px;font-weight:800;letter-spacing:.03em;color:var(--gold-l);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px;transition:color .18s ease,border-color .18s ease}
+.foot-link:hover,.foot-link:focus-visible{color:#fbf8f1;border-color:var(--gold)}
+.foot-link:focus-visible{outline:2px solid var(--gold-l);outline-offset:3px;border-radius:2px}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:rgba(18,30,54,.96);color:#fbf8f1;border:1px solid var(--gold);padding:10px 16px;border-radius:999px;font-size:13.5px;font-weight:700;opacity:0;pointer-events:none;transition:all .25s ease;z-index:50;max-width:88vw;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:640px){
+  .app{padding:16px 14px 30px}
+  .top{padding-bottom:8px;flex-wrap:wrap;row-gap:8px}
+  .brand{font-size:11px;letter-spacing:.08em;gap:6px}
+  .brand .dot{width:7px;height:7px}
+  .top-tools{gap:6px;margin-left:auto}
+  .home-link{font-size:10.5px;padding:4px 9px}
+  .top-right{font-size:9.5px;letter-spacing:.05em;padding:4px 8px}
+  .mastered-row .hint{display:none}
+  .face{min-height:440px;padding:18px 18px 16px;border-radius:20px}
+  .flip-inner{border-radius:20px}
+  .flashcard{border-radius:20px}
+  .qoptions{grid-template-columns:1fr}
+  .qopt{min-height:52px;font-size:14.5px;padding:12px 12px}
+  .quiz-card{padding:18px 16px 16px;border-radius:20px}
+  .controls .btn{font-size:13.5px;padding:12px 10px}
+  .mastered-row .hint{text-align:left;flex-basis:100%}
+  .qstat b{font-size:19px}
+  .qstat span{font-size:10.5px}
+}
+@media (max-width:360px){
+  .filters{gap:6px}
+  .chip{font-size:12.5px;padding:8px 11px}
+  .tab{font-size:14px}
+}
+@media (prefers-reduced-motion:reduce){
+  .flip-inner,.btn,.chip,.toast,.meter .fill{transition:none}
+}
+
+/* ── 로스쿨 영어 전용 추가 스타일 ── */
+.flashcard.cat-etym .face::before{background:linear-gradient(90deg,var(--gold),rgba(201,166,93,.15))}
+.flashcard.cat-civil .face::before{background:linear-gradient(90deg,#f7f3ea,rgba(247,243,234,.12))}
+.flashcard.cat-crim .face::before{background:linear-gradient(90deg,var(--rose),rgba(232,69,138,.15))}
+.badge-etym{color:var(--gold-l);border-color:rgba(201,166,93,.6);background:rgba(201,166,93,.14)}
+.badge-civil{color:#f7f3ea;border-color:rgba(247,243,234,.4);background:rgba(247,243,234,.09)}
+.badge-crim{color:#ff9ac7;border-color:rgba(232,69,138,.6);background:rgba(232,69,138,.15)}
+.flashcard.cat-etym .term{color:var(--gold-l)}
+.flashcard.cat-civil .term{color:#fbf8f1}
+.flashcard.cat-crim .term{color:#ff9ac7}
+.face{min-height:470px}
+
+/* 다른 카드 링크 */
+.other-cards{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:7px 9px;max-width:760px;margin:0 auto 16px;padding:0 4px}
+.other-label{font-size:11px;font-weight:800;letter-spacing:.08em;color:#8b98b1;white-space:nowrap}
+.other-cards a{display:inline-flex;align-items:center;min-height:32px;padding:5px 12px;border-radius:999px;border:1px solid var(--line);background:rgba(201,166,93,.08);color:var(--gold-l);font-size:12.5px;font-weight:800;text-decoration:none;transition:background .18s ease,border-color .18s ease,color .18s ease;white-space:nowrap}
+.other-cards a:hover,.other-cards a:focus-visible{background:rgba(201,166,93,.2);border-color:var(--gold);color:#fbf8f1}
+.other-cards a:focus-visible{outline:2px solid var(--gold-l);outline-offset:2px}
+
+/* 앞면 — 어원 쪼개기 */
+.term-split{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 7px;margin-top:8px;max-width:100%;font-size:clamp(13px,1.9vw,16px);font-weight:800;color:#d7deec;line-height:1.5;letter-spacing:.005em;word-break:keep-all;overflow-wrap:anywhere}
+.term-split .split-label{flex:0 0 auto;font-size:10.5px;font-weight:900;letter-spacing:.1em;color:#12203b;background:var(--gold-l);border-radius:6px;padding:2px 6px}
+.term-split .split-txt{min-width:0}
+.term-split .plus{color:var(--gold);font-weight:900;margin:0 1px}
+
+/* 뒷면 — 뜻·예문(영어+한국어)·실무 포인트 */
+.bmeaning{font-size:clamp(17px,2.3vw,21px);line-height:1.42;font-weight:900;color:#fff}
+.bmeaning .bmkey{display:inline-block;font-size:1.1em;color:#fff;margin-right:2px}
+.bmeaning .bmdesc{font-size:.92em;font-weight:800;color:#dfe6f4;letter-spacing:-.005em}
+.bexample{display:block;background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:11px 13px}
+.bex-en{display:flex;gap:9px;align-items:flex-start;font-size:clamp(14.5px,1.9vw,16px);font-weight:700;color:#fff;line-height:1.5;letter-spacing:-.005em;word-break:keep-all;overflow-wrap:anywhere}
+.bex-en .blabel{flex:0 0 auto;margin-top:2px}
+.bex-ko{margin:7px 0 0 0;padding-left:2px;font-size:clamp(13px,1.7vw,14.5px);font-weight:600;color:#b7c3d9;line-height:1.5}
+.bgloss{font-size:clamp(13px,1.7vw,14px);color:#c3cde0;line-height:1.55}
+.glosspin{display:inline-block;margin-right:6px;font-size:10.5px;font-weight:900;letter-spacing:.05em;color:#ff9ac7;border:1px solid rgba(232,69,138,.5);background:rgba(232,69,138,.13);border-radius:6px;padding:1px 6px;vertical-align:1px;white-space:nowrap}
+
+/* 퀴즈 — 예문 빈칸·긴 선택지 */
+.qprompt .qex{display:block;margin-top:8px;font-size:.84em;font-weight:700;line-height:1.5;letter-spacing:-.005em;color:#ffd0e6}
+.qprompt .qlead{display:block;font-size:.82em;font-weight:800;color:#c3cde0;letter-spacing:.01em}
+.qopt{align-items:flex-start;line-height:1.42}
+.qopt .kbd{margin-top:2px}
+.qopt span:last-child{min-width:0;overflow-wrap:anywhere}
+.qfeedback .fb-ans{display:block;line-height:1.5}
+
+/* 안내 문구 · 푸터 링크 */
+.srcnote{max-width:760px;margin:16px auto 0;padding:0 6px;font-size:11px;color:#8b98b1;text-align:center;line-height:1.55}
+.foot-links{display:inline-flex;flex-wrap:wrap;gap:6px 18px;justify-content:center}
+@media (max-width:640px){
+  .other-cards{margin-bottom:12px;gap:6px 7px}
+  .other-cards a{font-size:11.5px;padding:4px 10px;min-height:30px}
+  .term-split{font-size:12.5px;gap:3px 6px;margin-top:6px}
+  .face{min-height:500px}
+  .bex-en{font-size:14px}
+  .bex-ko{font-size:12.5px}
+  .bgloss{font-size:12.5px}
+}
+
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <div class="brand"><span class="dot"></span>SOLLAB · APT MEMORY</div>
+    <div class="top-tools">
+      <a class="home-link" href="/">← 솔랩 홈으로</a>
+      <div class="top-right">LAW ENGLISH · 60</div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>로스쿨 영어 <span class="gold">암기 카드</span></h1>
+    <p class="sub">어원·조립 20 · 민사·계약·소송 20 · 형사·헌법·라틴 20 — 어원으로 쪼개 보고, 카드를 탭해 뜻과 예문을 확인하세요.</p>
+  </section>
+
+  <nav class="other-cards" aria-label="다른 무료 암기 카드">
+    <span class="other-label">다른 카드</span>
+    <a href="../medical/">의대 영어 핵심 100 →</a>
+    <a href="../naesin/">충남삼성고 내신 영어 45 →</a>
+  </nav>
+
+  <div class="tabs" role="tablist" aria-label="학습 모드">
+    <button class="tab active" data-tab="cards" role="tab" aria-selected="true" id="tabCards">암기 카드</button>
+    <button class="tab" data-tab="quiz" role="tab" aria-selected="false" id="tabQuiz">스피드 퀴즈</button>
+  </div>
+
+  <div class="progress-wrap" aria-label="외운 카드 진행률">
+    <div class="progress-top"><span>외운 카드</span><b id="masteredCount">0</b><span>/ 60</span><span class="pct" id="progressPct">0%</span></div>
+    <div class="meter"><div class="fill" id="meterFill"></div></div>
+  </div>
+
+  <div class="filters" id="filters" role="group" aria-label="카테고리 필터">
+    <button class="chip active" data-filter="all">전체 <b>60</b></button>
+    <button class="chip" data-filter="etym">어원·조립 <b>20</b></button>
+    <button class="chip" data-filter="civil">민사·계약·소송 <b>20</b></button>
+    <button class="chip" data-filter="crim">형사·헌법·라틴 <b>20</b></button>
+  </div>
+
+  <!-- ───────────── 암기 카드 ───────────── -->
+  <main class="panel" id="panel-cards">
+    <div class="searchwrap">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#c3cde0" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.6-3.6"></path></svg>
+      <input id="search" type="search" inputmode="search" autocomplete="off" spellcheck="false" placeholder="영문 · 한글 · 예문 검색 (예: lawsuit · 위증 · consideration)" aria-label="카드 검색 — 영문, 한글, 예문으로 검색">
+      <button class="clear-btn" id="clearSearch" aria-label="검색어 지우기" type="button">✕</button>
+    </div>
+    <div class="statusrow">
+      <span class="counter" id="counter">1 / 60</span>
+      <span class="listnote" id="listNote">전체 60개</span>
+    </div>
+    <div class="stage">
+      <div class="flashcard" id="flashcard" tabindex="0" role="button" aria-pressed="false" aria-label="암기 카드 — 눌러서 뒤집기">
+        <div class="flip-inner">
+          <div class="face front" id="faceFront"></div>
+          <div class="face back" id="faceBack"></div>
+        </div>
+      </div>
+    </div>
+    <div class="controls">
+      <button class="btn ghost" id="prevBtn" type="button">← 이전</button>
+      <button class="btn primary" id="flipBtn" type="button">카드 뒤집기</button>
+      <button class="btn ghost" id="nextBtn" type="button">다음 →</button>
+      <button class="btn ghost" id="shuffleBtn" type="button">섞기</button>
+    </div>
+    <div class="mastered-row">
+      <button class="btn mastered" id="masteredBtn" type="button" aria-pressed="false">○ 외웠어요</button>
+      <span class="hint">Space 뒤집기 · ← → 카드 이동 · 1–4 퀴즈 정답</span>
+    </div>
+  </main>
+
+  <!-- ───────────── 스피드 퀴즈 ───────────── -->
+  <main class="panel hidden" id="panel-quiz">
+    <div class="quiz-stats">
+      <div class="qstat"><span>정답</span><b id="qCorrect">0</b></div>
+      <div class="qstat"><span>오답</span><b id="qWrong">0</b></div>
+      <div class="qstat"><span>연속 정답</span><b id="qStreak">0</b></div>
+      <div class="qstat"><span>문제</span><b id="qNum">1</b></div>
+    </div>
+    <div class="quiz-card">
+      <span class="qbadge">스피드 퀴즈 · 4지선다</span>
+      <h2 class="qprompt" id="qPrompt">문제를 준비하고 있어요…</h2>
+      <div class="qoptions" id="qOptions"></div>
+      <div class="qfeedback" id="qFeedback" hidden></div>
+      <button class="btn primary hidden" id="qNext" type="button">다음 문제 →</button>
+    </div>
+    <div class="quiz-foot">
+      <span class="hint" id="qScope">전체 60개에서 출제 중</span>
+      <button class="btn ghost" id="qRestart" type="button">퀴즈 다시 시작</button>
+    </div>
+  </main>
+
+  <p class="srcnote" style="margin-top:22px">공개된 일반 법률 영어·라틴 어원 지식을 바탕으로 자체 정리한 학습용 카드입니다. 법률 자문이나 시험 범위 안내가 아닙니다.</p>
+
+  <footer class="foot">SOLLAB · APT MEMORY — 로스쿨 영어 핵심 60 · 어원·조립 20 · 민사·계약·소송 20 · 형사·헌법·라틴 20 · sollabsc.site<br><span class="foot-links"><a class="foot-link" href="/">← 솔랩 홈으로</a><a class="foot-link" href="../medical/">의대 영어 카드 →</a><a class="foot-link" href="../naesin/">충남삼성고 내신 영어 카드 →</a></span></footer>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+  var CARDS = [{"no": 1, "cat": "etym", "catKo": "어원·조립", "subKo": "소송·재판", "term": "lawsuit", "split": "law(법) + suit(소송)", "pron": "/ˈlɔːsuːt/ 로우수트", "meaning": "소송 — 법원에 청구를 제기해 권리나 다툼을 판단받는 절차", "example": "She filed a lawsuit against the manufacturer for breach of warranty.", "exampleKo": "그녀는 품질보증 위반을 이유로 제조사에 소송을 제기했다.", "breakdown": "law(법) + suit(소송) → 법정에서 벌이는 다툼 = 소송", "gloss": "'sue'(동사)의 명사형이 아니라 'suit'에서 온 말 — 'file a lawsuit'(소송 제기)로 짝지어 기억.", "tip": "'suit'는 양복만이 아니라 '소송·청구'라는 뜻도 있어요.", "say": "lawsuit"}, {"no": 2, "cat": "etym", "catKo": "어원·조립", "subKo": "계약 기초", "term": "contract", "split": "con(함께) + tract(끌다)", "pron": "/ˈkɑːntrækt/ 칸트랙트", "meaning": "계약 — 둘 이상이 법적 구속력을 갖는 의무를 약속한 합의", "example": "Both parties signed the contract after reviewing the terms.", "exampleKo": "양측은 조건을 검토한 뒤 계약서에 서명했다.", "breakdown": "con(함께) + tract(끌다) → 서로 끌어당겨 묶은 약속 = 계약", "gloss": "명사는 'CON-tract'(계약), 동사는 'con-TRACT'(체결하다)로 강세가 달라짐 — 'enter into a contract'.", "tip": "tract = 끌다 → tractor(트랙터), attract(끌어당기다)와 같은 어족.", "say": "contract"}, {"no": 3, "cat": "etym", "catKo": "어원·조립", "subKo": "재판·평결", "term": "verdict", "split": "ver(진실) + dict(말하다)", "pron": "/ˈvɜːrdɪkt/ 버딕트", "meaning": "평결 — 배심원단이 재판 끝에 사실을 최종 판단해 내리는 결론", "example": "The jury returned a verdict of not guilty after three hours.", "exampleKo": "배심원단은 세 시간 만에 무죄 평결을 내렸다.", "breakdown": "ver(진실) + dict(말하다) → 진실을 말함 = 평결", "gloss": "배심원의 'verdict'(평결)와 판사의 'judgment'(판결)를 구별 — 'return/reach a verdict'.", "tip": "ver(진실)는 verify(확인하다), dict(말)는 dictionary(사전)와 같은 뿌리.", "say": "verdict"}, {"no": 4, "cat": "etym", "catKo": "어원·조립", "subKo": "법원 권한", "term": "jurisdiction", "split": "jur(법) + dict(말하다) + -ion", "pron": "/ˌdʒʊrɪsˈdɪkʃn/ 주리스딕션", "meaning": "관할(권) — 특정 법원이나 기관이 사건을 다룰 수 있는 권한과 범위", "example": "The court ruled that it lacked jurisdiction over the overseas dispute.", "exampleKo": "법원은 해외 분쟁에 대한 관할권이 없다고 판단했다.", "breakdown": "jur(법) + dict(말하다) + -ion → 법을 선언할 수 있는 권한 = 관할(권)", "gloss": "'over a person/claim'(대인·사물 관할), 'subject-matter jurisdiction' — 'lack/have jurisdiction'.", "tip": "jur = law → jury(배심), jurist(법학자), justice와 연결.", "say": "jurisdiction"}, {"no": 5, "cat": "etym", "catKo": "어원·조립", "subKo": "소송 당사자", "term": "plaintiff", "split": "plaint(불평) + -iff(사람)", "pron": "/ˈpleɪntɪf/ 플레인티프", "meaning": "원고 — 민사소송에서 법원에 소를 제기한 쪽", "example": "The plaintiff must prove that the defendant breached the agreement.", "exampleKo": "원고는 피고가 합의를 위반했음을 입증해야 한다.", "breakdown": "plaint(탄원·불평) + -iff(사람) → 법정에 호소하는 사람 = 원고", "gloss": "형사사건의 공소 측은 'prosecutor'(검사) — 'complaint'(소장·고소)와 같은 뿌리.", "tip": "complain(불평하다)의 'plaint' — 불평을 들고 법정에 간 사람이 원고.", "say": "plaintiff"}, {"no": 6, "cat": "etym", "catKo": "어원·조립", "subKo": "소송 당사자", "term": "defendant", "split": "de(맞서) + fend(막다) + -ant(사람)", "pron": "/dɪˈfendənt/ 디펜던트", "meaning": "피고 — 소송이나 공소로 상대가 된 사람 (민사 피고·형사 피고인)", "example": "The defendant denied the allegations in a written answer.", "exampleKo": "피고는 서면 답변서에서 혐의를 부인했다.", "breakdown": "de(맞서) + fend(막다) + -ant(사람) → 소에 맞서 방어하는 사람 = 피고", "gloss": "형사에서 'the accused'도 쓰지만 법원 문서는 보통 'defendant' — 'defend'(방어하다)와 함께.", "tip": "fend off(막아내다)의 fend — '맞서 쳐내는 사람'.", "say": "defendant"}, {"no": 7, "cat": "etym", "catKo": "어원·조립", "subKo": "증거·증언", "term": "testimony", "split": "testis(증인) + -mony(말)", "pron": "/ˈtestɪmoʊni/ 테스티모니", "meaning": "증언 — 증인이 선서한 뒤 법정에서 하는 진술", "example": "Her testimony was consistent with the security camera footage.", "exampleKo": "그녀의 증언은 보안 카메라 영상과 일치했다.", "breakdown": "testis(증인) + -mony(말·상태) → 증인의 말 = 증언", "gloss": "'give/offer testimony'(증언하다), 'under oath'(선서 하에), 동사 'testify'.", "tip": "라틴어 testis(증인) — 'test'가 들어간 단어도 여기서 비롯.", "say": "testimony"}, {"no": 8, "cat": "etym", "catKo": "어원·조립", "subKo": "법원(法源)", "term": "statute", "split": "stat(서다) + -ute", "pron": "/ˈstætʃuːt/ 스태추트", "meaning": "성문법 — 입법기관이 정식으로 통과시켜 문서로 세운 법률", "example": "The statute of limitations bars claims filed after three years.", "exampleKo": "소멸시효 법령은 3년이 지난 청구를 막는다.", "breakdown": "stat(서다) + -ute → 세워 놓은 규칙 = 성문법(법률)", "gloss": "'statute of limitations'(소멸시효), 'statutory'(법률의) — 판례법(case law)과 대비.", "tip": "statue(조각상)와 철자 하나 차이 — 법은 'statute'.", "say": "statute"}, {"no": 9, "cat": "etym", "catKo": "어원·조립", "subKo": "강제 절차", "term": "subpoena", "split": "sub(아래) + poena(벌)", "pron": "/səˈpiːnə/ 서피나", "meaning": "소환장 — 법원이 증인 출석이나 증거 제출을 명하는 문서", "example": "The witness received a subpoena to appear in court next Monday.", "exampleKo": "그 증인은 다음 주 월요일 법정 출석을 명하는 소환장을 받았다.", "breakdown": "sub(아래) + poena(벌) → 벌을 내리겠다는 경고장 = 소환장", "gloss": "'subpoena duces tecum'(증거 제출 명령), 'issue/serve a subpoena'(발부·송달).", "tip": "poena = 벌 → penal(형벌의), penalty(처벌)와 어족. 'p'는 묵음.", "say": "subpoena"}, {"no": 10, "cat": "etym", "catKo": "어원·조립", "subKo": "구제 명령", "term": "injunction", "split": "in(안) + jung(붙이다) + -tion", "pron": "/ɪnˈdʒʌŋkʃn/ 인정션", "meaning": "금지·이행 명령 — 법원이 특정 행동을 하지 말라(또는 하라)고 명하는 재판", "example": "The company sought an injunction to stop the former employee from using its trade secrets.", "exampleKo": "회사는 전 직원이 영업비밀을 쓰지 못하게 하는 금지명령을 신청했다.", "breakdown": "in(안) + jung(붙이다) + -tion → 법적으로 묶어 둠 = 금지명령", "gloss": "'preliminary injunction'(가처분), 'permanent injunction'(본안 금지), 'seek/grant an injunction'.", "tip": "'join'(연결)과 같은 뿌리 — '묶어 두는' 명령.", "say": "injunction"}, {"no": 11, "cat": "etym", "catKo": "어원·조립", "subKo": "형사 항변", "term": "alibi", "split": "al(다른) + ibi(곳)", "pron": "/ˈæləbaɪ/ 앨러바이", "meaning": "알리바이 — 사건 당시 다른 곳에 있었다는 피고인의 항변·증거", "example": "The defendant's alibi was supported by two eyewitnesses.", "exampleKo": "피고의 알리바이는 두 목격자의 증언으로 뒷받침되었다.", "breakdown": "al(다른) + ibi(그곳) → '다른 곳에' = 현장에 없었다는 항변", "gloss": "라틴어 부사가 그대로 명사가 됨 — 'establish/prove an alibi'(알리바이를 입증하다).", "tip": "'al-'(다른) + 'ibi'(그곳) — 말 그대로 '다른 곳'.", "say": "alibi"}, {"no": 12, "cat": "etym", "catKo": "어원·조립", "subKo": "증인 범죄", "term": "perjury", "split": "per(거짓) + jur(맹세)", "pron": "/ˈpɜːrdʒəri/ 퍼저리", "meaning": "위증 — 선서한 뒤 사실이 아닌 것을 고의로 말하는 범죄", "example": "He was charged with perjury after contradicting his earlier testimony.", "exampleKo": "그는 앞선 증언과 모순된 말을 한 뒤 위증 혐의로 기소되었다.", "breakdown": "per(거짓으로) + jur(맹세) → 거짓 맹세 = 위증", "gloss": "'commit perjury', 'perjure oneself'(위증하다) — 선서를 깨면 별도의 범죄.", "tip": "jur = 맹세 → jury(선서한 배심원)와 같은 어족.", "say": "perjury"}, {"no": 13, "cat": "etym", "catKo": "어원·조립", "subKo": "판례", "term": "precedent", "split": "pre(앞) + ced(가다) + -ent", "pron": "/ˈpresɪdənt/ 프레시던트", "meaning": "선례 — 앞선 판결 중 같은 문제를 판단할 때 기준으로 따르는 것", "example": "The appellate court followed a precedent set twenty years earlier.", "exampleKo": "항소법원은 20년 전에 세워진 선례를 따랐다.", "breakdown": "pre(앞) + ced(가다) + -ent → 앞서 간 것 = 선례", "gloss": "'set a precedent'(선례를 세우다), 'binding precedent'(구속력 있는 선례).", "tip": "ced = 가다 → proceed, precede와 같은 길.", "say": "precedent"}, {"no": 14, "cat": "etym", "catKo": "어원·조립", "subKo": "소송 절차", "term": "litigation", "split": "litig(다투다) + -ation", "pron": "/ˌlɪtɪˈɡeɪʃn/ 리터게이션", "meaning": "소송 절차 — 당사자 사이 분쟁을 법원에서 다투는 절차 전반", "example": "The dispute was resolved through litigation rather than negotiation.", "exampleKo": "그 분쟁은 협상이 아니라 소송으로 해결되었다.", "breakdown": "litig(다투다) + -ation → 법정 다툼 = 소송(절차)", "gloss": "'litigate'(소송하다), 'litigant'(소송 당사자), 'litigation cost'(소송비용).", "tip": "'litigate' = 법(lis) + 행하다(agere) → 법으로 다투다.", "say": "litigation"}, {"no": 15, "cat": "etym", "catKo": "어원·조립", "subKo": "선서 문서", "term": "affidavit", "split": "ad(로) + fid(믿다) + -avit", "pron": "/ˌæfɪˈdeɪvɪt/ 애퍼데이빗", "meaning": "선서진술서 — 선서하고 작성해 공증받은 사실 진술 서면", "example": "She submitted an affidavit describing what she saw that night.", "exampleKo": "그녀는 그날 밤 본 것을 적은 선서진술서를 제출했다.", "breakdown": "ad(로) + fid(믿다) → 믿을 수 있게 선서한 문서 = 진술서", "gloss": "'swear/file an affidavit' — 법정 밖 문서지만 선서가 들어가 거짓이면 위증 책임.", "tip": "fid = 믿다 → fidelity(신의), confide(신뢰하다)와 같은 뿌리.", "say": "affidavit"}, {"no": 16, "cat": "etym", "catKo": "어원·조립", "subKo": "재판 외 해결", "term": "arbitration", "split": "arbit(판단) + -ation", "pron": "/ˌɑːrbɪˈtreɪʃn/ 아비트레이션", "meaning": "중재 — 법원 재판 대신 중립적 중재인이 내리는 구속력 있는 판정", "example": "The contract requires the parties to submit any dispute to arbitration.", "exampleKo": "그 계약은 당사자들이 모든 분쟁을 중재에 회부하도록 정하고 있다.", "breakdown": "arbit(판단) + -ation → 제3자가 판단함 = 중재", "gloss": "'binding arbitration'(구속력 있는 중재), 'arbitration clause'(중재 조항), 'arbitrator'(중재인).", "tip": "'arbitrary'(임의의)와 같은 '판단' 뿌리 — 다만 중재는 법이 인정하는 정식 절차.", "say": "arbitration"}, {"no": 17, "cat": "etym", "catKo": "어원·조립", "subKo": "기소", "term": "indictment", "split": "in(안) + dict(말하다) + -ment", "pron": "/ɪnˈdaɪtmənt/ 인다이트먼트", "meaning": "기소 — 검사가 중범죄 혐의로 공식 기소하는 절차이자 문서", "example": "The grand jury returned an indictment against two former executives.", "exampleKo": "대배심은 두 전 임원에 대한 기소장을 내놓았다.", "breakdown": "in(안으로) + dict(말하다) + -ment → 혐의를 공식 선언 = 기소", "gloss": "연방 중범죄는 대배심 'indictment', 경범죄는 'information' — 'hand down/return an indictment'.", "tip": "dict = 말하다 → verdict, dictionary와 같은 어족. 'c'는 묵음.", "say": "indictment"}, {"no": 18, "cat": "etym", "catKo": "어원·조립", "subKo": "평결", "term": "acquittal", "split": "ac(로) + quit(자유) + -al", "pron": "/əˈkwɪtl/ 어쿼털", "meaning": "무죄 선고 — 혐의가 입증되지 않아 피고인을 놓아주는 판결", "example": "The jury's acquittal ended the three-week trial.", "exampleKo": "배심원단의 무죄 선고로 3주간의 재판이 끝났다.", "breakdown": "ac(로) + quit(자유·면제) + -al → 혐의에서 풀어줌 = 무죄 선고", "gloss": "동사 'acquit' — 'acquit the defendant of the charge', 반대는 'conviction'(유죄 판결).", "tip": "quit(놓아주다) → '죄에서 놓아주다' = 무죄.", "say": "acquittal"}, {"no": 19, "cat": "etym", "catKo": "어원·조립", "subKo": "상소", "term": "appeal", "split": "ap(로) + pel(밀다)", "pron": "/əˈpiːl/ 어필", "meaning": "항소·상소 — 판결에 불복해 상급 법원에 다시 심리를 청구하는 것", "example": "The losing party filed an appeal with the state supreme court.", "exampleKo": "패소한 당사자는 주 대법원에 상소를 제기했다.", "breakdown": "ap(로) + pel(밀다) → 상급 법원으로 밀어 올림 = 항소·상소", "gloss": "'file an appeal', 'appeal a judgment', 'on appeal'(상소심에서), 'appellate court'(항소법원).", "tip": "pel = 밀다 → compel(강제하다), propel(추진하다)와 어족.", "say": "appeal"}, {"no": 20, "cat": "etym", "catKo": "어원·조립", "subKo": "기소", "term": "prosecute", "split": "pro(앞) + sequ(따르다) + -ute", "pron": "/ˈprɑːsɪkjuːt/ 프라서큐트", "meaning": "기소하다 — 검사가 혐의를 법정에서 추궁하고 입증하다", "example": "The district attorney decided to prosecute the case as a felony.", "exampleKo": "지방검사는 그 사건을 중범죄로 기소하기로 결정했다.", "breakdown": "pro(앞으로) + sequ(따르다) → 법을 따라 추궁함 = 기소하다", "gloss": "'prosecution'(검찰·기소), 'prosecutor'(검사), 'fail to prosecute'.", "tip": "sequ = 따르다 → pursue(추구하다), sequence(순서)와 같은 뿌리.", "say": "prosecute"}, {"no": 21, "cat": "civil", "catKo": "민사·계약·소송", "subKo": "불법행위", "term": "tort", "split": "tort(비틀다)", "pron": "/tɔːrt/ 토트", "meaning": "불법행위 — 계약과 무관하게 법적 주의의무를 위반해 남에게 손해를 입히는 것", "example": "The injured driver sued the company for the tort of negligence.", "exampleKo": "다친 운전자는 과실이라는 불법행위를 이유로 회사를 상대로 소송했다.", "breakdown": "tort(비틀다·왜곡) → 법이 정한 선을 비틂 = 불법행위", "gloss": "'tort law'(불법행위법), 'tortfeasor'(불법행위자) — 계약 위반(breach)과 구별.", "tip": "라틴어 'tortus(비틀린)' — 과실·명예훼손·제조물책임을 모두 아울러요.", "say": "tort"}, {"no": 22, "cat": "civil", "catKo": "민사·계약·소송", "subKo": "과실 책임", "term": "negligence", "split": "neg(부정) + lig(고르다) + -ence", "pron": "/ˈneɡlɪdʒəns/ 네글리전스", "meaning": "과실 — 통상인이라면 할 주의를 다하지 않아 손해가 생긴 것", "example": "The court found the clinic liable for negligence in failing to monitor the patient.", "exampleKo": "법원은 환자를 살피지 않은 과실에 대해 진료소에 책임이 있다고 판단했다.", "breakdown": "neg(부정) + lig(고르다) + -ence → 돌보지 않음 = 과실", "gloss": "입증 요소는 'duty of care + breach + causation + damages' — 'gross negligence'(중과실).", "tip": "'neglect'(소홀히 하다)와 같은 뿌리 — 형용사는 'negligent'.", "say": "negligence"}, {"no": 23, "cat": "civil", "catKo": "민사·계약·소송", "subKo": "책임·채무", "term": "liability", "split": "li(묶다) + -abil(할 수 있는) + -ity", "pron": "/ˌlaɪəˈbɪləti/ 라이어빌리티", "meaning": "법적 책임 — 손해를 배상하거나 채무를 이행해야 하는 의무", "example": "The manufacturer accepted liability for the defective battery.", "exampleKo": "제조사는 결함 배터리에 대한 법적 책임을 인정했다.", "breakdown": "li(묶다) + -abil + -ity → 법에 묶인 상태 = 책임·채무", "gloss": "'liability'는 책임·부채, 'liable for'(~에 책임 있는), 'joint and several liability'(연대책임).", "tip": "'ligate'(묶다) → 'oblige'(의무를 지우다)와 같은 어족.", "say": "liability"}, {"no": 24, "cat": "civil", "catKo": "민사·계약·소송", "subKo": "배상금", "term": "damages", "split": "dam(손해) + -ages(돈)", "pron": "/ˈdæmɪdʒɪz/ 대미지스", "meaning": "손해배상금 — 법원이 원고의 손해를 보전하도록 피고에게 내라는 돈", "example": "The jury awarded the plaintiff $50,000 in damages.", "exampleKo": "배심원단은 원고에게 5만 달러의 손해배상을 지급하라고 평결했다.", "breakdown": "dam(손해) + -ages → 손해를 메우는 돈 = 배상금 (복수형 관용)", "gloss": "'compensatory'(보전적), 'punitive'(징벌적) — 'damages'는 복수로 '배상금', 'damage'는 '손해'.", "tip": "돈이므로 항상 복수 — 'award damages'(배상금을 명하다).", "say": "damages"}, {"no": 25, "cat": "civil", "catKo": "민사·계약·소송", "subKo": "계약 위반", "term": "breach", "split": "breach(깨다) ← break", "pron": "/briːtʃ/ 브리치", "meaning": "위반 — 계약상 또는 법적 의무를 지키지 않은 것", "example": "Failure to deliver the goods on time was a clear breach of contract.", "exampleKo": "제때 물건을 인도하지 않은 것은 명백한 계약 위반이었다.", "breakdown": "break(깨다) → 약속을 깨뜨림 = 위반", "gloss": "'breach of contract'(계약 위반), 'material breach'(중대한 위반), 'breach of fiduciary duty'.", "tip": "'break'와 같은 말 — 맞춤이 아니라 깨뜨린 것.", "say": "breach"}, {"no": 26, "cat": "civil", "catKo": "민사·계약·소송", "subKo": "신임 의무", "term": "fiduciary", "split": "fid(믿다) + -uciary(의)", "pron": "/fɪˈduːʃieri/ 피듀시어리", "meaning": "수탁자(의) — 타인의 이익을 위해 선의와 충실로 행동해야 하는 지위·사람", "example": "A director owes a fiduciary duty to the corporation and its shareholders.", "exampleKo": "이사는 회사와 주주에게 수탁자 의무를 진다.", "breakdown": "fid(믿다) + -uciary → 믿음을 맡은 = 수탁자(의)", "gloss": "'fiduciary duty'(충실·주의 의무), 'fiduciary relationship' — 핵심은 '신뢰(trust)'.", "tip": "fid = 믿다 → fidelity(충실), confide(신뢰를 털어놓다).", "say": "fiduciary"}, {"no": 27, "cat": "civil", "catKo": "민사·계약·소송", "subKo": "계약 요건", "term": "consideration", "split": "con(함께) + sider(고려) + -ation", "pron": "/kənˌsɪdəˈreɪʃn/ 컨시더레이션", "meaning": "약인 — 계약이 성립하려면 양쪽이 서로 주고받아야 하는 대가", "example": "The promise to pay $500 was supported by consideration from the buyer.", "exampleKo": "500달러를 지급한다는 약속은 매수인의 약인이 있어 유효했다.", "breakdown": "con(함께) + sider(고려) + -ation → 서로 주고받는 고려 = 약인", "gloss": "계약 성립 요건 'offer + acceptance + consideration' — 'past consideration'은 약인이 아님.", "tip": "'consider'(고려하다)와 같은 말 — 서로 생각할 만한 '값'.", "say": "consideration"}, {"no": 28, "cat": "civil", "catKo": "민사·계약·소송", "subKo": "형평법", "term": "estoppel", "split": "es(아주) + top(막다) + -el", "pron": "/ɪˈstɑːpl/ 에스타펄", "meaning": "금반언 — 앞선 말이나 행동에 모순되는 주장을 법정에서 못 하게 막는 원칙", "example": "The landlord was barred by estoppel from denying the lease extension.", "exampleKo": "임대인은 금반언 원칙에 따라 임대 연장을 부인할 수 없었다.", "breakdown": "es(아주) + top(막다) + -el → 모순된 주장을 막아 세움 = 금반언", "gloss": "'promissory estoppel'(약속적 금반언), 'equitable estoppel', 'barred by estoppel'.", "tip": "'stop'과 같은 뿌리 — '이제 와서 말 바꾸지 못하게 막는 것'.", "say": "estoppel"}, {"no": 29, "cat": "civil", "catKo": "민사·계약·소송", "subKo": "권리 포기", "term": "waiver", "split": "waive(포기) + -er", "pron": "/ˈweɪvər/ 웨이버", "meaning": "권리 포기 — 알고도 권리를 주장하지 않겠다고 스스로 포기하는 것", "example": "Signing the form did not amount to a waiver of her right to sue.", "exampleKo": "그 서류에 서명했다고 해서 그녀의 소권을 포기한 것은 아니었다.", "breakdown": "waive(포기) + -er → 포기의 뜻 = 권리 포기(서면)", "gloss": "'waive a right'(권리를 포기하다), 'a waiver of liability'(책임 면제 각서).", "tip": "'waiver'(포기)와 'waver'(흔들리다) — 'i' 하나 차이!", "say": "waiver"}, {"no": 30, "cat": "civil", "catKo": "민사·계약·소송", "subKo": "면책·보상", "term": "indemnity", "split": "in(부정) + demn(손해) + -ity", "pron": "/ɪnˈdemnəti/ 인뎀너티", "meaning": "손해보상·면책 — 제3자의 청구로 생긴 손해를 상대가 대신 물어 주기로 한 약속", "example": "The contract includes an indemnity clause covering all claims arising from the work.", "exampleKo": "그 계약에는 공사로 생기는 모든 청구를 보상하는 면책 조항이 들어 있다.", "breakdown": "in(부정) + demn(손해) + -ity → 손해가 없게 함 = 보상·면책", "gloss": "'indemnity clause'(면책 조항), 'indemnify A against B'(A를 B로부터 면책하다).", "tip": "'damn'(손해·비난)과 같은 뿌리 — 손해를 덜어 주는 것.", "say": "indemnity"}, {"no": 31, "cat": "civil", "catKo": "민사·계약·소송", "subKo": "면책 사유", "term": "force majeure", "split": "force(힘) + majeure(더 큰)", "pron": "/fɔːrs mæˈʒɜːr/ 포스 마저", "meaning": "불가항력 — 천재지변·전쟁처럼 당사자가 피할 수 없는 예외적 사건", "example": "The flooding was treated as force majeure, excusing the delay in delivery.", "exampleKo": "홍수는 불가항력으로 인정되어 인도 지연의 책임이 면제되었다.", "breakdown": "force(힘) + majeure(더 큰) → 통제 밖의 더 큰 힘 = 불가항력", "gloss": "'force majeure clause'(불가항력 조항) — 사건이 계약 이행을 '불가능·현저히 곤란'하게 해야.", "tip": "프랑스어 법률 용어 — 'major'(더 큰)와 같은 라틴어 어원.", "say": "force majeure"}, {"no": 32, "cat": "civil", "catKo": "민사·계약·소송", "subKo": "분쟁 해결", "term": "settlement", "split": "settle(정하다) + -ment", "pron": "/ˈsetlmənt/ 세틀먼트", "meaning": "합의 — 재판 전이나 중에 양쪽이 조건을 정해 분쟁을 끝내는 것", "example": "The parties reached a settlement before the trial began.", "exampleKo": "양측은 재판이 시작되기 전에 합의에 이르렀다.", "breakdown": "settle(정하다) + -ment → 다툼을 정리 = 합의·화해", "gloss": "'settle a case', 'settlement agreement', 'out-of-court settlement'(법정 밖 합의).", "tip": "'settle'(정착하다) → 다툼을 자리 잡아 끝내는 것.", "say": "settlement"}, {"no": 33, "cat": "civil", "catKo": "민사·계약·소송", "subKo": "증거개시", "term": "discovery", "split": "dis(떼어) + cover(덮다) + -y", "pron": "/dɪˈskʌvəri/ 디스커버리", "meaning": "증거개시 — 재판 전에 양쪽이 가진 증거·기록을 서로 공개·교환하는 절차", "example": "During discovery, the plaintiff obtained the company's internal emails.", "exampleKo": "증거개시 절차에서 원고는 회사의 내부 이메일을 확보했다.", "breakdown": "dis(떼어) + cover(덮다) + -y → 덮개를 벗김 = 증거개시", "gloss": "'discovery request', 'requests for production' — 'deposition'도 discovery의 한 방법.", "tip": "'discover'(발견)가 법정에선 '상대 증거를 열어 보는 절차'.", "say": "discovery"}, {"no": 34, "cat": "civil", "catKo": "민사·계약·소송", "subKo": "증인신문", "term": "deposition", "split": "de(내려) + posit(놓다) + -ion", "pron": "/ˌdepəˈzɪʃn/ 디퍼지션", "meaning": "증인신문 — 재판 밖에서 변호사가 증인을 선서 하에 신문해 기록하는 절차", "example": "Her deposition lasted four hours and was transcribed by a court reporter.", "exampleKo": "그녀의 증인신문은 네 시간 동안 이어졌고 법정 속기사가 기록했다.", "breakdown": "de(내려) + posit(놓다) + -ion → 말을 내려놓아 기록함 = 증언 녹취", "gloss": "'take/notice a deposition', 'deponent'(진술인) — 법정 증언(testimony)과 구별.", "tip": "'position'을 '내려놓다' → 기록으로 남기는 증언.", "say": "deposition"}, {"no": 35, "cat": "civil", "catKo": "민사·계약·소송", "subKo": "약식판결", "term": "summary judgment", "split": "summary(요약) + judgment(판결)", "pron": "/ˈsʌməri ˈdʒʌdʒmənt/ 서머리 저지먼트", "meaning": "약식판결 — 다툼의 여지가 없는 부분은 재판 없이 법원이 바로 내리는 판결", "example": "The court granted summary judgment because there was no genuine dispute of material fact.", "exampleKo": "중요한 사실에 다툼이 없다는 이유로 법원은 약식판결을 내렸다.", "breakdown": "summary(요약) + judgment(판결) → 사실 다툼이 없어 바로 내리는 판단", "gloss": "'move for summary judgment'(신청), 핵심 기준은 'no genuine issue of material fact'.", "tip": "배심원 재판을 건너뛰는 '요약' 판결 — 서류만으로 판단.", "say": "summary judgment"}, {"no": 36, "cat": "civil", "catKo": "민사·계약·소송", "subKo": "소송 요건", "term": "standing", "split": "stand(서다) + -ing", "pron": "/ˈstændɪŋ/ 스탠딩", "meaning": "원고적격 — 소송을 제기할 수 있는 법적 이해관계와 자격", "example": "The plaintiff lacked standing because he had not suffered any concrete injury.", "exampleKo": "원고는 구체적 손해를 입지 않아 소송을 제기할 자격이 없었다.", "breakdown": "stand(서다) + -ing → 법정에 설 수 있는 자격 = 원고적격", "gloss": "연방법원 요건 'injury in fact + causation + redressability' — 'have standing to sue'.", "tip": "'법정에 설 자격' — 'standing to sue'로 외우기.", "say": "standing"}, {"no": 37, "cat": "civil", "catKo": "민사·계약·소송", "subKo": "소송 요건", "term": "mootness", "split": "moot(논쟁) + -ness", "pron": "/ˈmuːtnəs/ 무트니스", "meaning": "소의 이익 상실 — 사건이 이미 해결돼 법원이 판단해도 소용없게 된 상태", "example": "The case was dismissed on grounds of mootness after the policy was repealed.", "exampleKo": "정책이 폐지된 뒤 그 사건은 소의 이익이 없다는 이유로 각하되었다.", "breakdown": "moot(논쟁) + -ness → 다툴 실익이 없음 = 소의 이익 상실", "gloss": "'moot'(판단 실익이 없는), 'moot court'(모의 법정) — 'standing'과 함께 심리 요건.", "tip": "미국 로스쿨 'moot court'의 그 'moot' — '이미 지나가 버린 다툼'.", "say": "mootness"}, {"no": 38, "cat": "civil", "catKo": "민사·계약·소송", "subKo": "입증책임", "term": "burden of proof", "split": "burden(짐) + of(의) + proof(증명)", "pron": "/ˈbɜːrdn əv pruːf/ 버든 오브 프루프", "meaning": "입증책임 — 사실을 증명해야 하는 쪽의 의무 (민사는 우월한 증거, 형사는 합리적 의심을 넘는 증거)", "example": "The burden of proof in a civil case rests on the plaintiff.", "exampleKo": "민사사건에서 입증책임은 원고에게 있다.", "breakdown": "burden(짐) + of(의) + proof(증명) → 증명의 짐 = 입증책임", "gloss": "'bear the burden of proof', 'burden of production'(증거제출책임) — 'standard of proof'는 증명의 정도.", "tip": "'누가 짊어지는 짐이냐' — 민사는 원고, 형사는 검사.", "say": "burden of proof"}, {"no": 39, "cat": "civil", "catKo": "민사·계약·소송", "subKo": "헌법 원리", "term": "due process", "split": "due(마땅한) + process(절차)", "pron": "/duː ˈprɑːses/ 듀 프로세스", "meaning": "적법절차 — 생명·자유·재산을 빼앗기 전에 정당한 절차와 공정한 재판을 받을 권리", "example": "The court held that the suspension violated the employee's right to due process.", "exampleKo": "법원은 정직 처분이 직원의 적법절차 권리를 침해했다고 판단했다.", "breakdown": "due(마땅한) + process(절차) → 정당하게 받을 절차 = 적법절차", "gloss": "'procedural due process'(절차적), 'substantive due process'(실체적) — 수정헌법 제5·14조.", "tip": "'due' = '마땅히 받아야 할' — 'due date'의 due와 같은 뜻.", "say": "due process"}, {"no": 40, "cat": "civil", "catKo": "민사·계약·소송", "subKo": "구제수단", "term": "remedy", "split": "re(다시) + med(치유) + -y", "pron": "/ˈremədi/ 레머디", "meaning": "구제수단 — 권리를 침해당했을 때 법이 주는 해결책(배상금·금지명령·원상회복 등)", "example": "Damages are a legal remedy, while an injunction is an equitable remedy.", "exampleKo": "손해배상은 법적 구제수단이고, 금지명령은 형평법적 구제수단이다.", "breakdown": "re(다시) + med(치유) + -y → 다시 낫게 함 = 구제(수단)", "gloss": "'legal remedy'(금전배상), 'equitable remedy'(금지·이행명령), 'remedy a breach'(시정하다).", "tip": "med = 치유 → medicine(약)과 같은 뿌리 — 병을 고치듯 권리를 회복.", "say": "remedy"}, {"no": 41, "cat": "crim", "catKo": "형사·헌법·라틴", "subKo": "인권 구제", "term": "habeas corpus", "split": "habeas(가지라) + corpus(몸)", "pron": "/ˈheɪbiəs ˈkɔːrpəs/ 헤이비어스 코퍼스", "meaning": "인신보호영장 — 구금이 적법한지 법원이 심사하도록 구금자를 데려오라는 영장", "example": "The prisoner filed a petition for a writ of habeas corpus, claiming unlawful detention.", "exampleKo": "수감자는 불법 구금을 주장하며 인신보호영장 청구서를 제출했다.", "breakdown": "habeas(가지다) + corpus(몸) → '몸을 가져오라' = 인신보호영장", "gloss": "'writ of habeas corpus', 'habeas petition' — 구금의 적법성을 법원이 다시 심사.", "tip": "라틴어 명령문 그대로 — '네 몸을 내놓으라'.", "say": "habeas corpus"}, {"no": 42, "cat": "crim", "catKo": "형사·헌법·라틴", "subKo": "범죄 성립 요건", "term": "mens rea", "split": "mens(마음) + rea(유죄의)", "pron": "/ˌmenz ˈriːə/ 멘즈 레아", "meaning": "범의 — 범죄를 저지르려는 고의·인식 (목적·인식·무모·과실의 정도)", "example": "The prosecutor must prove both the actus reus and the mens rea of the offense.", "exampleKo": "검사는 범죄의 실행행위와 범의를 모두 입증해야 한다.", "breakdown": "mens(마음) + rea(유죄의) → 범죄를 향한 마음 = 범의", "gloss": "'guilty mind' — 'actus reus'와 짝을 이루는 범죄 성립 요건, 'strict liability'는 범의 불요.", "tip": "'mental'(정신)의 men — '마음'.", "say": "mens rea"}, {"no": 43, "cat": "crim", "catKo": "형사·헌법·라틴", "subKo": "범죄 성립 요건", "term": "actus reus", "split": "actus(행위) + reus(유죄의)", "pron": "/ˈæktəs ˈreɪəs/ 액터스 레이어스", "meaning": "실행행위 — 범죄의 객관적 행위·결과 (작위 또는 부작위)", "example": "Without an actus reus, the defendant's bad thoughts alone are not a crime.", "exampleKo": "실행행위가 없다면 피고의 나쁜 생각만으로는 범죄가 되지 않는다.", "breakdown": "actus(행위) + reus(유죄의) → 유죄의 근거가 되는 행위 = 실행행위", "gloss": "'act'(작위)와 'omission'(부작위 — 의무 있는 사람만) — 'mens rea'와 함께.", "tip": "'act'(행동)가 그대로 들어 있는 '액터스'.", "say": "actus reus"}, {"no": 44, "cat": "crim", "catKo": "형사·헌법·라틴", "subKo": "공익 활동", "term": "pro bono", "split": "pro(위해) + bono(공익)", "pron": "/ˌproʊ ˈboʊnoʊ/ 프로 보노", "meaning": "무료 법률봉사 — 변호사가 돈을 받지 않고 공익을 위해 제공하는 법률 서비스", "example": "She spent her Fridays doing pro bono work for immigrants seeking asylum.", "exampleKo": "그녀는 금요일마다 망명을 구하는 이민자들을 위해 무료 법률봉사를 했다.", "breakdown": "pro(위해) + bono(공익·선) → 공익을 위해 = 무료 봉사", "gloss": "'pro bono legal services', 'pro bono work' — 명사·형용사로 줄여 씀.", "tip": "'bonus'(좋은 것)와 같은 'bon' 뿌리 — '돈 없이, 선을 위해'.", "say": "pro bono"}, {"no": 45, "cat": "crim", "catKo": "형사·헌법·라틴", "subKo": "선의", "term": "bona fide", "split": "bona(선한) + fide(믿음)", "pron": "/ˌboʊnə ˈfaɪdi/ 보나 파이디", "meaning": "선의의 — 속임수 없이 정직한; 'bona fide purchaser'는 대가를 주고 정직하게 산 사람", "example": "The court treated him as a bona fide purchaser who had no notice of the fraud.", "exampleKo": "법원은 사기를 알지 못한 선의의 매수인으로 그를 취급했다.", "breakdown": "bona(선한) + fide(믿음) → 좋은 믿음으로 = 선의의", "gloss": "'bona fide purchaser'(선의의 매수인), 'bona fide offer'(진정한 제안) — 반대는 'mala fide'(악의의).", "tip": "'fidelity'(신의)의 fide — '믿음이 좋은 쪽'.", "say": "bona fide"}, {"no": 46, "cat": "crim", "catKo": "형사·헌법·라틴", "subKo": "증거 기준", "term": "prima facie", "split": "prima(첫째) + facie(얼굴)", "pron": "/ˌpraɪmə ˈfeɪʃi/ 프라이마 페이시", "meaning": "일응의 — 반증이 없으면 그대로 인정될 만큼 표면상 충분한", "example": "The evidence presented was sufficient to establish a prima facie case of discrimination.", "exampleKo": "제시된 증거는 차별의 일응의 사건을 성립시키기에 충분했다.", "breakdown": "prima(첫째) + facie(얼굴) → 첫눈에 = 일응의", "gloss": "'prima facie case'(일응의 사건), 'prima facie evidence'(일응의 증거) — 반대 증거로 뒤집힐 수 있음.", "tip": "'face'의 라틴어 'facie' — '첫눈에 봐도 그렇다'.", "say": "prima facie"}, {"no": 47, "cat": "crim", "catKo": "형사·헌법·라틴", "subKo": "법원 의견", "term": "amicus curiae", "split": "amicus(친구) + curiae(법원의)", "pron": "/əˈmiːkəs ˈkjʊriˌaɪ/ 아미커스 큐리애", "meaning": "법정조언자 — 당사자가 아닌 제3자가 법원에 내는 의견서(관련 단체·전문가 등)", "example": "Several civil rights groups filed an amicus curiae brief supporting the appeal.", "exampleKo": "여러 시민권 단체가 상소를 지지하는 법정조언자 의견서를 제출했다.", "breakdown": "amicus(친구) + curiae(법원의) → 법원의 친구 = 조언자", "gloss": "'amicus brief'(조언 의견서), 'friend of the court' — 당사자가 아니므로 이해관계에 제한.", "tip": "'amigo'(친구)와 같은 라틴어 — '법원의 친구'.", "say": "amicus curiae"}, {"no": 48, "cat": "crim", "catKo": "형사·헌법·라틴", "subKo": "대법원 심리", "term": "certiorari", "split": "certior(더 확실한) + -ari(하게 하다)", "pron": "/ˌsɜːrʃiəˈreri/ 서셔러라이", "meaning": "상고심리영장 — 연방대법원이 하급법원 사건을 심리하도록 기록을 소환하는 명령", "example": "The Supreme Court denied the petition for certiorari, leaving the lower court's ruling in place.", "exampleKo": "대법원은 상고심리영장 청구를 기각해 하급법원의 판결이 그대로 유지되었다.", "breakdown": "certior(확실히 하다) + -ari → 기록을 소환해 확실히 함 = 심리영장", "gloss": "'petition for a writ of certiorari', 'cert. denied/granted' — 4명 이상 찬성 시 'grant'.", "tip": "'certain'(확실한)과 같은 'cert' 뿌리 — '확실히 하려고 기록을 올림'.", "say": "certiorari"}, {"no": 49, "cat": "crim", "catKo": "형사·헌법·라틴", "subKo": "선례 원칙", "term": "stare decisis", "split": "stare(서다) + decisis(결정된 것)", "pron": "/ˈsteri dɪˈsaɪsɪs/ 스테어리 디사이시스", "meaning": "선례구속 원칙 — 이미 확립된 판결에 기대어 같은 사안을 같은 방식으로 판단하는 원칙", "example": "Under stare decisis, the court followed its own ruling from a similar case.", "exampleKo": "선례구속 원칙에 따라 법원은 유사 사건에서 자신의 앞선 판결을 따랐다.", "breakdown": "stare(서다) + decisis(결정된 것) → 결정 위에 서다 = 선례를 따름", "gloss": "라틴어 관용구를 통째로 — 'precedent'(선례)의 구속력을 설명하는 원칙.", "tip": "'stand on decided things' — 결정된 것 위에 서 있다.", "say": "stare decisis"}, {"no": 50, "cat": "crim", "catKo": "형사·헌법·라틴", "subKo": "헌법 원칙", "term": "ex post facto", "split": "ex(에서) + post(후) + facto(사실)", "pron": "/ˌeks poʊst ˈfæktoʊ/ 엑스 포스트 팩토", "meaning": "사후법 — 행위 때는 적법했던 일을 나중에 처벌하는 법(헌법상 금지)", "example": "The new tax was struck down as an ex post facto law applying to earlier transactions.", "exampleKo": "새 세금은 이전 거래에 적용되는 사후법으로 무효가 되었다.", "breakdown": "ex(에서) + post(후) + facto(사실) → 사실 뒤에 만든 법 = 사후법", "gloss": "'ex post facto law' — 형사 불이익 소급입법 금지, 'ex post'(사후적으로)와 구별.", "tip": "반대말은 'ex ante'(사전에) — 'post'(뒤) + 'fact'(사실).", "say": "ex post facto"}, {"no": 51, "cat": "crim", "catKo": "형사·헌법·라틴", "subKo": "헌법 원칙", "term": "double jeopardy", "split": "double(둘) + jeopardy(위험)", "pron": "/ˌdʌbl ˈdʒepərdi/ 더블 제퍼디", "meaning": "이중처벌 금지 — 같은 범죄로 판결이 난 뒤 다시 재판하지 못하는 원칙", "example": "The retrial was barred by the protection against double jeopardy.", "exampleKo": "재심은 이중처벌 금지에 따라 허용되지 않았다.", "breakdown": "double(둘) + jeopardy(위험) → 같은 죄로 두 번 위험에 = 이중처벌 금지", "gloss": "수정헌법 제5조 — 'jeopardy attaches'(재판 시작으로 보호 개시), 무효재판·항소는 예외 가능.", "tip": "'jeopardy'(위험) — '같은 죄로 두 번 위험에 서지 않는다'.", "say": "double jeopardy"}, {"no": 52, "cat": "crim", "catKo": "형사·헌법·라틴", "subKo": "영장 기준", "term": "probable cause", "split": "probable(있을 법한) + cause(이유)", "pron": "/ˈprɑːbəbl kɔːz/ 프라버블 코즈", "meaning": "상당한 혐의 — 체포·수색영장 발부에 필요한, 합리적 사람이 믿을 만한 근거", "example": "The officer had probable cause to search the car after smelling burnt marijuana.", "exampleKo": "경찰관은 타는 대마 냄새를 맡은 뒤 차량을 수색할 상당한 혐의가 있었다.", "breakdown": "probable(있을 법한) + cause(이유) → 있을 법한 이유 = 상당한 혐의", "gloss": "영장 발부·체포 기준 — 'reasonable suspicion'(더 약한 기준)과 구별, 수정헌법 제4조.", "tip": "'probable'(있을 법한) — '가능성이 상당한 발걸음'.", "say": "probable cause"}, {"no": 53, "cat": "crim", "catKo": "형사·헌법·라틴", "subKo": "증명 기준", "term": "beyond a reasonable doubt", "split": "beyond(넘어) + reasonable(합리적) + doubt(의심)", "pron": "/bɪˈjɑːnd ə ˈriːznəbl daʊt/ 비욘드 어 리즈너블 다웃", "meaning": "합리적 의심을 넘는 증명 — 유죄 평결에 필요한 형사 증명의 가장 높은 기준", "example": "The evidence did not prove his guilt beyond a reasonable doubt.", "exampleKo": "증거는 합리적 의심을 넘는 그의 유죄를 입증하지 못했다.", "breakdown": "beyond(넘어) + reasonable(합리적) + doubt(의심) → 합리적 의심까지 넘어선 확신", "gloss": "'proof beyond a reasonable doubt' — 민사 'preponderance of the evidence'(우월한 증거)와 대비.", "tip": "'합리적 의심이 남지 않을 만큼' — 형사는 높은 문턱, 민사는 절반 넘으면.", "say": "beyond a reasonable doubt"}, {"no": 54, "cat": "crim", "catKo": "형사·헌법·라틴", "subKo": "범죄 분류", "term": "felony", "split": "felon(악한) + -y", "pron": "/ˈfeləni/ 펠러니", "meaning": "중범죄 — 통상 1년 이상의 징역형이 원칙인 중한 범죄(살인·강도 등)", "example": "Robbery is a felony punishable by several years in prison.", "exampleKo": "강도는 수년의 징역형에 처해질 수 있는 중범죄다.", "breakdown": "felon(악한·중죄) + -y → 중한 죄 = 중범죄", "gloss": "'felony' ↔ 'misdemeanor'(경범죄) — 주법에 따라 구분, 'felony conviction'(중죄 유죄).", "tip": "'felon'(중죄인) — 형량은 대개 1년 초과.", "say": "felony"}, {"no": 55, "cat": "crim", "catKo": "형사·헌법·라틴", "subKo": "범죄 분류", "term": "misdemeanor", "split": "mis(잘못) + demeanor(행실)", "pron": "/ˌmɪsdɪˈmiːnər/ 미스디미너", "meaning": "경범죄 — 중범죄보다 가벼워 통상 1년 이하의 징역·벌금에 처하는 범죄", "example": "Shoplifting a low-priced item may be charged as a misdemeanor.", "exampleKo": "저가 물품 절도는 경범죄로 기소될 수 있다.", "breakdown": "mis(잘못) + demeanor(행실) → 잘못된 행실 = 경범죄", "gloss": "'felony' ↔ 'misdemeanor' — 'petty offense'(위경죄)보다 무겁고 중죄보다 가벼움.", "tip": "'mis-'(잘못) + 'demeanor'(행실) — '잘못된 몸짓'.", "say": "misdemeanor"}, {"no": 56, "cat": "crim", "catKo": "형사·헌법·라틴", "subKo": "형사 절차", "term": "arraignment", "split": "ad(로) + range(줄) + -ment", "pron": "/əˈreɪnmənt/ 어레인먼트", "meaning": "공소사실 고지 — 피고인에게 혐의를 읽어 주고 유죄 여부를 답하게 하는 첫 절차", "example": "At his arraignment, the defendant pleaded not guilty.", "exampleKo": "공소사실 고지 절차에서 피고인은 무죄를 주장했다.", "breakdown": "ad(로) + range(줄·배열) + -ment → 법정에 맞춰 세움 = 공소사실 고지", "gloss": "'enter a plea'(답변하다) — 'plead guilty/not guilty', 보석·변호인 선임도 이때 논의.", "tip": "'arrange'(배열하다)와 같은 뿌리 — '법정에 줄 세워 놓는 것'.", "say": "arraignment"}, {"no": 57, "cat": "crim", "catKo": "형사·헌법·라틴", "subKo": "형사 절차", "term": "bail", "split": "bail(맡기다)", "pron": "/beɪl/ 베일", "meaning": "보석 — 재판 출석을 조건으로 보증금을 맡기고 구금에서 풀려나는 것", "example": "The judge released him on $10,000 bail until the trial.", "exampleKo": "판사는 재판까지 1만 달러 보석금으로 그를 석방했다.", "breakdown": "bail(맡기다·보증) → 출석 보증을 맡기고 풀어줌 = 보석(금)", "gloss": "'on bail'(보석으로), 'post/revoke bail', 'bail bondsman'(보석 보증인), 'jump bail'(보석 중 도주).", "tip": "'몸을 보증인에게 맡긴다' — 'bail out'(보석으로 빼내다).", "say": "bail"}, {"no": 58, "cat": "crim", "catKo": "형사·헌법·라틴", "subKo": "형사 절차", "term": "parole", "split": "par(약속) + ole(말)", "pron": "/pəˈroʊl/ 퍼로울", "meaning": "가석방 — 수형자가 남은 형기 일부를 조건부로 감독하에 보내주는 제도", "example": "He was released on parole after serving two-thirds of his sentence.", "exampleKo": "그는 형기의 3분의 2를 마친 뒤 가석방으로 석방되었다.", "breakdown": "par(말·약속) → 조건을 지키겠다는 말로 석방 = 가석방", "gloss": "'on parole'(가석방 중), 'parole board'(가석방위원회), 'parole violation'(조건 위반).", "tip": "'promise'(약속) — '나가도 된다는 조건부 약속'.", "say": "parole"}, {"no": 59, "cat": "crim", "catKo": "형사·헌법·라틴", "subKo": "면책", "term": "immunity", "split": "im(부정) + mun(의무) + -ity", "pron": "/ɪˈmjuːnəti/ 이뮤너티", "meaning": "면책특권 — 기소·처벌에서 벗어나게 해 주는 면제(증인 면책, 검사의 기소면제 등)", "example": "The witness was granted immunity in exchange for her testimony.", "exampleKo": "그 증인은 증언을 대가로 면책특권을 받았다.", "breakdown": "im(부정) + mun(의무·부담) + -ity → 부담에서 자유로움 = 면제(특권)", "gloss": "'grant immunity from prosecution'(기소면제), 'use/transactional immunity', 'diplomatic immunity'.", "tip": "'municipal'(의무를 진 시민의)과 같은 'mun' — '의무에서 풀려남'.", "say": "immunity"}, {"no": 60, "cat": "crim", "catKo": "형사·헌법·라틴", "subKo": "라틴 용어", "term": "de facto", "split": "de(에서) + facto(사실)", "pron": "/deɪ ˈfæktoʊ/ 데 팍토우", "meaning": "사실상의 — 법이 정식으로 인정하지 않아도 실제로 그러한 상태", "example": "He acted as the de facto manager, though his title was only assistant.", "exampleKo": "그는 직함은 조수였지만 사실상 지배인이었다.", "breakdown": "de(에서) + facto(사실) → 사실에 따라 = 사실상(의)", "gloss": "'de facto' ↔ 'de jure'(법률상의) — 'de facto officer', 'de facto segregation'.", "tip": "'fact'(사실)가 그대로 — '법률상(de jure)'과 짝.", "say": "de facto"}];
+  var CAT_KO = {etym:'어원·조립', civil:'민사·계약·소송', crim:'형사·헌법·라틴'};
+  var TOTAL = CARDS.length;
+  var MASTER_KEY = 'sollab-law-english-mastered-v1';
+  var SPK = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4V5z"></path><path d="M15.5 8.5a5 5 0 0 1 0 7"></path><path d="M18.5 5.5a9 9 0 0 1 0 13"></path></svg>';
+
+  var state = {
+    tab: 'cards',
+    filter: 'all',
+    query: '',
+    list: [],
+    idx: 0,
+    mastered: new Set(loadMastered()),
+    quiz: { current:null, options:[], answered:false, correct:0, wrong:0, streak:0, lastType:'' }
+  };
+
+  var $ = function(id){ return document.getElementById(id); };
+  var flashcard = $('flashcard'), faceFront = $('faceFront'), faceBack = $('faceBack');
+  var searchInput = $('search');
+
+  function esc(s){
+    return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  }
+  function fmtBd(s){
+    return esc(s).replace(/ → /g, ' <span class="arr">→</span> ').replace(/ \+ /g, ' <span class="plus">+</span> ');
+  }
+  function fmtSplit(s){
+    return esc(s).replace(/ \+ /g, ' <span class="plus">+</span> ');
+  }
+  function norm(s){ return String(s).toLowerCase().replace(/[\s\/\-·,()]/g,''); }
+  function shuffle(arr){
+    for (var i = arr.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var t = arr[i]; arr[i] = arr[j]; arr[j] = t;
+    }
+    return arr;
+  }
+  function textUnits(s){
+    var u = 0, arr = Array.from(String(s));
+    for (var i = 0; i < arr.length; i++) {
+      var ch = arr[i], cp = ch.codePointAt(0);
+      if (cp > 0x2E80) u += 1.0;
+      else if (ch === ' ') u += 0.3;
+      else if (ch === '~' || ch === '—' || ch === '↔') u += 0.8;
+      else u += 0.58;
+    }
+    return Math.max(1, u);
+  }
+
+  /* ── localStorage ── */
+  function loadMastered(){
+    try {
+      var raw = localStorage.getItem(MASTER_KEY);
+      var arr = raw ? JSON.parse(raw) : [];
+      if (!Array.isArray(arr)) return [];
+      return arr.filter(function(n){ return Number.isInteger(n) && n >= 1 && n <= TOTAL; });
+    } catch (e) { return []; }
+  }
+  function saveMastered(){
+    try { localStorage.setItem(MASTER_KEY, JSON.stringify(Array.from(state.mastered))); } catch (e) {}
+  }
+
+  /* ── 토스트 ── */
+  var toastTimer = null;
+  function toast(msg){
+    var t = $('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 2000);
+  }
+
+  /* ── 발음 듣기 (Web Speech API) ── */
+  function speak(text){
+    try {
+      if (!('speechSynthesis' in window) || !window.speechSynthesis || typeof SpeechSynthesisUtterance === 'undefined') {
+        toast('이 브라우저는 발음 듣기를 지원하지 않아요.');
+        return;
+      }
+      var synth = window.speechSynthesis;
+      synth.cancel();
+      var u = new SpeechSynthesisUtterance(text);
+      u.lang = 'en-US';
+      u.rate = 0.88;
+      u.pitch = 1.0;
+      var voices = synth.getVoices ? synth.getVoices() : [];
+      var pick = null;
+      for (var i = 0; i < voices.length; i++) { if (/^en[-_]US/i.test(voices[i].lang)) { pick = voices[i]; break; } }
+      if (!pick) { for (var k = 0; k < voices.length; k++) { if (/^en/i.test(voices[k].lang)) { pick = voices[k]; break; } } }
+      if (pick) u.voice = pick;
+      synth.speak(u);
+    } catch (e) {
+      toast('발음 듣기를 재생할 수 없어요.');
+    }
+  }
+
+  /* ── 목록 만들기 ── */
+  function buildList(resetIdx){
+    var q = norm(state.query);
+    var arr = CARDS.filter(function(c){ return state.filter === 'all' || c.cat === state.filter; });
+    if (q) {
+      arr = arr.filter(function(c){
+        var hay = norm([c.term, c.split, c.pron, c.meaning, c.example, c.exampleKo, c.breakdown, c.gloss, c.tip, c.catKo, c.subKo].join(' '));
+        return hay.indexOf(q) !== -1;
+      });
+    }
+    state.list = arr;
+    if (resetIdx) state.idx = 0;
+    if (state.idx >= arr.length) state.idx = 0;
+    if (state.idx < 0) state.idx = 0;
+  }
+
+  function listLabel(){
+    var base = state.filter === 'all' ? '전체 ' + TOTAL + '개' : (CAT_KO[state.filter] + ' ' + state.list.length + '개');
+    if (state.query.trim()) return '검색 결과 ' + state.list.length + '개';
+    return base;
+  }
+
+  /* ── 카드 렌더 ── */
+  function fitTerm(el, text, maxPx){
+    var w = flashcard.clientWidth || 320;
+    var avail = Math.max(180, w - (window.innerWidth <= 640 ? 40 : 64));
+    var u = textUnits(text);
+    var size = Math.max(20, Math.min(maxPx, Math.floor(avail / u * 0.96)));
+    el.style.fontSize = size + 'px';
+    return size;
+  }
+
+  function emptyHTML(){
+    return '<div class="empty-face"><div class="emo">🔎</div><h3>검색 결과가 없어요</h3><p>다른 낱말로 검색하거나 필터를 “전체”로 바꿔 보세요.<br>예: lawsuit · 위증 · consideration</p></div>';
+  }
+
+  function renderCard(){
+    var empty = state.list.length === 0;
+    flashcard.classList.remove('flipped');
+    flashcard.setAttribute('aria-pressed', 'false');
+    flashcard.classList.remove('cat-etym','cat-civil','cat-crim');
+
+    if (empty) {
+      faceFront.innerHTML = emptyHTML();
+      faceBack.innerHTML = '';
+      $('counter').textContent = '0 / 0';
+      $('listNote').textContent = listLabel();
+      $('prevBtn').disabled = true; $('nextBtn').disabled = true; $('flipBtn').disabled = true; $('shuffleBtn').disabled = true; $('masteredBtn').disabled = true;
+      $('masteredBtn').classList.remove('on'); $('masteredBtn').setAttribute('aria-pressed','false'); $('masteredBtn').textContent = '○ 외웠어요';
+      return;
+    }
+
+    $('flipBtn').disabled = false; $('shuffleBtn').disabled = false; $('masteredBtn').disabled = false;
+    var c = state.list[state.idx];
+    flashcard.classList.add('cat-' + c.cat);
+    var isDone = state.mastered.has(c.no);
+    faceFront.innerHTML =
+      '<div class="face-top">' +
+        '<span class="badge badge-' + c.cat + '">' + esc(c.catKo) + ' · ' + esc(c.subKo) + '</span>' +
+        '<span class="fno">No. ' + String(c.no).padStart(2,'0') + (isDone ? ' · ✓ 외움' : '') + '</span>' +
+      '</div>' +
+      '<div class="front-center">' +
+        '<div class="term" id="termMain">' + esc(c.term) + '</div>' +
+        '<div class="term-split" id="termSplit"><span class="split-label">어원</span><span class="split-txt">' + fmtSplit(c.split) + '</span></div>' +
+        '<div class="front-tap">카드를 탭하면 뜻·예문이 보여요</div>' +
+      '</div>' +
+      '<div class="face-bottom">' +
+        '<button class="speak" type="button" data-speak="' + esc(c.say) + '" aria-label="' + esc(c.term) + ' 발음 듣기">' + SPK + '발음 듣기</button>' +
+        '<span class="flip-hint">카드를 탭하면 뒤집혀요</span>' +
+      '</div>';
+
+    var termEl = $('termMain');
+    fitTerm(termEl, c.term, 88);
+
+    var mp = c.meaning.split(' — ');
+    var meanHTML = mp.length > 1
+      ? '<span class="bmkey">' + esc(mp[0]) + '</span><span class="bmdesc"> — ' + esc(mp.slice(1).join(' — ')) + '</span>'
+      : esc(c.meaning);
+    faceBack.innerHTML =
+      '<div class="face-top">' +
+        '<span class="badge badge-' + c.cat + '">' + esc(c.catKo) + ' · ' + esc(c.subKo) + '</span>' +
+        '<span class="fno">No. ' + String(c.no).padStart(2,'0') + '</span>' +
+      '</div>' +
+      '<div class="back-main">' +
+        '<div class="back-termrow"><span class="bterm">' + esc(c.term) + '</span><span class="bpron">' + esc(c.pron) + '</span></div>' +
+        '<div class="bmeaning">' + meanHTML + '</div>' +
+        '<div class="bexample">' +
+          '<div class="bex-en"><span class="blabel">예문</span><span>' + esc(c.example) + '</span></div>' +
+          '<div class="bex-ko">' + esc(c.exampleKo) + '</div>' +
+        '</div>' +
+        '<div class="bbreak"><span class="blabel">어원</span><span class="btxt">' + fmtBd(c.breakdown) + '</span></div>' +
+        '<div class="bgloss"><span class="glosspin">실무 포인트</span>' + esc(c.gloss) + '</div>' +
+        '<div class="btip"><span class="tippill">TIP</span><span>' + esc(c.tip) + '</span></div>' +
+      '</div>' +
+      '<div class="face-bottom">' +
+        '<button class="speak" type="button" data-speak="' + esc(c.example) + '" aria-label="예문 발음 듣기">' + SPK + '예문 듣기</button>' +
+        '<span class="flip-hint">탭해서 앞면으로</span>' +
+      '</div>';
+
+    $('counter').textContent = (state.idx + 1) + ' / ' + state.list.length;
+    $('listNote').textContent = listLabel();
+    $('prevBtn').disabled = state.idx === 0;
+    $('nextBtn').disabled = state.idx === state.list.length - 1;
+    updateMasteredUI();
+  }
+
+  function updateMasteredUI(){
+    var empty = state.list.length === 0;
+    var c = empty ? null : state.list[state.idx];
+    var btn = $('masteredBtn');
+    if (c) {
+      var on = state.mastered.has(c.no);
+      btn.classList.toggle('on', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '✓ 외웠어요' : '○ 외웠어요';
+    }
+    var n = state.mastered.size;
+    $('masteredCount').textContent = n;
+    var pct = Math.round(n / TOTAL * 100);
+    $('progressPct').textContent = pct + '%';
+    $('meterFill').style.width = pct + '%';
+  }
+
+  function toggleFlip(){
+    if (state.list.length === 0) return;
+    var on = !flashcard.classList.contains('flipped');
+    flashcard.classList.toggle('flipped', on);
+    flashcard.setAttribute('aria-pressed', on ? 'true' : 'false');
+  }
+  function go(delta){
+    if (state.list.length === 0) return;
+    var n = state.idx + delta;
+    if (n < 0 || n >= state.list.length) return;
+    state.idx = n;
+    renderCard();
+  }
+  function toggleMastered(){
+    if (state.list.length === 0) return;
+    var c = state.list[state.idx];
+    if (state.mastered.has(c.no)) {
+      state.mastered.delete(c.no);
+      toast('외움 체크를 해제했어요');
+    } else {
+      state.mastered.add(c.no);
+      toast('외웠어요! ✓ (' + state.mastered.size + ' / ' + TOTAL + ')');
+    }
+    saveMastered();
+    var flipped = flashcard.classList.contains('flipped');
+    renderCard();
+    if (flipped) { flashcard.classList.add('flipped'); flashcard.setAttribute('aria-pressed','true'); }
+  }
+
+  /* ── 퀴즈 ── */
+  function quizPool(){
+    return CARDS.filter(function(c){ return state.filter === 'all' || c.cat === state.filter; });
+  }
+  function updateQuizStats(){
+    $('qCorrect').textContent = state.quiz.correct;
+    $('qWrong').textContent = state.quiz.wrong;
+    $('qStreak').textContent = state.quiz.streak;
+    $('qNum').textContent = state.quiz.correct + state.quiz.wrong + 1;
+    var pool = quizPool();
+    $('qScope').textContent = (state.filter === 'all' ? '전체 ' + TOTAL + '개' : CAT_KO[state.filter] + ' ' + pool.length + '개') + '에서 출제 중';
+  }
+  function distractorValues(correct, pool, field){
+    var same = shuffle(pool.filter(function(c){ return c.cat === correct.cat && c[field] !== correct[field]; }).map(function(c){ return c[field]; }));
+    var diff = shuffle(pool.filter(function(c){ return c.cat !== correct.cat && c[field] !== correct[field]; }).map(function(c){ return c[field]; }));
+    var out = [];
+    function push(a){ for (var i = 0; i < a.length && out.length < 3; i++) { if (a[i] !== correct[field] && out.indexOf(a[i]) === -1) out.push(a[i]); } }
+    push(same); push(diff);
+    return out;
+  }
+  function clozeExample(ex, term){
+    try {
+      var t = term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      return ex.replace(new RegExp(t, 'i'), '_____');
+    } catch (e) { return ex; }
+  }
+  function newQuestion(){
+    var pool = quizPool();
+    var q = state.quiz;
+    q.answered = false;
+    $('qFeedback').hidden = true;
+    $('qFeedback').className = 'qfeedback';
+    $('qNext').classList.add('hidden');
+    var correct = pool[Math.floor(Math.random() * pool.length)];
+    var types = ['term2meaning', 'meaning2term', 'example2term'];
+    var type = types[Math.floor(Math.random() * types.length)];
+    if (type === q.lastType && types.length > 1) {
+      type = types[(types.indexOf(type) + 1) % types.length];
+    }
+    q.lastType = type;
+    var promptHTML = '', values = [], correctText = '';
+
+    if (type === 'term2meaning') {
+      promptHTML = '<span class="qterm">' + esc(correct.term) + '</span> 의 뜻은?';
+      correctText = correct.meaning;
+      values = [correct.meaning].concat(distractorValues(correct, pool, 'meaning'));
+    } else if (type === 'meaning2term') {
+      promptHTML = '‘<b>' + esc(correct.meaning) + '</b>’ — 이 뜻을 가진 용어는?';
+      correctText = correct.term;
+      values = [correct.term].concat(distractorValues(correct, pool, 'term'));
+    } else {
+      promptHTML = '<span class="qlead">예문 빈칸에 들어갈 용어는?</span><span class="qex">' + esc(clozeExample(correct.example, correct.term)) + '</span>';
+      correctText = correct.term;
+      values = [correct.term].concat(distractorValues(correct, pool, 'term'));
+    }
+
+    values = shuffle(values.filter(function(v, i, a){ return a.indexOf(v) === i; }));
+    q.current = correct;
+    q.options = values.map(function(text){ return { text: text, ok: text === correctText }; });
+    $('qPrompt').innerHTML = promptHTML;
+
+    var wrap = $('qOptions');
+    wrap.innerHTML = '';
+    q.options.forEach(function(opt, i){
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'qopt';
+      b.innerHTML = '<span class="kbd">' + (i + 1) + '</span><span>' + esc(opt.text) + '</span>';
+      b.addEventListener('click', function(){ answerQuiz(i); });
+      wrap.appendChild(b);
+    });
+    updateQuizStats();
+  }
+
+  function answerQuiz(i){
+    var q = state.quiz;
+    if (q.answered || !q.current) return;
+    var opts = q.options;
+    if (!opts[i]) return;
+    q.answered = true;
+    var ok = !!opts[i].ok;
+    if (ok) { q.correct++; q.streak++; } else { q.wrong++; q.streak = 0; }
+    var btns = $('qOptions').querySelectorAll('.qopt');
+    for (var b = 0; b < btns.length; b++) {
+      btns[b].disabled = true;
+      if (opts[b].ok) btns[b].classList.add('correct');
+      else if (b === i) btns[b].classList.add('wrong');
+      else btns[b].classList.add('dim');
+    }
+    var c = q.current;
+    var fb = $('qFeedback');
+    if (ok) {
+      fb.className = 'qfeedback ok';
+      fb.innerHTML = '<span class="fb-title">정답! ✓</span>' +
+        '<span class="fb-ans"><b>' + esc(c.term) + '</b> — ' + esc(c.meaning) + '</span>' +
+        '<span class="fb-small">' + fmtBd(c.breakdown) + '<br>' + esc(c.gloss) + '</span>';
+    } else {
+      fb.className = 'qfeedback bad';
+      fb.innerHTML = '<span class="fb-title">아쉬워요!</span>' +
+        '<span class="fb-ans">정답은 <b>' + esc(c.term) + '</b> — ' + esc(c.meaning) + '</span>' +
+        '<span class="fb-small">' + fmtBd(c.breakdown) + '<br>💡 ' + esc(c.tip) + '</span>';
+    }
+    fb.hidden = false;
+    $('qNext').classList.remove('hidden');
+    updateQuizStats();
+    $('qNum').textContent = q.correct + q.wrong;
+    try { $('qNext').focus({ preventScroll: true }); } catch (e) {}
+  }
+
+  function startQuiz(reset){
+    var q = state.quiz;
+    if (reset) { q.correct = 0; q.wrong = 0; q.streak = 0; q.lastType = ''; }
+    updateQuizStats();
+    newQuestion();
+  }
+
+  /* ── 탭 / 필터 전환 ── */
+  function setTab(tab){
+    state.tab = tab;
+    var tabs = document.querySelectorAll('.tab');
+    for (var i = 0; i < tabs.length; i++) {
+      var on = tabs[i].getAttribute('data-tab') === tab;
+      tabs[i].classList.toggle('active', on);
+      tabs[i].setAttribute('aria-selected', on ? 'true' : 'false');
+    }
+    $('panel-cards').classList.toggle('hidden', tab !== 'cards');
+    $('panel-quiz').classList.toggle('hidden', tab !== 'quiz');
+    if (tab === 'quiz') startQuiz(true);
+    else renderCard();
+  }
+  function setFilter(f){
+    state.filter = f;
+    state.idx = 0;
+    buildList(true);
+    var chips = document.querySelectorAll('#filters .chip');
+    for (var i = 0; i < chips.length; i++) chips[i].classList.toggle('active', chips[i].getAttribute('data-filter') === f);
+    if (state.tab === 'quiz') startQuiz(true);
+    else renderCard();
+  }
+
+  /* ── 이벤트 연결 ── */
+  document.querySelectorAll('.tab').forEach(function(t){
+    t.addEventListener('click', function(){ setTab(t.getAttribute('data-tab')); });
+  });
+  document.querySelectorAll('#filters .chip').forEach(function(ch){
+    ch.addEventListener('click', function(){ setFilter(ch.getAttribute('data-filter')); });
+  });
+  searchInput.addEventListener('input', function(){
+    state.query = searchInput.value;
+    $('clearSearch').classList.toggle('show', !!state.query);
+    state.idx = 0;
+    buildList(true);
+    renderCard();
+  });
+  $('clearSearch').addEventListener('click', function(){
+    searchInput.value = ''; state.query = ''; state.idx = 0;
+    $('clearSearch').classList.remove('show');
+    buildList(true);
+    renderCard(); searchInput.focus();
+  });
+  flashcard.addEventListener('click', function(e){
+    if (e.target.closest && e.target.closest('button')) return;
+    toggleFlip();
+  });
+  document.addEventListener('click', function(e){
+    var sb = e.target.closest ? e.target.closest('.speak') : null;
+    if (sb) { e.stopPropagation(); speak(sb.getAttribute('data-speak')); }
+  });
+  $('prevBtn').addEventListener('click', function(){ go(-1); });
+  $('nextBtn').addEventListener('click', function(){ go(1); });
+  $('flipBtn').addEventListener('click', function(){ toggleFlip(); });
+  $('shuffleBtn').addEventListener('click', function(){
+    if (state.list.length === 0) return;
+    shuffle(state.list); state.idx = 0; renderCard();
+    toast('카드를 섞었어요!');
+  });
+  $('masteredBtn').addEventListener('click', toggleMastered);
+  $('qNext').addEventListener('click', function(){ newQuestion(); });
+  $('qRestart').addEventListener('click', function(){ startQuiz(true); toast('퀴즈를 다시 시작해요!'); });
+
+  document.addEventListener('keydown', function(e){
+    var tag = (e.target && e.target.tagName) ? e.target.tagName.toLowerCase() : '';
+    var typing = tag === 'input' || tag === 'textarea' || (e.target && e.target.isContentEditable);
+    if (typing) return;
+    if (state.tab === 'cards') {
+      if (e.key === ' ' || e.code === 'Space') {
+        var onButton = e.target && e.target.closest && e.target.closest('button');
+        if (!onButton) { e.preventDefault(); toggleFlip(); }
+      } else if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); }
+      else if (e.key === 'ArrowRight') { e.preventDefault(); go(1); }
+    } else if (state.tab === 'quiz') {
+      if (/^[1-4]$/.test(e.key) && !state.quiz.answered) { e.preventDefault(); answerQuiz(parseInt(e.key, 10) - 1); }
+      else if (e.key === 'Enter' && state.quiz.answered) { e.preventDefault(); newQuestion(); }
+    }
+  });
+
+  var resizeTimer = null;
+  window.addEventListener('resize', function(){
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(function(){
+      var t = $('termMain');
+      if (t && state.list.length) {
+        var c = state.list[state.idx];
+        fitTerm(t, c.term, 88);
+      }
+    }, 120);
+  });
+
+  /* ── 시작 ── */
+  buildList(true);
+  renderCard();
+  updateMasteredUI();
+})();
+
+</script>
+</body>
+</html>
