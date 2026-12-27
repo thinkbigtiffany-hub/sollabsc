@@ -950,6 +950,30 @@ button { font-family: inherit; }
   pointer-events: none;
   -webkit-user-drag: none;
 }
+.apt-slide-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  margin-top: 9px;
+  min-height: 40px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #ff2e9a 0%, #ff1f8e 100%);
+  color: #16000c;
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: 0 8px 22px rgba(255, 46, 154, 0.26);
+  transition: transform 0.12s ease, filter 0.12s ease;
+}
+.apt-slide-link:hover, .apt-slide-link:focus-visible { filter: brightness(1.07); }
+.apt-slide-link:active { transform: scale(0.98); }
+.apt-slide-link:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
 .apt-carousel-controls {
   display: flex;
   align-items: center;
@@ -1100,6 +1124,30 @@ button { font-family: inherit; }
   color: rgba(255, 255, 255, 0.72);
 }
 .apt-reel-cap b { color: #ff6cbb; }
+.apt-reel-yt {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  max-width: 320px;
+  margin: 10px auto 0;
+  min-height: 44px;
+  padding: 10px 14px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #ff2e9a 0%, #ff1f8e 100%);
+  color: #16000c;
+  font-size: 13.5px;
+  font-weight: 900;
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+  text-align: center;
+  text-decoration: none;
+  box-shadow: 0 10px 26px rgba(255, 46, 154, 0.28);
+  transition: transform 0.12s ease, filter 0.12s ease;
+}
+.apt-reel-yt:hover, .apt-reel-yt:focus-visible { filter: brightness(1.07); }
+.apt-reel-yt:active { transform: scale(0.98); }
+.apt-reel-yt:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
 .apt-subhead {
   display: flex;
   align-items: center;
@@ -1157,6 +1205,35 @@ button { font-family: inherit; }
   font-weight: 800;
   color: #ff2e9a;
   letter-spacing: 0.06em;
+}
+.apt-short-yt {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  margin-top: 12px;
+  min-height: 42px;
+  padding: 9px 12px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #ff2e9a 0%, #ff1f8e 100%);
+  color: #16000c;
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+  text-decoration: none;
+  box-shadow: 0 8px 22px rgba(255, 46, 154, 0.26);
+  transition: transform 0.12s ease, filter 0.12s ease;
+}
+.apt-short-yt:hover, .apt-short-yt:focus-visible { filter: brightness(1.07); }
+.apt-short-yt:active { transform: scale(0.98); }
+.apt-short-yt:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.apt-short-yt[hidden] { display: none; }
+.apt-short-yt.apt-lock-yt {
+  border: 1px solid var(--apt-line);
+  background: rgba(255, 46, 154, 0.14);
+  color: #fff;
+  box-shadow: none;
 }
 
 /* 잠금 안내 카드 */
@@ -1318,6 +1395,27 @@ button { font-family: inherit; }
 .apt-item-tag { flex: 0 0 auto; font-size: 10.5px; font-weight: 900; padding: 2px 7px; border-radius: 999px; white-space: nowrap; }
 .tag-free { background: #ff2e9a; color: #16000c; }
 .tag-lock { background: rgba(255, 46, 154, 0.14); color: #ff2e9a; }
+.apt-item-wrap { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.apt-item-wrap .apt-item { flex: 1 1 auto; width: 100%; box-sizing: border-box; }
+.apt-item-yt {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 28px;
+  padding: 4px 8px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #ff2e9a 0%, #ff1f8e 100%);
+  color: #16000c;
+  font-size: 10.5px;
+  font-weight: 900;
+  letter-spacing: 0.01em;
+  line-height: 1.1;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: filter 0.12s ease;
+}
+.apt-item-yt:hover, .apt-item-yt:focus-visible { filter: brightness(1.07); }
+.apt-item-yt:focus-visible { outline: 2px solid #fff; outline-offset: 1px; }
 .apt-empty { grid-column: 1 / -1; margin: 0; padding: 16px 8px; text-align: center; font-size: 13px; color: rgba(255, 255, 255, 0.62); }
 .apt-pager { display: flex; align-items: center; justify-content: center; gap: 12px; margin-top: 10px; }
 .apt-page-btn {
@@ -1846,9 +1944,11 @@ button { font-family: inherit; }
         <div class="apt-carousel-track" id="apt-carousel-track">
           <figure class="apt-slide" data-word="roof">
             <img src="assets/apt-cards/roof-card.webp" width="640" height="1138" draggable="false" decoding="async" alt="roof 단어 카드 — /ruːf/, 루돌프에서 '돌'을 빼면 바로 지붕, roof! 뜻: 지붕 · 옥상">
+            <a class="apt-slide-link" href="https://youtube.com/shorts/tJjujK7pSDQ" target="_blank" rel="noopener" aria-label="유튜브 쇼츠 보기 — roof (새 창)">▶ 유튜브 쇼츠 보기</a>
           </figure>
           <figure class="apt-slide" data-word="hide">
             <img src="assets/apt-cards/hide-card.webp" width="640" height="1138" draggable="false" decoding="async" alt="hide 단어 카드 — /haɪd/, 하이! 하고 인사하곤 드르륵~ 커튼 뒤에 숨기다 hide! 뜻: 숨기다 · 숨다">
+            <a class="apt-slide-link" href="https://youtube.com/shorts/GDUMzuDqoV8" target="_blank" rel="noopener" aria-label="유튜브 쇼츠 보기 — hide (새 창)">▶ 유튜브 쇼츠 보기</a>
           </figure>
           <figure class="apt-slide" data-word="connect">
             <img src="assets/apt-cards/connect-card.webp" width="640" height="1138" draggable="false" decoding="async" alt="connect 단어 카드 — /kəˈnekt/, 커다란 넥타이로 현대 트럭을 연결하다 connect! 뜻: 연결하다 · 이어 주다">
@@ -1858,6 +1958,7 @@ button { font-family: inherit; }
           </figure>
           <figure class="apt-slide" data-word="asset">
             <img src="assets/apt-cards/asset-card.webp" width="640" height="1138" draggable="false" decoding="async" alt="asset 단어 카드 — /ˈæset/, 세 쌍둥이(애 셋) = 자산. 뜻: 자산 · 재산">
+            <a class="apt-slide-link" href="https://youtube.com/shorts/wgkzihAe-Rg" target="_blank" rel="noopener" aria-label="유튜브 쇼츠 보기 — asset (새 창)">▶ 유튜브 쇼츠 보기</a>
           </figure>
           <figure class="apt-slide" data-word="popular">
             <img src="assets/apt-cards/popular-card.webp" width="640" height="1138" draggable="false" decoding="async" alt="popular 단어 카드 — /ˈpɑːpjələr/, 팝 가수가 옷을 풀러 가며 노래하니 인기 짱! 뜻: 인기 있는 · 대중적인">
@@ -1888,6 +1989,7 @@ button { font-family: inherit; }
         </video>
       </div>
       <p class="apt-reel-cap">3초 안에 뜻을 맞혀보고, 이어지는 <b>연상 카드</b>로 외워요.</p>
+      <a class="apt-reel-yt" href="https://www.youtube.com/@cathywood-777/shorts" target="_blank" rel="noopener" aria-label="유튜브 채널에서 쇼츠 더 보기 — @cathywood-777 쇼츠 탭 (새 창)">▶ 유튜브 채널에서 쇼츠 더 보기</a>
     </div>
 
     <h3 class="apt-subhead">무료 미리보기 단어 카드 · 스펠링 퀴즈</h3>
@@ -1942,6 +2044,7 @@ button { font-family: inherit; }
           <div class="apt-short-tip" id="apt-tip-text">애 셋 = 자산</div>
           <div class="apt-short-mean" id="apt-mean-text">자산 · 재산</div>
           <div class="apt-short-foot">기억을 디자인하다.</div>
+          <a class="apt-short-yt" id="apt-short-yt" href="https://youtube.com/shorts/wgkzihAe-Rg" target="_blank" rel="noopener" aria-label="유튜브 쇼츠 보기 — asset (새 창)">▶ 유튜브 쇼츠 보기</a>
         </article>
 
         <div class="apt-short apt-lockcard" id="apt-lockcard" hidden>
@@ -1956,6 +2059,7 @@ button { font-family: inherit; }
           <p class="apt-lock-sub">결제 준비 중 — 준비되면 열립니다.</p>
           <br>
           <a class="apt-lock-link" href="#apt-price">요금표 보기 ↓</a>
+          <a class="apt-short-yt apt-lock-yt" id="apt-lock-yt" href="https://youtube.com/shorts/tDkmjLzeMgM" target="_blank" rel="noopener" hidden aria-label="유튜브 쇼츠 보기 (새 창)">▶ 유튜브 쇼츠 보기</a>
           <div class="apt-short-foot">기억을 디자인하다.</div>
         </div>
       </div>
@@ -2554,16 +2658,17 @@ function toggleNotice(btn) {
 /* ---------- APT MEMORY 영단어 ---------- */
 /* 10개 단어 골격 — 열린 단어에는 free: true 와 내용(phon, phonKo, chunks, spellline, tip, mean)을 채웁니다.
    잠긴 단어에는 word 만 두고 내용(발음·그림·연상 문구·뜻·스펠링 보조)은 넣지 않습니다.
+   yt: 유튜브에 공개된 해당 단어 쇼츠 URL (확인된 단어만 넣습니다 — 추측 링크 금지).
    나중에 8,000개로 늘릴 때 이 배열에 항목을 이어 붙이면 목록·페이지 계산이 그대로 따라갑니다. */
 var APT_PAGE_SIZE = 10;
 var APT_WORDS = [
-  { no: 1, word: 'asset', free: true, phon: '/ˈæs.et/', phonKo: '애셋', chunks: ['as', 'set'], spellline: '애 셋 = 자산 → as + set', tip: '애 셋 = 자산', mean: '자산 · 재산' },
-  { no: 2, word: 'hide', free: false },
-  { no: 3, word: 'kill', free: false },
+  { no: 1, word: 'asset', free: true, yt: 'https://youtube.com/shorts/wgkzihAe-Rg', phon: '/ˈæs.et/', phonKo: '애셋', chunks: ['as', 'set'], spellline: '애 셋 = 자산 → as + set', tip: '애 셋 = 자산', mean: '자산 · 재산' },
+  { no: 2, word: 'hide', free: false, yt: 'https://youtube.com/shorts/GDUMzuDqoV8' },
+  { no: 3, word: 'kill', free: false, yt: 'https://youtube.com/shorts/tDkmjLzeMgM' },
   { no: 4, word: 'connect', free: false },
   { no: 5, word: 'row', free: false },
   { no: 6, word: 'low', free: false },
-  { no: 7, word: 'roof', free: false },
+  { no: 7, word: 'roof', free: false, yt: 'https://youtube.com/shorts/tJjujK7pSDQ' },
   { no: 8, word: 'custom', free: false },
   { no: 9, word: 'lesson', free: false },
   { no: 10, word: 'rule', free: false }
@@ -2600,10 +2705,15 @@ function renderAptList(page) {
         ? '<span class="apt-item-tag tag-free">무료</span>'
         : '<span class="apt-item-tag tag-lock" aria-hidden="true">🔒</span>';
       var aria = aptPadNo(w.no) + '번 단어 ' + w.word + (w.free ? ' — 무료 미리보기' : ' — 결제 후 열람');
-      return '<button class="apt-item' + (on ? ' active' : '') + '" type="button" data-index="' + idx +
+      var yt = w.yt
+        ? '<a class="apt-item-yt" href="' + escapeHtml(w.yt) + '" target="_blank" rel="noopener" aria-label="' +
+          escapeHtml(aptPadNo(w.no) + '번 단어 ' + w.word + ' 유튜브 쇼츠 보기 (새 창)') + '">▶ 쇼츠</a>'
+        : '';
+      return '<div class="apt-item-wrap">' +
+        '<button class="apt-item' + (on ? ' active' : '') + '" type="button" data-index="' + idx +
         '" aria-pressed="' + (on ? 'true' : 'false') + '" onclick="selectAptWord(' + idx + ')" aria-label="' + escapeHtml(aria) + '">' +
         '<span class="apt-item-word"><span class="apt-item-no">' + aptPadNo(w.no) + '</span><span lang="en">' + escapeHtml(w.word) + '</span></span>' +
-        tag + '</button>';
+        tag + '</button>' + yt + '</div>';
     }).join('');
   }
 
@@ -2626,6 +2736,18 @@ function resetAptQuiz() {
   var fb = document.getElementById('apt-quiz-feedback');
   if (input) input.value = '';
   if (fb) { fb.className = 'apt-quiz-feedback'; fb.textContent = ''; }
+}
+
+function setAptYtLink(el, w) {
+  if (!el) return;
+  if (w && w.yt) {
+    el.href = w.yt;
+    el.setAttribute('aria-label', '유튜브 쇼츠 보기 — ' + w.word + ' (새 창)');
+    el.hidden = false;
+  } else {
+    el.removeAttribute('href');
+    el.hidden = true;
+  }
 }
 
 function selectAptWord(i) {
@@ -2656,12 +2778,16 @@ function selectAptWord(i) {
     lock.hidden = true;
     spell.hidden = false;
     resetAptQuiz();
+    setAptYtLink(document.getElementById('apt-short-yt'), w);
+    var lockYt = document.getElementById('apt-lock-yt');
+    if (lockYt) lockYt.hidden = true;
   } else {
     var lw = document.getElementById('apt-lockword');
     if (lw) lw.textContent = w.word;
     card.hidden = true;
     lock.hidden = false;
     spell.hidden = true;
+    setAptYtLink(document.getElementById('apt-lock-yt'), w);
   }
 
   var items = document.querySelectorAll('#apt-list .apt-item');
@@ -2754,6 +2880,11 @@ function checkAptSpell(e) {
     c.setAttribute('aria-hidden', 'true');
     var img = c.querySelector('img');
     if (img) img.alt = '';
+    var cloneLinks = c.querySelectorAll('a');
+    for (var cl = 0; cl < cloneLinks.length; cl++) {
+      cloneLinks[cl].setAttribute('tabindex', '-1');
+      cloneLinks[cl].setAttribute('aria-hidden', 'true');
+    }
   });
   track.insertBefore(lastClone, realSlides[0]);
   track.appendChild(firstClone);
@@ -2816,7 +2947,13 @@ function checkAptSpell(e) {
     if (counterWord) counterWord.textContent = realSlides[idx].getAttribute('data-word') || '';
     for (var k = 0; k < allSlides.length; k++) {
       var r = ((k - 1) % N + N) % N;
+      var isClone = allSlides[k].getAttribute('data-clone') === 'true';
       allSlides[k].setAttribute('aria-hidden', r === idx ? 'false' : 'true');
+      var slideLinks = allSlides[k].querySelectorAll('a');
+      for (var q = 0; q < slideLinks.length; q++) {
+        if (isClone || r !== idx) slideLinks[q].setAttribute('tabindex', '-1');
+        else slideLinks[q].removeAttribute('tabindex');
+      }
     }
   }
 
@@ -2915,6 +3052,8 @@ function checkAptSpell(e) {
   var drag = null;
   viewport.addEventListener('pointerdown', function (e) {
     if (e.pointerType === 'mouse' && e.button !== 0) return;
+    /* 유튜브 버튼 클릭은 드래그로 잡지 않아야 링크가 정상으로 열립니다 */
+    if (e.target && e.target.closest && e.target.closest('a')) return;
     if (drag) return;
     drag = { id: e.pointerId, x: e.clientX, y: e.clientY, dx: 0, axis: null };
     dragging = true;
