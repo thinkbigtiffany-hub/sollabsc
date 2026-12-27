@@ -1374,6 +1374,73 @@ button { font-family: inherit; }
   .apt-section .section-head { flex-direction: column; gap: 2px; }
 }
 
+/* =========================================================
+   플로팅 배경음악(BGM) 토글 — 우측 하단 pill
+   팔레트: 딥 네이비 유리 + 샴페인 골드 테두리 + 로즈 상태 점
+   ========================================================= */
+.bgm-toggle {
+  position: fixed;
+  right: max(16px, env(safe-area-inset-right));
+  bottom: calc(16px + env(safe-area-inset-bottom));
+  z-index: 260;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 9px 15px 9px 13px;
+  border-radius: 999px;
+  border: 1px solid rgba(233, 201, 138, .42);
+  background: rgba(10, 18, 34, .84);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  color: var(--gold-3);
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 800;
+  letter-spacing: -.01em;
+  line-height: 1;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, .38), inset 0 1px 0 rgba(255, 255, 255, .07);
+  transition: border-color .2s ease, box-shadow .2s ease, color .2s ease, background .2s ease, transform .12s ease;
+}
+.bgm-toggle:hover { border-color: var(--gold); color: #fff; }
+.bgm-toggle:active { transform: scale(.97); }
+.bgm-toggle:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.bgm-toggle:disabled { cursor: default; opacity: .55; }
+.bgm-eq { display: inline-flex; align-items: flex-end; justify-content: center; gap: 2.5px; width: 15px; height: 14px; flex: 0 0 auto; }
+.bgm-eq i { display: block; width: 3px; height: 4px; border-radius: 2px; background: currentColor; opacity: .6; transition: height .2s ease, opacity .2s ease; }
+.bgm-eq i:nth-child(2) { height: 9px; }
+.bgm-eq i:nth-child(3) { height: 6px; }
+.bgm-dot { width: 6px; height: 6px; border-radius: 50%; flex: 0 0 auto; background: var(--muted-2); transition: background .2s ease, box-shadow .2s ease; }
+.bgm-label { white-space: nowrap; }
+.bgm-toggle.is-playing {
+  border-color: var(--gold);
+  background: rgba(13, 24, 44, .92);
+  color: var(--gold-3);
+  box-shadow: 0 0 0 1px rgba(233, 201, 138, .35), 0 10px 26px rgba(0, 0, 0, .42), 0 0 22px rgba(233, 201, 138, .24);
+}
+.bgm-toggle.is-playing .bgm-eq i { opacity: 1; animation: bgm-eq-bounce .9s ease-in-out infinite; }
+.bgm-toggle.is-playing .bgm-eq i:nth-child(1) { animation-delay: -.15s; }
+.bgm-toggle.is-playing .bgm-eq i:nth-child(2) { animation-delay: -.55s; }
+.bgm-toggle.is-playing .bgm-eq i:nth-child(3) { animation-delay: -.35s; }
+.bgm-toggle.is-playing .bgm-dot { background: var(--rose); box-shadow: 0 0 0 3px var(--rose-soft); }
+@keyframes bgm-eq-bounce {
+  0%, 100% { height: 3px; }
+  50% { height: 13px; }
+}
+@media (max-width: 640px) {
+  .bgm-toggle {
+    right: max(14px, env(safe-area-inset-right));
+    bottom: calc(14px + env(safe-area-inset-bottom));
+    min-height: 42px;
+    gap: 7px;
+    padding: 8px 13px 8px 11px;
+    font-size: 12.5px;
+  }
+  /* 플로팅 버튼이 푸터 문구를 가리지 않도록 하단 여백만 조금 더 둡니다. */
+  .site-footer { padding-bottom: 88px; }
+}
 
 </style>
 </head>
@@ -2423,6 +2490,13 @@ button { font-family: inherit; }
   </div>
 </footer>
 
+<!-- ============ 플로팅 배경음악 (F장조 서정 피아노 독주) ============ -->
+<audio id="sollab-bgm" src="assets/audio/sollab-piano-bgm.mp3" loop preload="none"></audio>
+<button type="button" class="bgm-toggle" id="bgmToggle" aria-pressed="false" aria-label="배경음악 켜기">
+  <span class="bgm-eq" aria-hidden="true"><i></i><i></i><i></i></span>
+  <span class="bgm-label" id="bgmLabel">음악 켜기</span>
+  <span class="bgm-dot" aria-hidden="true"></span>
+</button>
 
 <script>
 /* ============================================================
@@ -3166,6 +3240,84 @@ function goApply(val) {
   var el = document.getElementById('apply');
   if (el && el.scrollIntoView) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
+
+/* ---------- 플로팅 배경음악(BGM) 토글 — F장조 서정 피아노 독주 ---------- */
+(function () {
+  var audio = document.getElementById('sollab-bgm');
+  var btn = document.getElementById('bgmToggle');
+  var label = document.getElementById('bgmLabel');
+  if (!audio || !btn || !label) return;
+
+  var TARGET_VOLUME = 0.30;   /* 재생 중 목표 음량 (전체 음량의 30%) */
+  var FADE_IN_MS = 1400;      /* 켤 때 부드럽게 올라오는 시간 */
+  var FADE_OUT_MS = 520;      /* 끌 때 부드럽게 내려가는 시간 */
+  var playing = false;
+  var rafId = 0;
+
+  function setState(on) {
+    playing = on;
+    btn.classList.toggle('is-playing', on);
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    btn.setAttribute('aria-label', on ? '배경음악 끄기' : '배경음악 켜기');
+    label.textContent = on ? '재생 중' : '음악 켜기';
+  }
+
+  function stopFade() {
+    if (rafId) { cancelAnimationFrame(rafId); rafId = 0; }
+  }
+
+  function fadeVolume(target, ms, done) {
+    stopFade();
+    var from = audio.volume;
+    var startTs = null;
+    function step(ts) {
+      if (startTs === null) startTs = ts;
+      var p = Math.min(1, (ts - startTs) / ms);
+      var eased = 1 - Math.pow(1 - p, 2);   /* ease-out */
+      audio.volume = Math.max(0, Math.min(1, from + (target - from) * eased));
+      if (p < 1) {
+        rafId = requestAnimationFrame(step);
+      } else {
+        rafId = 0;
+        if (done) done();
+      }
+    }
+    rafId = requestAnimationFrame(step);
+  }
+
+  btn.addEventListener('click', function () {
+    if (!playing) {
+      setState(true);
+      stopFade();
+      audio.volume = 0;
+      var p = audio.play();
+      if (p && typeof p.then === 'function') {
+        p.then(function () {
+          if (playing) fadeVolume(TARGET_VOLUME, FADE_IN_MS);
+        }).catch(function () {
+          stopFade();
+          audio.volume = 0;
+          setState(false);
+        });
+      } else {
+        fadeVolume(TARGET_VOLUME, FADE_IN_MS);
+      }
+    } else {
+      setState(false);
+      fadeVolume(0, FADE_OUT_MS, function () {
+        if (!playing) audio.pause();
+      });
+    }
+  });
+
+  audio.addEventListener('error', function () {
+    stopFade();
+    audio.volume = 0;
+    setState(false);
+    btn.disabled = true;
+    label.textContent = '음악 없음';
+  });
+})();
 </script>
 </body>
 </html>
