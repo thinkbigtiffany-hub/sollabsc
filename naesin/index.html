@@ -256,6 +256,39 @@ button{font-family:inherit}
   .stat b{font-size:11.5px}
 }
 
+
+/* ── 모바일(카카오톡 인앱 포함) 넘침 방지 · 발음 재생 표시 ── */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;overflow-x:hidden;touch-action:manipulation}
+body{max-width:100%;overflow-x:hidden;touch-action:manipulation}
+button,a,.flashcard{touch-action:manipulation}
+.app,.tabs,.panel,.progress-wrap,.filters,.stage,.flashcard,.flip-inner,.face,.face-top,.face-bottom,.front-center,.back-main,.bexample,.bbreak,.btip,.bex-en,.controls,.mastered-row,.other-cards,.srcnote,.foot{max-width:100%;min-width:0}
+.flip-inner{grid-template-columns:minmax(0,1fr)}
+.face{overflow-wrap:anywhere}
+.term{overflow-wrap:anywhere;word-break:break-word;line-height:1.08}
+.face-top{flex-wrap:wrap;row-gap:6px}
+.badge{min-width:0}
+.bmeaning,.bword,.bex-en,.bex-en>span:last-child,.bgloss,.btip>span:last-child,.bbreak .btxt,.srcnote,.foot,.foot-link{min-width:0;overflow-wrap:anywhere}
+.bexample>*{min-width:0}
+.btn{min-width:0;max-width:100%}
+.speak{max-width:100%}
+.other-cards a{max-width:100%;white-space:normal;text-align:center}
+.foot{padding:16px 4px 0;line-height:1.6}
+.foot-links{max-width:100%}
+.foot-link{white-space:normal}
+.srcnote{padding:0 8px}
+.toast{overflow-wrap:anywhere;word-break:keep-all}
+.toast.has-link{pointer-events:auto;border-radius:16px;padding:12px 16px;line-height:1.5;width:max-content;max-width:88vw}
+.toast .toast-link{display:inline-block;margin-top:6px;padding:6px 12px;border-radius:999px;background:rgba(201,166,93,.18);border:1px solid var(--gold);color:var(--gold-l);font-weight:800;text-decoration:none}
+.speak.is-playing{background:rgba(201,166,93,.28);border-color:var(--gold-l);color:#fff;box-shadow:0 0 0 3px rgba(201,166,93,.18)}
+.speak.is-playing svg{animation:spkPulse .9s ease-in-out infinite}
+@keyframes spkPulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.86)}}
+@media (max-width:640px){
+  .app{padding:16px 14px 30px}
+  .foot{font-size:11px;letter-spacing:.02em}
+  .srcnote{padding:0 8px}
+  .face-bottom{gap:8px}
+}
+@media (prefers-reduced-motion:reduce){.speak.is-playing svg{animation:none}}
 </style>
 </head>
 <body>
@@ -379,6 +412,7 @@ button{font-family:inherit}
 (function(){
   'use strict';
   var CARDS = [{"no": 1, "cat": "para", "catKo": "패러프레이징", "subKo": "반의어", "term": "transparent", "alt": "↔ opaque", "pron": "반의어 쌍", "meaning": "투명한 ↔ 불투명한 · (비유) 이해하기 쉬운 ↔ 난해한", "example": "The glass is _____ enough to see the contents clearly.", "breakdown": "trans- 통과 + par 보이다 + -ent → 속이 다 보이는 = transparent", "gloss": "바꿔 쓰기: transparent = see-through / easy to understand · opaque = not see-through / hard to understand", "tip": "opaque를 '명백한'으로 오역하지 않기 — '불투명한, 이해하기 어려운'.", "say": "transparent, opaque"}, {"no": 2, "cat": "para", "catKo": "패러프레이징", "subKo": "반의어", "term": "approximate", "alt": "↔ exact", "pron": "반의어 쌍", "meaning": "대략적인(근사치의) ↔ 정확한(정밀한)", "example": "The _____ estimate was close to the real cost.", "breakdown": "ap- ~로 + proxim 가까이 + -ate → 실제에 가까운 = 대략적인", "gloss": "바꿔 쓰기: approximate(형) = rough / estimated · exactly(부) = precisely", "tip": "approximate는 형용사 '대략적인', approximately는 부사 '대략' — exact와 짝으로 기억.", "say": "approximate, exact"}, {"no": 3, "cat": "para", "catKo": "패러프레이징", "subKo": "유의어", "term": "crucial", "alt": "= indispensable", "pron": "유의어 쌍", "meaning": "결정적인, 중대한 = 없어서는 안 될, 필수의", "example": "Good sleep is _____ for memory consolidation.", "breakdown": "cruc 십자가 + -ial → 갈림길의 십자가 → 결정적인 / in- 부정 + dispens 나누어 주다 + -able → 나누어 줄 수 없는 = 필수의", "gloss": "바꿔 쓰기: crucial = critical / essential / vital · indispensable = essential / absolutely necessary", "tip": "crucial to A / indispensable to A — 뒤에 전치사 to + 명사가 빈출.", "say": "crucial, indispensable"}, {"no": 4, "cat": "para", "catKo": "패러프레이징", "subKo": "유의어·뉘앙스", "term": "diminish", "alt": "≈ alleviate", "pron": "유의어·뉘앙스", "meaning": "줄어들다·줄이다 ≈ (고통·문제를) 완화하다", "example": "Stress can _____ our ability to concentrate.", "breakdown": "di- 완전히 + min 작게 + -ish → 작아지다 / ad- ~로 + lev 가볍게 + -iate → 가볍게 만들다 = 완화하다", "gloss": "바꿔 쓰기: diminish = reduce / decrease (양·크기) · alleviate = ease / relieve (고통·문제)", "tip": "alleviate는 주로 고통·빈곤·문제를 '완화' — '줄이다'로만 외우면 어색한 자리 주의.", "say": "diminish, alleviate"}, {"no": 5, "cat": "para", "catKo": "패러프레이징", "subKo": "반의어", "term": "subtle", "alt": "↔ conspicuous", "pron": "반의어 쌍", "meaning": "미묘한, 감지하기 어려운 ↔ 눈에 띄는, 현저한", "example": "The change in tone was so _____ that few listeners noticed it.", "breakdown": "sub- 아래 + tle 베 짜기 → 곱게 짠 → 미묘한 / con- 함께 + spic 보다 + -uous → 다 같이 보이는 = 눈에 띄는", "gloss": "바꿔 쓰기: subtle = slight / not obvious · conspicuous = easily noticed / obvious", "tip": "반대 짝은 subtle ↔ obvious/conspicuous — 부사 subtly(미묘하게) 철자까지 확인.", "say": "subtle, conspicuous"}, {"no": 6, "cat": "para", "catKo": "패러프레이징", "subKo": "반의어", "term": "deter", "alt": "↔ foster", "pron": "반의어 쌍", "meaning": "단념시키다, 억제하다 ↔ 촉진하다, 조장하다", "example": "Higher fines may _____ drivers from using phones while driving.", "breakdown": "de- 멀리 + terr 무서움 → 겁줘서 멀리하게 하다 / foster = 먹이다 → 키우다 → 촉진하다", "gloss": "바꿔 쓰기: deter A from -ing = discourage A from -ing · foster = promote / encourage", "tip": "deter는 deter A from -ing 형태로 빈출 — 전치사 from을 빠뜨리면 감점.", "say": "deter, foster"}, {"no": 7, "cat": "para", "catKo": "패러프레이징", "subKo": "반의어", "term": "coherent", "alt": "↔ ambiguous", "pron": "반의어 쌍", "meaning": "일관성 있는, 논리 정연한 ↔ 모호한, 두 가지로 해석되는", "example": "Her essay was _____ and easy to follow from start to finish.", "breakdown": "co- 함께 + her 접하다 + -ent → 서로 이어지는 = 일관성 있는 / ambi- 양쪽 + ag 움직이다 + -ous → 양쪽으로 갈 수 있는 = 모호한", "gloss": "바꿔 쓰기: coherent = logical and clear · ambiguous = unclear / open to more than one meaning", "tip": "coherent의 반대는 incoherent, ambiguous의 반대는 clear/unambiguous — 짝을 헷갈리지 않기.", "say": "coherent, ambiguous"}, {"no": 8, "cat": "para", "catKo": "패러프레이징", "subKo": "반의어", "term": "vulnerable", "alt": "↔ resilient", "pron": "반의어 쌍", "meaning": "취약한, 상처받기 쉬운 ↔ 회복력 있는, 탄력적인", "example": "Elderly people are more _____ to extreme heat.", "breakdown": "vulnera 상처 + -able ~되기 쉬운 = 취약한 / re- 다시 + salire 뛰다 + -ient → 튀어 오르는 = 회복력 있는", "gloss": "바꿔 쓰기: be vulnerable to = be easily hurt by · resilient = able to recover quickly", "tip": "vulnerable to + 명사(~에 취약한) 전치사 to 확인 — resilient는 '회복력 있는'으로 paraphrase 빈출.", "say": "vulnerable, resilient"}, {"no": 9, "cat": "para", "catKo": "패러프레이징", "subKo": "혼동 어족", "term": "imply", "alt": "↔ explicit", "pron": "혼동 어족", "meaning": "암시하다, 직접 말하지 않고 넌지시 뜻하다 ↔ 명시적인, 분명히 밝힌", "example": "His silence seemed to _____ that he disagreed with the plan.", "breakdown": "im- 안 + ply 접다 → 안에 접어 넣다 = 속뜻을 담다 / ex- 밖 + plic 접다 + -it → 밖으로 펼친 = 명시적인", "gloss": "어족 정리: imply(동) 암시하다 → implicit(형) 암묵적인 ↔ explicit(형) 명시적인", "tip": "imply의 형용사는 implicit — explicit(명시적인)의 반대도 implicit! 두 단어를 짝으로 외우지 말고 어족으로 기억.", "say": "imply, explicit"}, {"no": 10, "cat": "para", "catKo": "패러프레이징", "subKo": "반의어", "term": "scrutinize", "alt": "↔ overlook", "pron": "반의어 쌍", "meaning": "면밀히 검토하다, 세세히 살피다 ↔ 못 보고 지나치다, 간과하다", "example": "Please _____ the contract carefully before you sign it.", "breakdown": "scrutiny 면밀한 조사 + -ize ~하게 하다 / over- 위로 + look 보다 → 위로 건너뛰어 보다 = 못 보고 넘기다", "gloss": "바꿔 쓰기: scrutinize = examine closely · overlook = fail to notice / ignore", "tip": "overlook은 '간과하다'와 '(좋은 점을) 너그러이 봐주다' 두 뜻 — 문맥으로 구분.", "say": "scrutinize, overlook"}, {"no": 11, "cat": "para", "catKo": "패러프레이징", "subKo": "반의어", "term": "mitigate", "alt": "↔ aggravate", "pron": "반의어 쌍", "meaning": "완화하다, 누그러뜨리다 ↔ 악화시키다, 더 심하게 만들다", "example": "Planting trees can help _____ the effects of urban heat.", "breakdown": "mitis 부드러운 + -igate 만들다 → 부드럽게 하다 / ad- ~로 + grav 무겁게 + -ate → 더 무겁게 하다 = 악화시키다", "gloss": "바꿔 쓰기: mitigate = ease / lessen · aggravate = worsen", "tip": "alleviate와 유의어 — mitigate는 주로 '위험·영향·피해'를, alleviate는 '고통·증상'을 완화.", "say": "mitigate, aggravate"}, {"no": 12, "cat": "para", "catKo": "패러프레이징", "subKo": "반의어", "term": "abundant", "alt": "↔ scarce", "pron": "반의어 쌍", "meaning": "풍부한, 많은 ↔ 부족한, 드문", "example": "Fresh water is _____ in this region during the rainy season.", "breakdown": "ab- ~에서 + unda 물결 + -ant → 넘쳐 흐르는 = 풍부한 / scarce ← ex- 밖 + carpere 따다 → 뽑아 가 적게 남은 = 부족한", "gloss": "바꿔 쓰기: abundant = plentiful / rich · scarce = rare / in short supply", "tip": "명사형 변형 출제 빈출 — abundance(풍부) ↔ scarcity(부족).", "say": "abundant, scarce"}, {"no": 13, "cat": "para", "catKo": "패러프레이징", "subKo": "반의어", "term": "plausible", "alt": "↔ far-fetched", "pron": "반의어 쌍", "meaning": "그럴듯한, 믿을 만한 ↔ 억지스러운, 믿기 힘든", "example": "Her explanation sounded _____ enough for the class to believe.", "breakdown": "plaus 박수 치다 + -ible ~할 수 있는 → 박수 받을 만한 = 그럴듯한 / far 멀리 + fetched 가져온 → 멀리서 끌어온 = 억지스러운", "gloss": "바꿔 쓰기: plausible = believable / reasonable · far-fetched = hard to believe / unrealistic", "tip": "반대말 implausible은 p를 유지 — 철자 함정 확인.", "say": "plausible, far-fetched"}, {"no": 14, "cat": "para", "catKo": "패러프레이징", "subKo": "반의어", "term": "superficial", "alt": "↔ profound", "pron": "반의어 쌍", "meaning": "피상적인, 깊이 없는 ↔ 심오한, 깊은", "example": "His _____ knowledge of the topic was exposed during the discussion.", "breakdown": "super- 위 + faci 표면 + -al → 표면만 본 = 피상적인 / pro- 앞으로 + fund 바닥 + -us → 바닥까지 내려간 = 심오한", "gloss": "바꿔 쓰기: superficial = shallow / not deep · profound = deep / significant", "tip": "superficial은 '겉으로만 보는', profound는 '깊이 있는' — 내신 지문 변형 빈출 반의어.", "say": "superficial, profound"}, {"no": 15, "cat": "para", "catKo": "패러프레이징", "subKo": "반의어", "term": "undermine", "alt": "↔ reinforce", "pron": "반의어 쌍", "meaning": "약화시키다, 훼손하다 ↔ 강화하다, 보강하다", "example": "Constant criticism can _____ a child's confidence.", "breakdown": "under 아래 + mine 광산 갱도 → 밑을 파내다 = 약화시키다 / re- 다시 + in- 안 + force 힘 → 힘을 다시 넣다 = 강화하다", "gloss": "바꿔 쓰기: undermine = weaken / damage gradually · reinforce = strengthen / support", "tip": "undermine은 '서서히 밑에서부터 무너뜨리다'는 뉘앙스 — '이해하다'로 오역 주의.", "say": "undermine, reinforce"}, {"no": 16, "cat": "para", "catKo": "패러프레이징", "subKo": "반의어", "term": "persistent", "alt": "↔ fleeting", "pron": "반의어 쌍", "meaning": "지속적인, 끈질긴 ↔ 순식간에 지나가는, 덧없는", "example": "She made _____ efforts to improve her grades.", "breakdown": "per- 끝까지 + sister 서다 + -ent → 끝까지 서 있는 = 지속적인 / fleet 빠르게 지나가다 + -ing → 순식간의", "gloss": "바꿔 쓰기: persistent = lasting / continuous · fleeting = brief / passing quickly", "tip": "fleet(함대)와 형태가 같아도 여기서는 '빠르게 지나가는' 동사에서 온 형용사.", "say": "persistent, fleeting"}, {"no": 17, "cat": "para", "catKo": "패러프레이징", "subKo": "반의어", "term": "tangible", "alt": "↔ intangible", "pron": "반의어 쌍", "meaning": "만질 수 있는, 유형의 ↔ 만질 수 없는, 무형의", "example": "The company reported a _____ increase in sales this quarter.", "breakdown": "tang 손을 대다 + -ible ~할 수 있는 → 만질 수 있는 / in- 부정 + tangible → 만질 수 없는", "gloss": "바꿔 쓰기: tangible = concrete / real and visible · intangible = abstract / not physical", "tip": "tangible asset(유형 자산) ↔ intangible asset(무형 자산) — 사회·경제 지문 단골 표현.", "say": "tangible, intangible"}, {"no": 18, "cat": "para", "catKo": "패러프레이징", "subKo": "반의어", "term": "reluctant", "alt": "↔ eager", "pron": "반의어 쌍", "meaning": "꺼려하는, 내키지 않는 ↔ 열망하는, 간절히 바라는", "example": "Many employees were _____ to accept the new rules at first.", "breakdown": "re- 뒤로 + luctari 씨름하다 + -ant → 뒤로 물러서려는 = 꺼려하는 / eager ← acer 날카로운 → 열의 있는 = 열망하는", "gloss": "바꿔 쓰기: be reluctant to - = be unwilling to - · be eager to - = be keen to -", "tip": "be reluctant to부정사 / be eager to부정사 — 전치사가 아니라 to부정사가 오는 점 확인.", "say": "reluctant, eager"}, {"no": 19, "cat": "para", "catKo": "패러프레이징", "subKo": "반의어", "term": "advocate", "alt": "↔ oppose", "pron": "반의어 쌍", "meaning": "옹호하다, 지지하다 ↔ 반대하다, 저항하다", "example": "Several experts _____ a ban on single-use plastics.", "breakdown": "ad- ~로 + voc 소리치다 + -ate → ~쪽으로 말하다 = 옹호하다 / ob- 반대 + pose 놓다 → 맞서 놓다 = 반대하다", "gloss": "바꿔 쓰기: advocate = support / speak in favor of · oppose = be against", "tip": "advocate는 동사 '옹호하다'와 명사 '옹호자' 둘 다 가능 — advocate for + 명사(~를 옹호하다).", "say": "advocate, oppose"}, {"no": 20, "cat": "para", "catKo": "패러프레이징", "subKo": "반의어", "term": "credible", "alt": "↔ dubious", "pron": "반의어 쌍", "meaning": "신뢰할 수 있는, 믿을 만한 ↔ 의심스러운, 미덥지 못한", "example": "The witness gave a _____ account of what had happened.", "breakdown": "cred 믿다 + -ible ~할 수 있는 → 믿을 수 있는 / dubius 의심스러운 ← duo 둘 → 둘 사이에서 망설이는 = 의심스러운", "gloss": "바꿔 쓰기: credible = believable / reliable · dubious = doubtful / questionable", "tip": "credibility(신빙성) ↔ doubt(의심) 어근으로 연결해 기억.", "say": "credible, dubious"}, {"no": 21, "cat": "writing", "catKo": "조건 영작 구문", "subKo": "과거 추측", "term": "must have p.p.", "alt": "~했음이 틀림없다 (과거 추측)", "pron": "과거 강한 추측", "meaning": "She must have missed the bus.", "example": "그녀는 버스를 놓쳤음이 틀림없다.", "breakdown": "must + have + p.p. → 과거 사실에 대한 강한 추측", "gloss": "구문 전환: She must have missed the bus. = I'm sure she missed the bus.", "tip": "must have p.p.의 부정은 must not have p.p.가 아니라 can't have p.p.(~했을 리가 없다).", "say": "She must have missed the bus."}, {"no": 22, "cat": "writing", "catKo": "조건 영작 구문", "subKo": "과거 후회", "term": "should not have p.p.", "alt": "~하지 말았어야 했다 (과거 후회)", "pron": "과거 후회·비난", "meaning": "You should not have told him the secret.", "example": "너는 그에게 비밀을 말하지 말았어야 했다.", "breakdown": "should + not + have + p.p. → 과거에 하지 않는 것이 옳았던 일 (후회·비난)", "gloss": "구문 전환: You should not have told him. = It was wrong of you to tell him.", "tip": "not은 should 바로 뒤 — should have not p.p. 어순은 오답. should have p.p.(~했어야 했다)와 의미 구분.", "say": "You should not have told him the secret."}, {"no": 23, "cat": "writing", "catKo": "조건 영작 구문", "subKo": "비교·선택", "term": "not so much A as B", "alt": "A라기보다는 B", "pron": "A라기보다 B", "meaning": "He was not so much angry as disappointed.", "example": "그는 화가 났다기보다는 실망했다.", "breakdown": "not so much A as B → A보다는 B (A라고 보기 어려움)", "gloss": "구문 전환: not so much A as B = B rather than A = less A than B", "tip": "as 뒤에는 A와 병렬되는 형태 — 형용사는 형용사, 명사는 명사로 맞춰야 감점 없음.", "say": "He was not so much angry as disappointed."}, {"no": 24, "cat": "writing", "catKo": "조건 영작 구문", "subKo": "동등 비교", "term": "as + 원급 + as", "alt": "~만큼 …한 (~만큼 …하다)", "pron": "동등 비교", "meaning": "This book is as useful as that one.", "example": "이 책은 저 책만큼 유용하다.", "breakdown": "as + 형용사/부사 원급 + as → 둘이 같은 정도", "gloss": "구문 전환: as useful as = just as useful as = no less useful than", "tip": "as 뒤에는 반드시 원급 — not as + 원급 + as(~만큼 …하지는 않다)와 비교급 than을 섞지 않기.", "say": "This book is as useful as that one."}, {"no": 25, "cat": "writing", "catKo": "조건 영작 구문", "subKo": "부대상황", "term": "with + 목적어 + 분사", "alt": "목적어가 …된 채로 / …하면서", "pron": "부대상황", "meaning": "She sat by the window with her eyes closed.", "example": "그녀는 눈을 감은 채 창가에 앉아 있었다.", "breakdown": "with + 목적어 + 현재분사(능동·진행) / 과거분사(수동·완료)", "gloss": "구문 전환: with her eyes closed = her eyes being closed → 부대상황 분사구문", "tip": "목적어와 분사의 관계가 수동이면 p.p. — 눈(eyes)은 감겨지는 쪽이라 closed. 능동이면 -ing.", "say": "She sat by the window with her eyes closed."}, {"no": 26, "cat": "writing", "catKo": "조건 영작 구문", "subKo": "강조 구문", "term": "It is ~ that 강조구문", "alt": "강조할 말을 It is와 that 사이에", "pron": "강조 구문", "meaning": "It was my brother that broke the window.", "example": "창문을 깬 사람은 바로 내 동생이었다.", "breakdown": "It is/was + 강조어 + that ~ → 강조어를 빼도 나머지 문장이 완전해야 함", "gloss": "구문 전환: It was my brother that broke the window. = My brother broke the window.", "tip": "가주어 It 구문과 구별 — 강조어를 빼도 문장이 성립. 사람이면 who/that, 사물이면 which/that.", "say": "It was my brother that broke the window."}, {"no": 27, "cat": "writing", "catKo": "조건 영작 구문", "subKo": "부정어 도치", "term": "Not only 도치", "alt": "Not only + 조동사 + 주어 ~", "pron": "부정어 도치", "meaning": "Not only did she win the prize, but she also donated it.", "example": "그녀는 상을 받았을 뿐만 아니라 그것을 기부하기도 했다.", "breakdown": "Not only + (조동사) + 주어 + 동사 ~ but (also) → 앞 절만 도치, 뒤 절은 정상 어순", "gloss": "구문 전환: Not only did she win ~ = She not only won ~", "tip": "조동사가 없으면 do/does/did를 끌어와 동사원형 — did she win(동사원형). 뒤 절은 도치하지 않음.", "say": "Not only did she win the prize, but she also donated it."}, {"no": 28, "cat": "writing", "catKo": "조건 영작 구문", "subKo": "비례 비교", "term": "The 비교급, the 비교급", "alt": "~하면 할수록 더 …하다", "pron": "비례 비교", "meaning": "The more you practice, the better you become.", "example": "연습하면 할수록 더 나아진다.", "breakdown": "The + 비교급 + 주어 + 동사, the + 비교급 + 주어 + 동사 → 앞 절은 조건, 뒤 절은 결과", "gloss": "구문 전환: The more you practice, the better you become. = If you practice more, you become better.", "tip": "어순은 'The 비교급 + S + V' — 명사가 오면 'The + 비교급 + 명사'. the를 빠뜨리면 감점.", "say": "The more you practice, the better you become."}, {"no": 29, "cat": "writing", "catKo": "조건 영작 구문", "subKo": "충고·선호", "term": "had better / would rather", "alt": "~하는 게 낫다 / 차라리 ~하겠다", "pron": "충고·선호", "meaning": "You had better see a doctor right away.", "example": "너는 당장 병원에 가 보는 게 낫겠다.", "breakdown": "had better + 동사원형(~하는 게 낫다) / would rather + 동사원형(~하겠다)", "gloss": "구문 전환: You had better see a doctor. = You should see a doctor. / I would rather stay home. = I prefer to stay home.", "tip": "부정은 had better not + 동사원형, would rather not + 동사원형 — to부정사·-ing가 아님.", "say": "You had better see a doctor right away."}, {"no": 30, "cat": "writing", "catKo": "조건 영작 구문", "subKo": "가정법 과거 도치", "term": "were it not for", "alt": "~이 없다면 (가정법 과거)", "pron": "가정법 과거", "meaning": "Were it not for your help, I could not finish this.", "example": "네 도움이 없다면 나는 이것을 끝내지 못할 것이다.", "breakdown": "If it were not for = Were it not for → 현재 사실의 반대 가정", "gloss": "구문 전환: Were it not for = Without / But for / If it were not for", "tip": "If가 없어지며 were가 문두로 도치 — if를 쓰면 'If it were not for'로 주어 it을 생략하지 않음.", "say": "Were it not for your help, I could not finish this."}, {"no": 31, "cat": "writing", "catKo": "조건 영작 구문", "subKo": "가정법 과거완료 도치", "term": "had it not been for", "alt": "~이 없었더라면 (가정법 과거완료)", "pron": "가정법 과거완료", "meaning": "Had it not been for the rain, the game would have continued.", "example": "비가 없었더라면 경기는 계속되었을 것이다.", "breakdown": "If it had not been for = Had it not been for → 과거 사실의 반대 가정", "gloss": "구문 전환: Had it not been for = Without / But for + 명사 (과거 문맥)", "tip": "주절은 would/could/might + have + p.p. — 'would have continued' 형태 확인.", "say": "Had it not been for the rain, the game would have continued."}, {"no": 32, "cat": "writing", "catKo": "조건 영작 구문", "subKo": "원인·결과", "term": "so + 형/부 + that", "alt": "너무 ~해서 …하다", "pron": "결과", "meaning": "The lecture was so boring that some students fell asleep.", "example": "그 강의는 너무 지루해서 몇몇 학생이 잠들었다.", "breakdown": "so + 형용사/부사 + that + 주어 + 동사 → 원인 → 결과", "gloss": "구문 전환: so boring that ~ = such a boring lecture that ~ / very boring, so ~", "tip": "such + (a/an) + 형용사 + 명사 + that와 바꿔 쓰기 — so 뒤에는 형용사·부사만 온다.", "say": "The lecture was so boring that some students fell asleep."}, {"no": 33, "cat": "writing", "catKo": "조건 영작 구문", "subKo": "부정 결과", "term": "too + 형/부 + to부정사", "alt": "너무 ~해서 …할 수 없다", "pron": "부정 결과", "meaning": "He was too tired to finish the assignment.", "example": "그는 너무 피곤해서 과제를 끝낼 수 없었다.", "breakdown": "too + 형용사/부사 + to + 동사원형 → '너무 ~해서 …할 수 없다'(부정 의미)", "gloss": "구문 전환: too tired to finish = so tired that he could not finish", "tip": "to부정사 앞에 for + 목적격으로 의미상 주어 표시 — too tired for him to finish. not을 넣지 않아도 부정.", "say": "He was too tired to finish the assignment."}, {"no": 34, "cat": "writing", "catKo": "조건 영작 구문", "subKo": "분사구문", "term": "분사구문 (Having p.p.)", "alt": "…해서 / …한 뒤에 (분사구문)", "pron": "분사구문", "meaning": "Having finished his homework, he went out to play.", "example": "숙제를 마친 뒤, 그는 놀러 나갔다.", "breakdown": "접속사 + 주어 + 동사 → 동사의 -ing / 완료면 Having p.p. / 수동이면 p.p.", "gloss": "구문 전환: Having finished his homework, he went out. = After he had finished his homework, he went out.", "tip": "분사구문의 의미상 주어는 주절 주어와 같아야 함 — 다르면 with/being 구문으로.", "say": "Having finished his homework, he went out to play."}, {"no": 35, "cat": "writing", "catKo": "조건 영작 구문", "subKo": "관계대명사", "term": "관계대명사 what", "alt": "…하는 것 (선행사 포함)", "pron": "관계대명사 what", "meaning": "What surprised me most was his calm attitude.", "example": "나를 가장 놀라게 한 것은 그의 침착한 태도였다.", "breakdown": "what = the thing(s) that → 선행사를 포함하므로 what 앞에는 선행사(명사)가 올 수 없음", "gloss": "구문 전환: What surprised me = The thing that surprised me", "tip": "선행사(명사)가 있으면 that/which, 없으면 what — 'all what'은 틀리고 all that이 맞음.", "say": "What surprised me most was his calm attitude."}, {"no": 36, "cat": "trap", "catKo": "어법 함정", "subKo": "수 일치", "term": "수 일치 — The number of", "alt": "The number of students in our class ___ increasing.", "pron": "단수 is", "meaning": "정답은 is — The number(단수)가 주어", "example": "The number of students in our class is increasing.", "breakdown": "The number of + 복수명사는 '~의 수'로 핵심 주어가 The number(단수) → 동사는 단수 is", "gloss": "비교: a number of + 복수명사 = 많은 → 복수 동사 are", "tip": "of students에 끌려 are를 쓰면 오답 — 동사 앞 of students를 걷어내고 진짜 주어를 확인.", "say": "The number of students in our class is increasing."}, {"no": 37, "cat": "trap", "catKo": "어법 함정", "subKo": "수 일치", "term": "수 일치 — 삽입절·전치사구", "alt": "The teacher, together with two students, ___ in the lab.", "pron": "단수 was", "meaning": "정답은 was — 주어 The teacher(단수)", "example": "The teacher, together with two students, was in the lab.", "breakdown": "주어 뒤의 , together with ~ / as well as ~ / along with ~는 주어가 아니라 부가 표현 → 동사는 원래 주어 The teacher에 맞춤", "gloss": "같은 패턴: A as well as B / A along with B / A including B + (A에 맞춘) 동사", "tip": "쉼표 사이 표현을 지우고 문장을 다시 읽기 — 삽입구 명사에 동사를 맞추면 함정.", "say": "The teacher, together with two students, was in the lab."}, {"no": 38, "cat": "trap", "catKo": "어법 함정", "subKo": "관계대명사", "term": "관계대명사 what vs that", "alt": "I don't understand ___ he is trying to say.", "pron": "what", "meaning": "정답은 what — say의 목적어(선행사 없는 '…하는 것')", "example": "I don't understand what he is trying to say.", "breakdown": "what = the thing(s) that → 문장 안에 선행사(명사)가 없고 뒤에 목적어가 빠져 있으면 what", "gloss": "비교: This is the book that he wrote. → 선행사 the book이 있으므로 that(또는 which)", "tip": "what 앞에 명사 선행사가 오면 틀림 — 선행사가 있으면 that/which를 골라야 함.", "say": "I don't understand what he is trying to say."}, {"no": 39, "cat": "trap", "catKo": "어법 함정", "subKo": "관계대명사", "term": "계속적 용법 — which", "alt": "He passed the exam, ___ surprised everyone.", "pron": "which (that 불가)", "meaning": "정답은 which — 콤마 뒤 계속적 용법에는 that을 쓸 수 없음", "example": "He passed the exam, which surprised everyone.", "breakdown": "콤마 뒤에서 앞 문장 전체를 받는 계속적 관계대명사는 which — that은 계속적 용법에 쓰지 않음", "gloss": "비교: He passed the exam, which surprised everyone. = He passed the exam, and it surprised everyone.", "tip": "콤마 앞이 사람이면 who, 사물·앞 절 전체면 which — '콤마 + that'은 무조건 함정.", "say": "He passed the exam, which surprised everyone."}, {"no": 40, "cat": "trap", "catKo": "어법 함정", "subKo": "분사", "term": "현재분사 vs 과거분사", "alt": "The results of the survey were quite ___ (disappoint).", "pron": "disappointing", "meaning": "정답은 disappointing — 결과가 '실망하게 하는' 쪽(능동·원인)", "example": "The results of the survey were quite disappointing.", "breakdown": "원인(사물·상황)은 -ing, 감정을 느끼는 사람·대상은 p.p. → the results are disappointing / the people are disappointed", "gloss": "같은 쌍: surprising ↔ surprised · interesting ↔ interested · frightening ↔ frightened", "tip": "주어가 '감정을 일으키는 쪽'인지 '느끼는 쪽'인지 먼저 판단 — 사람이면 대개 p.p.", "say": "The results of the survey were quite disappointing."}, {"no": 41, "cat": "trap", "catKo": "어법 함정", "subKo": "병렬구조", "term": "병렬구조", "alt": "She enjoys reading, writing, and ___ (hike).", "pron": "hiking", "meaning": "정답은 hiking — and 앞뒤가 -ing 동명사로 병렬", "example": "She enjoys reading, writing, and hiking.", "breakdown": "A, B, and C에서 A·B·C의 문법 형태를 같게 맞춤 → reading, writing, hiking", "gloss": "같은 예: not only A but also B · both A and B · either A or B — 둘 다 같은 형태", "tip": "enjoy + 동명사(-ing) 확인도 함께 — enjoys to read/write/hike처럼 to부정사로 받으면 오답.", "say": "She enjoys reading, writing, and hiking."}, {"no": 42, "cat": "trap", "catKo": "어법 함정", "subKo": "수동태", "term": "수동태 불가 자동사", "alt": "The accident ___ (happen) near the station last night.", "pron": "happened (수동 불가)", "meaning": "정답은 happened — happen은 자동사라 수동태 be happened 불가", "example": "The accident happened near the station last night.", "breakdown": "happen(일어나다)은 목적어를 받지 않는 자동사 → 수동태 불가 → 능동태 과거 happened", "gloss": "대표 자동사: happen · occur · take place · arrive · rise · come about · break out", "tip": "'~된다'고 해서 모두 수동태로 바꾸면 함정 — '일어나다, 발생하다'는 능동태가 기본.", "say": "The accident happened near the station last night."}, {"no": 43, "cat": "trap", "catKo": "어법 함정", "subKo": "대명사", "term": "대명사 지칭·수 일치", "alt": "Each of the students must submit ___ assignment by Friday.", "pron": "their (단수 취급)", "meaning": "정답은 their — each + 단수 명사·단수 동사, 대명사는 성별 중립 their", "example": "Each of the students must submit their assignment by Friday.", "breakdown": "each는 단수로 취급 → everyone/everybody/anyone도 단수 동사. 성별을 모를 때 대명사는 their가 현대 문법 표준", "gloss": "비교: Every student has his or her own desk. — 시험에서는 단수 동사 has 확인", "tip": "each/every/either/neither/everybody + 단수 동사 — 뒤에 are/were가 보이면 오답.", "say": "Each of the students must submit their assignment by Friday."}, {"no": 44, "cat": "trap", "catKo": "어법 함정", "subKo": "시제 일치", "term": "시제 일치 — 과거 속의 과거", "alt": "She said that she ___ (see) the movie the day before.", "pron": "had seen (대과거)", "meaning": "정답은 had seen — said보다 더 이전 일은 과거완료", "example": "She said that she had seen the movie the day before.", "breakdown": "주절이 과거(said)면 종속절은 과거 또는 과거완료 — 종속절 사건이 더 먼저면 had p.p.", "gloss": "비교: the day before(그 전날), the year before 등 대과거 표지와 함께 출제", "tip": "the day before가 '더 이전'의 표지 — saw(단순과거)로 쓰면 시제 일치 함정.", "say": "She said that she had seen the movie the day before."}, {"no": 45, "cat": "trap", "catKo": "어법 함정", "subKo": "도치", "term": "부정어 문두 도치", "alt": "Never ___ (have) I seen such a beautiful sunset.", "pron": "have (도치)", "meaning": "정답은 have — 부정어 Never가 문두로 나가면 조동사 + 주어 도치", "example": "Never have I seen such a beautiful sunset.", "breakdown": "부정어(never, hardly, not until, no sooner 등)가 문두로 나가면 의문문 어순(조동사 + 주어)으로 도치", "gloss": "같은 예: Not until last night did I realize the truth. · No sooner had he left than it rained.", "tip": "도치 뒤 주어가 대명사 I여도 의문문처럼 have I — 'Never I have seen'은 오답.", "say": "Never have I seen such a beautiful sunset."}];
+  var AUDIO = {"1":["469c8b155a.mp3","2fd4050f2e.mp3"],"2":["0ec88424ba.mp3","1c25ce8104.mp3"],"3":["ad2fa0c399.mp3","c83ee36618.mp3"],"4":["1c118ea8b8.mp3","ba6e0fb780.mp3"],"5":["d86dfa29ab.mp3","c98e2c0710.mp3"],"6":["fab63f0adf.mp3","f2fcf5368d.mp3"],"7":["2b0c722aa2.mp3","2bc0237c1d.mp3"],"8":["b0466d04c5.mp3","eb92617b47.mp3"],"9":["6ea50753c8.mp3","e40d801ab5.mp3"],"10":["2c08a08800.mp3","d1dd2ae1f4.mp3"],"11":["80e144e812.mp3","0b669834e4.mp3"],"12":["e8de51022c.mp3","f0b7024e2d.mp3"],"13":["d66b136dd0.mp3","23a8a609f0.mp3"],"14":["c3ee3b6a72.mp3","6c50154f60.mp3"],"15":["2850542e43.mp3","05277899ae.mp3"],"16":["522b886321.mp3","acbd319759.mp3"],"17":["751fd8ee3a.mp3","fd57b80f22.mp3"],"18":["c3bd44825a.mp3","a7a16e31d4.mp3"],"19":["9e465bc81d.mp3","04bc74c346.mp3"],"20":["3a799a6167.mp3","e692a947df.mp3"],"21":["b3b96c044f.mp3","b3b96c044f.mp3"],"22":["ba9b210f19.mp3","ba9b210f19.mp3"],"23":["7eab0407f3.mp3","7eab0407f3.mp3"],"24":["237ee73102.mp3","237ee73102.mp3"],"25":["12f4b59a54.mp3","12f4b59a54.mp3"],"26":["6463d0c68e.mp3","6463d0c68e.mp3"],"27":["bd54d9ab5b.mp3","bd54d9ab5b.mp3"],"28":["e79662fb0e.mp3","e79662fb0e.mp3"],"29":["d360a61f77.mp3","d360a61f77.mp3"],"30":["27ae02a845.mp3","27ae02a845.mp3"],"31":["731e321578.mp3","731e321578.mp3"],"32":["7c501bcb91.mp3","7c501bcb91.mp3"],"33":["97c69b17e6.mp3","97c69b17e6.mp3"],"34":["6a1033b326.mp3","6a1033b326.mp3"],"35":["60ce26646c.mp3","60ce26646c.mp3"],"36":["68123b352c.mp3","68123b352c.mp3"],"37":["10dcc43603.mp3","10dcc43603.mp3"],"38":["753d2bb2e3.mp3","753d2bb2e3.mp3"],"39":["61eb96fdd7.mp3","61eb96fdd7.mp3"],"40":["1e91fe7d75.mp3","1e91fe7d75.mp3"],"41":["debd2d4aae.mp3","debd2d4aae.mp3"],"42":["b002dfe759.mp3","b002dfe759.mp3"],"43":["1f326b6fdd.mp3","1f326b6fdd.mp3"],"44":["8a6f1d9d3e.mp3","8a6f1d9d3e.mp3"],"45":["3665333d39.mp3","3665333d39.mp3"]};
   var CAT_KO = {para:'패러프레이징', writing:'조건 영작 구문', trap:'어법 함정'};
   var TOTAL = CARDS.length;
   var MASTER_KEY = 'sollab-naesin-cnsa-mastered-v1';
@@ -444,36 +478,109 @@ button{font-family:inherit}
 
   /* ── 토스트 ── */
   var toastTimer = null;
-  function toast(msg){
+  function toast(msg, link, linkText){
     var t = $('toast');
-    t.textContent = msg;
+    if (link) {
+      t.innerHTML = esc(msg) + '<a class="toast-link" href="' + esc(link) + '">' + esc(linkText || '밖에서 열기') + '</a>';
+      t.classList.add('has-link');
+    } else {
+      t.textContent = msg;
+      t.classList.remove('has-link');
+    }
     t.classList.add('show');
     clearTimeout(toastTimer);
-    toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 2000);
+    toastTimer = setTimeout(function(){ t.classList.remove('show'); t.classList.remove('has-link'); }, link ? 9000 : 2000);
   }
 
-  /* ── 발음 듣기 (Web Speech API) ── */
-  function speak(text){
+  /* ── 발음 듣기 — 실제 MP3 재생 (카카오톡 인앱 브라우저 포함), 실패 시 Web Speech 폴백 ── */
+  var AUDIO_BASE = '/assets/audio/cards/naesin/';
+  var audioCache = {};
+  var currentAudio = null, currentBtn = null;
+
+  function audioFile(no, i){
+    var a = AUDIO[String(no)];
+    return a && a[i] ? a[i] : '';
+  }
+  function isKakaoTalk(){ return /kakaotalk/i.test(navigator.userAgent || ''); }
+  function warmAudio(file){
+    if (!file) return;
     try {
-      if (!('speechSynthesis' in window) || !window.speechSynthesis || typeof SpeechSynthesisUtterance === 'undefined') {
-        toast('이 브라우저는 발음 듣기를 지원하지 않아요.');
+      if (!audioCache[file]) {
+        var a = new Audio();
+        a.preload = 'auto';
+        a.src = AUDIO_BASE + file;
+        audioCache[file] = a;
+      }
+    } catch (e) {}
+  }
+  function stopAudio(){
+    if (currentAudio) {
+      try { currentAudio.pause(); currentAudio.currentTime = 0; } catch (e) {}
+      currentAudio = null;
+    }
+    if (currentBtn) { currentBtn.classList.remove('is-playing'); currentBtn = null; }
+  }
+  function audioFailToast(){
+    if (isKakaoTalk()) {
+      toast('이 화면에서는 소리가 막혀 있어요.',
+        'kakaotalk://web/openExternal?url=' + encodeURIComponent(location.href), '카카오톡 밖에서 열기');
+    } else {
+      toast('소리를 재생할 수 없어요. 다시 한 번 눌러 주세요.');
+    }
+  }
+  function speakFallback(text){
+    var started = false;
+    try {
+      if ('speechSynthesis' in window && window.speechSynthesis && typeof SpeechSynthesisUtterance !== 'undefined') {
+        var synth = window.speechSynthesis;
+        synth.cancel();
+        var u = new SpeechSynthesisUtterance(text);
+        u.lang = 'en-US';
+        u.rate = 0.88;
+        u.pitch = 1.0;
+        var voices = synth.getVoices ? synth.getVoices() : [];
+        var pick = null;
+        for (var i = 0; i < voices.length; i++) { if (/^en[-_]US/i.test(voices[i].lang)) { pick = voices[i]; break; } }
+        if (!pick) { for (var k = 0; k < voices.length; k++) { if (/^en/i.test(voices[k].lang)) { pick = voices[k]; break; } } }
+        if (pick) u.voice = pick;
+        u.onstart = function(){ started = true; };
+        u.onerror = function(){ if (!started) audioFailToast(); };
+        synth.speak(u);
+        setTimeout(function(){ if (!started && !synth.speaking) audioFailToast(); }, 1300);
         return;
       }
-      var synth = window.speechSynthesis;
-      synth.cancel();
-      var u = new SpeechSynthesisUtterance(text);
-      u.lang = 'en-US';
-      u.rate = 0.88;
-      u.pitch = 1.0;
-      var voices = synth.getVoices ? synth.getVoices() : [];
-      var pick = null;
-      for (var i = 0; i < voices.length; i++) { if (/^en[-_]US/i.test(voices[i].lang)) { pick = voices[i]; break; } }
-      if (!pick) { for (var k = 0; k < voices.length; k++) { if (/^en/i.test(voices[k].lang)) { pick = voices[k]; break; } } }
-      if (pick) u.voice = pick;
-      synth.speak(u);
-    } catch (e) {
-      toast('발음 듣기를 재생할 수 없어요.');
-    }
+    } catch (e) {}
+    audioFailToast();
+  }
+  function playAudio(btn){
+    var file = btn.getAttribute('data-audio') || '';
+    var text = btn.getAttribute('data-speak') || '';
+    stopAudio();
+    if (!file) { speakFallback(text); return; }
+    var a;
+    try {
+      a = audioCache[file];
+      if (!a) { a = new Audio(AUDIO_BASE + file); audioCache[file] = a; }
+      else { try { a.pause(); a.currentTime = 0; } catch (e) {} }
+    } catch (e) { speakFallback(text); return; }
+    currentAudio = a; currentBtn = btn;
+    btn.classList.add('is-playing');
+    var handled = false;
+    var finished = function(){
+      if (currentBtn === btn) { btn.classList.remove('is-playing'); currentBtn = null; }
+      if (currentAudio === a) currentAudio = null;
+    };
+    var failed = function(){
+      if (handled) return; handled = true;
+      finished();
+      speakFallback(text);
+    };
+    a.onended = finished;
+    a.onerror = failed;
+    try {
+      var p = a.play();
+      if (p && p.catch) p.catch(function(err){ if (err && err.name === 'AbortError') return; failed(); });
+    } catch (e) { failed(); }
   }
 
   /* ── 목록 만들기 ── */
@@ -530,6 +637,7 @@ button{font-family:inherit}
 
     $('flipBtn').disabled = false; $('shuffleBtn').disabled = false; $('masteredBtn').disabled = false;
     var c = state.list[state.idx];
+    warmAudio(audioFile(c.no, 0)); warmAudio(audioFile(c.no, 1));
     var L = LBL[c.cat];
     flashcard.classList.add('cat-' + c.cat);
     var isDone = state.mastered.has(c.no);
@@ -544,7 +652,7 @@ button{font-family:inherit}
         '<div class="front-tap">' + L.frontHint + '</div>' +
       '</div>' +
       '<div class="face-bottom">' +
-        '<button class="speak" type="button" data-speak="' + esc(c.say) + '" aria-label="' + esc(c.term) + ' 발음 듣기">' + SPK + '발음 듣기</button>' +
+        '<button class="speak" type="button" data-audio="' + esc(audioFile(c.no, 0)) + '" data-speak="' + esc(c.say) + '" aria-label="' + esc(c.term) + ' 발음 듣기">' + SPK + '발음 듣기</button>' +
         '<span class="flip-hint">카드를 탭하면 뒤집혀요</span>' +
       '</div>';
 
@@ -561,6 +669,7 @@ button{font-family:inherit}
     }
 
     var backSay = c.cat === 'writing' ? c.meaning : c.example;
+    var backSaySpoken = c.cat === 'writing' ? c.meaning : c.example.replace(/_{2,}/g, c.term);
     faceBack.innerHTML =
       '<div class="face-top">' +
         '<span class="badge badge-' + c.cat + '">' + esc(c.catKo) + ' · ' + esc(c.subKo) + '</span>' +
@@ -575,7 +684,7 @@ button{font-family:inherit}
         '<div class="btip"><span class="tippill">' + L.tipLabel + '</span><span>' + esc(c.tip) + '</span></div>' +
       '</div>' +
       '<div class="face-bottom">' +
-        '<button class="speak" type="button" data-speak="' + esc(backSay) + '" aria-label="' + L.backSpeak + '">' + SPK + L.backSpeak + '</button>' +
+        '<button class="speak" type="button" data-audio="' + esc(audioFile(c.no, 1)) + '" data-speak="' + esc(backSaySpoken) + '" aria-label="' + L.backSpeak + '">' + SPK + L.backSpeak + '</button>' +
         '<span class="flip-hint">탭해서 앞면으로</span>' +
       '</div>';
 
@@ -791,7 +900,7 @@ button{font-family:inherit}
   });
   document.addEventListener('click', function(e){
     var sb = e.target.closest ? e.target.closest('.speak') : null;
-    if (sb) { e.stopPropagation(); speak(sb.getAttribute('data-speak')); }
+    if (sb) { e.stopPropagation(); playAudio(sb); }
   });
   $('prevBtn').addEventListener('click', function(){ go(-1); });
   $('nextBtn').addEventListener('click', function(){ go(1); });
