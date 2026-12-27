@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e172a">
+<title>SOLLAB · APT MEMORY — 약대 · 바이오 영어 암기 카드 80</title>
+<meta name="description" content="약대·약학·바이오 핵심 영어 80장 — 약리·작용기전 20 · 처방·복약지도 20 · 제형·성분 접두/접미사 20 · 바이오·생명과학 20을 카드 뒤집기·발음 듣기·4지선다 스피드 퀴즈로 외우는 무료 암기 카드. SOLLAB · APT MEMORY">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://sollabsc.site/pharmacy/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="솔랩 스터디카페 (SOLLAB)">
+<meta property="og:title" content="SOLLAB · APT MEMORY — 약대 · 바이오 영어 암기 카드 80">
+<meta property="og:description" content="efficacy · bioavailability · BID · -mycin · monoclonal antibody · CRISPR — 약대·약학·바이오 영어 80장을 카드 뒤집기와 스피드 퀴즈로. 무료.">
+<meta property="og:url" content="https://sollabsc.site/pharmacy/">
+<meta name="twitter:card" content="summary">
+<style>
+:root{
+  --navy:#0e172a; --navy2:#16233d; --navy3:#1b2b49;
+  --gold:#c9a65d; --gold-l:#e9c98a; --gold-d:#9d7c38;
+  --ivory:#f7f3ea; --rose:#e8458a; --rose-l:#ff9ac7;
+  --ok:#3ecf8e; --ink:#0a1220;
+  --muted:#9aa6bf; --line:rgba(201,166,93,.32);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+html{background-color:#0a1220}
+body{
+  min-height:100vh; color:var(--ivory);
+  font-family:'Pretendard','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','Malgun Gothic',system-ui,-apple-system,'Segoe UI',sans-serif;
+  background-color:#0a1220;
+  background-image:radial-gradient(1100px 600px at 85% -10%, rgba(201,166,93,.16), transparent 60%),
+             radial-gradient(900px 600px at -10% 100%, rgba(232,69,138,.13), transparent 60%),
+             linear-gradient(180deg,#0e172a 0%,#0a1220 100%);
+  background-repeat:no-repeat;
+  background-size:cover;
+  line-height:1.45; word-break:keep-all; overflow-wrap:anywhere;
+}
+button{font-family:inherit}
+.app{max-width:940px;margin:0 auto;padding:20px 16px 36px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:2px 2px 14px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:800;font-size:12.5px;letter-spacing:.16em;color:var(--gold-l);white-space:nowrap}
+.brand .dot{width:8px;height:8px;border-radius:50%;background:var(--rose);display:inline-block;flex:0 0 auto}
+.top-right{font-size:11.5px;letter-spacing:.14em;color:rgba(233,201,138,.75);border:1px solid var(--line);padding:5px 10px;border-radius:999px;white-space:nowrap}
+.top-tools{display:flex;align-items:center;gap:8px}
+.home-link{display:inline-flex;align-items:center;font-size:11.5px;font-weight:800;letter-spacing:.03em;color:var(--gold-l);border:1px solid var(--line);padding:5px 11px;border-radius:999px;text-decoration:none;white-space:nowrap;background:rgba(201,166,93,.09);transition:background .18s ease,border-color .18s ease,color .18s ease}
+.home-link:hover,.home-link:focus-visible{background:rgba(201,166,93,.22);border-color:var(--gold);color:#fbf8f1}
+.home-link:focus-visible{outline:2px solid var(--gold-l);outline-offset:2px}
+.hero{text-align:center;padding:8px 0 16px}
+.hero h1{margin:0;font-size:clamp(28px,5.4vw,44px);font-weight:900;letter-spacing:-.02em;line-height:1.15;color:#fbf8f1}
+.hero h1 .gold{color:var(--gold-l)}
+.hero .sub{margin:9px auto 0;max-width:640px;font-size:clamp(12.5px,1.7vw,15px);color:#c3cde0}
+.tabs{display:flex;gap:8px;justify-content:center;margin:0 auto 14px;max-width:520px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.08);padding:5px;border-radius:999px}
+.tab{flex:1 1 0;border:0;background:transparent;color:#b9c4da;font-weight:800;font-size:15px;padding:11px 10px;border-radius:999px;cursor:pointer;transition:all .2s ease;white-space:nowrap}
+.tab.active{background:linear-gradient(180deg,#e9c98a,#c9a65d);color:#12203b;box-shadow:0 6px 18px rgba(201,166,93,.28)}
+.progress-wrap{max-width:760px;margin:0 auto 16px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:12px 16px 14px}
+.progress-top{display:flex;align-items:baseline;gap:6px;font-size:13px;color:#c3cde0}
+.progress-top b{font-size:18px;color:var(--gold-l);font-weight:900;letter-spacing:.01em}
+.progress-top .pct{margin-left:auto;font-weight:800;color:var(--gold-l);font-size:13px}
+.meter{height:8px;border-radius:999px;background:rgba(255,255,255,.09);overflow:hidden;margin-top:8px}
+.meter .fill{height:100%;width:0%;border-radius:999px;background:linear-gradient(90deg,#c9a65d,#e9c98a 55%,#ff9ac7);transition:width .45s cubic-bezier(.2,.7,.2,1)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;max-width:760px;margin:0 auto 14px}
+.chip{border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.05);color:#d7deec;font-weight:700;font-size:13.5px;padding:9px 14px;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:all .18s ease}
+.chip b{font-weight:800;font-size:12px;opacity:.85}
+.chip:hover{border-color:rgba(201,166,93,.55)}
+.chip.active{background:rgba(201,166,93,.18);border-color:var(--gold);color:var(--gold-l)}
+.panel{max-width:760px;margin:0 auto}
+.hidden{display:none !important}
+.searchwrap{position:relative;margin:0 auto 10px}
+.searchwrap svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);opacity:.55;pointer-events:none}
+#search{width:100%;height:46px;border-radius:14px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.055);color:var(--ivory);font-size:14.5px;padding:0 44px 0 42px;outline:none;font-family:inherit}
+#search::placeholder{color:#7f8ba3}
+#search:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,166,93,.16)}
+.clear-btn{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:32px;height:32px;border-radius:50%;border:0;background:rgba(255,255,255,.08);color:#c3cde0;font-size:15px;cursor:pointer;display:none}
+.clear-btn.show{display:block}
+.statusrow{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:2px 4px 8px;font-size:12.5px;color:var(--muted)}
+.counter{font-weight:800;color:var(--gold-l);letter-spacing:.04em;font-size:13px}
+.listnote{color:#93a0b9}
+
+/* ── 3D 플립 카드 ── */
+.stage{perspective:1600px}
+.flashcard{position:relative;cursor:pointer;outline:none;border-radius:24px;-webkit-user-select:none;user-select:none}
+.flashcard:focus-visible .flip-inner{box-shadow:0 0 0 3px rgba(233,201,138,.55),0 18px 46px rgba(0,0,0,.45)}
+.flip-inner{position:relative;display:grid;transform-style:preserve-3d;transition:transform .58s cubic-bezier(.2,.72,.2,1);border-radius:24px;will-change:transform}
+.flashcard.flipped .flip-inner{transform:rotateY(180deg)}
+.face{grid-area:1/1;display:flex;flex-direction:column;justify-content:space-between;gap:12px;min-height:430px;padding:22px 24px 18px;border-radius:24px;backface-visibility:hidden;-webkit-backface-visibility:hidden;border:1px solid var(--line);box-shadow:0 18px 46px rgba(0,0,0,.42);position:relative;overflow:hidden}
+.face.front{background:radial-gradient(520px 300px at 85% 0%, rgba(201,166,93,.14), transparent 62%), linear-gradient(155deg,#182742 0%,#0e172a 62%,#0b1425 100%)}
+.face.back{background:radial-gradient(520px 300px at 10% 100%, rgba(232,69,138,.10), transparent 60%), linear-gradient(155deg,#1a2a48 0%,#101b31 58%,#0c1527 100%);transform:rotateY(180deg)}
+.face::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,var(--gold),rgba(201,166,93,.15))}
+.flashcard.cat-root .face::before{background:linear-gradient(90deg,#f7f3ea,rgba(247,243,234,.12))}
+.flashcard.cat-suffix .face::before{background:linear-gradient(90deg,var(--rose),rgba(232,69,138,.15))}
+.face-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.badge{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:800;letter-spacing:.04em;padding:6px 11px;border-radius:999px;border:1px solid;white-space:nowrap;max-width:78%;overflow:hidden;text-overflow:ellipsis}
+.badge-prefix{color:var(--gold-l);border-color:rgba(201,166,93,.6);background:rgba(201,166,93,.14)}
+.badge-root{color:#f7f3ea;border-color:rgba(247,243,234,.4);background:rgba(247,243,234,.09)}
+.badge-suffix{color:#ff9ac7;border-color:rgba(232,69,138,.6);background:rgba(232,69,138,.15)}
+.fno{font-size:11.5px;font-weight:700;color:#8b98b1;letter-spacing:.06em;white-space:nowrap}
+.front-center{flex:1 1 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px;padding:6px 0}
+.term{font-weight:900;letter-spacing:-.025em;line-height:1.05;color:#fbf8f1;word-break:normal;overflow-wrap:normal;max-width:100%}
+.flashcard.cat-prefix .term{color:var(--gold-l)}
+.flashcard.cat-root .term{color:#fbf8f1}
+.flashcard.cat-suffix .term{color:#ff9ac7}
+.term-alt{font-weight:800;font-size:clamp(18px,2.6vw,24px);color:#c8d2e6;letter-spacing:.01em}
+.term-alt .plus{color:var(--gold);margin-right:6px;font-weight:700}
+.front-tap{margin-top:10px;font-size:12px;color:#8b98b1;letter-spacing:.02em}
+.face-bottom{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.speak{display:inline-flex;align-items:center;gap:7px;border:1px solid rgba(201,166,93,.45);background:rgba(201,166,93,.10);color:var(--gold-l);font-weight:800;font-size:13px;padding:9px 13px;border-radius:999px;cursor:pointer;transition:all .16s ease}
+.speak:hover{background:rgba(201,166,93,.2)}
+.speak:active{transform:scale(.97)}
+.flip-hint{font-size:11.5px;color:#7f8ba3}
+.back-main{flex:1 1 auto;display:flex;flex-direction:column;justify-content:center;gap:10px;padding:2px 0}
+.back-termrow{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.bterm{font-size:20px;font-weight:900;letter-spacing:-.01em;color:#fbf8f1}
+.bpron{font-size:13px;font-weight:700;color:var(--gold-l);background:rgba(201,166,93,.14);border:1px solid rgba(201,166,93,.35);padding:2px 9px;border-radius:999px}
+.bmeaning{font-size:clamp(20px,3.3vw,27px);font-weight:900;letter-spacing:-.01em;line-height:1.3;color:#fff}
+.bexample{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:10px 12px}
+.blabel{flex:0 0 auto;font-size:11px;font-weight:800;letter-spacing:.08em;color:var(--gold-l);border:1px solid rgba(201,166,93,.45);padding:2px 7px;border-radius:6px;background:rgba(201,166,93,.1)}
+.bword{font-size:clamp(19px,2.8vw,24px);font-weight:900;color:#fff;letter-spacing:-.01em;line-height:1.25}
+.bbreak{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:#d7deec;line-height:1.55}
+.bbreak .btxt{flex:1 1 auto;font-weight:600;min-width:0}
+.arr{color:var(--gold);font-weight:900;margin:0 2px}
+.plus{color:#8fa0c0;font-weight:800}
+.bgloss{font-size:14.5px;color:#c3cde0;line-height:1.5;padding-left:12px;border-left:3px solid var(--rose);font-weight:500}
+.btip{display:flex;gap:9px;align-items:flex-start;font-size:13px;color:#a9b6cd;line-height:1.5;background:rgba(201,166,93,.07);border:1px dashed rgba(201,166,93,.35);border-radius:12px;padding:9px 11px}
+.tippill{flex:0 0 auto;font-size:10.5px;font-weight:900;letter-spacing:.1em;color:#12203b;background:var(--gold-l);border-radius:6px;padding:2px 6px;margin-top:1px}
+.empty-face{flex:1 1 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:10px;padding:30px 10px;min-height:380px}
+.empty-face .emo{font-size:40px}
+.empty-face h3{margin:0;font-size:20px;color:#fbf8f1}
+.empty-face p{margin:0;font-size:14px;color:#9aa6bf}
+
+/* ── 조작 버튼 ── */
+.controls{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:14px}
+.btn{appearance:none;border-radius:13px;font-weight:800;font-size:14.5px;padding:12px 14px;cursor:pointer;transition:all .16s ease;border:1px solid transparent;white-space:nowrap}
+.btn:active{transform:translateY(1px)}
+.btn:focus-visible{outline:2px solid var(--gold-l);outline-offset:2px}
+.btn.ghost{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.16);color:#e4e9f4;flex:1 1 0;min-width:82px}
+.btn.ghost:hover:not(:disabled){border-color:rgba(201,166,93,.6);color:var(--gold-l)}
+.btn.ghost:disabled{opacity:.32;cursor:not-allowed}
+.btn.primary{background:linear-gradient(180deg,#e9c98a,#c9a65d);color:#12203b;flex:1.4 1 0;min-width:118px;box-shadow:0 8px 20px rgba(201,166,93,.24)}
+.btn.primary:hover{filter:brightness(1.05)}
+.btn.mastered{flex:1 1 170px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);color:#e4e9f4}
+.btn.mastered.on{background:rgba(62,207,142,.16);border-color:var(--ok);color:#8ff0c6}
+.mastered-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:10px}
+.mastered-row .hint{font-size:11.5px;color:#7f8ba3;flex:1 1 140px;text-align:right}
+
+/* ── 스피드 퀴즈 ── */
+.quiz-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px}
+.qstat{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:10px 6px;text-align:center}
+.qstat span{display:block;font-size:11px;color:#93a0b9;font-weight:700;letter-spacing:.04em}
+.qstat b{display:block;font-size:22px;font-weight:900;color:var(--gold-l);line-height:1.15;margin-top:2px}
+.qstat:nth-child(2) b{color:var(--rose-l)}
+.quiz-card{background:radial-gradient(520px 300px at 90% 0%, rgba(201,166,93,.13), transparent 60%), linear-gradient(155deg,#182742 0%,#0e172a 62%,#0b1425 100%);border:1px solid var(--line);border-radius:24px;padding:22px 22px 20px;box-shadow:0 18px 46px rgba(0,0,0,.42)}
+.qbadge{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.08em;color:#12203b;background:var(--gold-l);padding:4px 10px;border-radius:999px}
+.qprompt{margin:12px 0 16px;font-size:clamp(18px,2.7vw,23px);font-weight:800;line-height:1.42;color:#fbf8f1;letter-spacing:-.01em}
+.qprompt .qterm{color:var(--gold-l);font-size:1.22em;font-weight:900;letter-spacing:-.01em}
+.qprompt .qex{color:#ff9ac7;font-weight:900}
+.qoptions{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.qopt{text-align:left;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.055);color:#f0f3fa;font-size:15px;font-weight:700;line-height:1.38;padding:13px 14px;border-radius:14px;cursor:pointer;display:flex;align-items:center;gap:10px;transition:all .15s ease;min-height:54px}
+.qopt .kbd{flex:0 0 auto;width:22px;height:22px;border-radius:7px;background:rgba(255,255,255,.1);color:#c3cde0;font-size:11.5px;font-weight:800;display:inline-flex;align-items:center;justify-content:center}
+.qopt:hover:not(:disabled){border-color:var(--gold);background:rgba(201,166,93,.12)}
+.qopt:disabled{cursor:default}
+.qopt.correct{border-color:var(--ok);background:rgba(62,207,142,.16);color:#b7f5d9}
+.qopt.correct .kbd{background:var(--ok);color:#07281a}
+.qopt.wrong{border-color:var(--rose);background:rgba(232,69,138,.16);color:#ffc4de}
+.qopt.wrong .kbd{background:var(--rose);color:#300318}
+.qopt.dim{opacity:.5}
+.qfeedback{margin-top:14px;border-radius:14px;padding:13px 14px;font-size:14px;line-height:1.55;font-weight:500;border:1px solid}
+.qfeedback.ok{background:rgba(62,207,142,.09);border-color:rgba(62,207,142,.45);color:#c9f7e3}
+.qfeedback.bad{background:rgba(232,69,138,.09);border-color:rgba(232,69,138,.45);color:#ffd0e6}
+.qfeedback b{font-weight:900}
+.qfeedback .fb-title{display:block;font-size:15.5px;margin-bottom:4px}
+.qfeedback .fb-ans{color:#fff}
+.qfeedback .fb-small{display:block;margin-top:5px;color:#b7c3d9;font-size:13px}
+#qNext{margin-top:14px;width:100%}
+.quiz-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:12px}
+.quiz-foot .hint{font-size:12px;color:#8b98b1}
+.quiz-foot .btn.ghost{flex:0 0 auto;min-width:0;font-size:13px;padding:9px 13px;border-radius:11px}
+
+.foot{text-align:center;font-size:11.5px;color:#6f7c95;letter-spacing:.04em;margin-top:28px;padding-top:16px;border-top:1px solid rgba(255,255,255,.08)}
+.foot-link{display:inline-block;margin-top:10px;font-size:12px;font-weight:800;letter-spacing:.03em;color:var(--gold-l);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px;transition:color .18s ease,border-color .18s ease}
+.foot-link:hover,.foot-link:focus-visible{color:#fbf8f1;border-color:var(--gold)}
+.foot-link:focus-visible{outline:2px solid var(--gold-l);outline-offset:3px;border-radius:2px}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:rgba(18,30,54,.96);color:#fbf8f1;border:1px solid var(--gold);padding:10px 16px;border-radius:999px;font-size:13.5px;font-weight:700;opacity:0;pointer-events:none;transition:all .25s ease;z-index:50;max-width:88vw;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:640px){
+  .app{padding:16px 14px 30px}
+  .top{padding-bottom:8px;flex-wrap:wrap;row-gap:8px}
+  .brand{font-size:11px;letter-spacing:.08em;gap:6px}
+  .brand .dot{width:7px;height:7px}
+  .top-tools{gap:6px;margin-left:auto}
+  .home-link{font-size:10.5px;padding:4px 9px}
+  .top-right{font-size:9.5px;letter-spacing:.05em;padding:4px 8px}
+  .mastered-row .hint{display:none}
+  .face{min-height:440px;padding:18px 18px 16px;border-radius:20px}
+  .flip-inner{border-radius:20px}
+  .flashcard{border-radius:20px}
+  .qoptions{grid-template-columns:1fr}
+  .qopt{min-height:52px;font-size:14.5px;padding:12px 12px}
+  .quiz-card{padding:18px 16px 16px;border-radius:20px}
+  .controls .btn{font-size:13.5px;padding:12px 10px}
+  .mastered-row .hint{text-align:left;flex-basis:100%}
+  .qstat b{font-size:19px}
+  .qstat span{font-size:10.5px}
+}
+@media (max-width:360px){
+  .filters{gap:6px}
+  .chip{font-size:12.5px;padding:8px 11px}
+  .tab{font-size:14px}
+}
+@media (prefers-reduced-motion:reduce){
+  .flip-inner,.btn,.chip,.toast,.meter .fill{transition:none}
+}
+
+/* ── 약대 · 바이오 영어 전용 추가 스타일 ── */
+.home-link + .home-link{margin-left:0}
+.flashcard.cat-pharm .face::before{background:linear-gradient(90deg,var(--gold),rgba(201,166,93,.15))}
+.flashcard.cat-rx .face::before{background:linear-gradient(90deg,#f7f3ea,rgba(247,243,234,.12))}
+.flashcard.cat-form .face::before{background:linear-gradient(90deg,var(--rose),rgba(232,69,138,.15))}
+.flashcard.cat-bio .face::before{background:linear-gradient(90deg,#3ecf8e,rgba(62,207,142,.15))}
+.badge-pharm{color:var(--gold-l);border-color:rgba(201,166,93,.6);background:rgba(201,166,93,.14)}
+.badge-rx{color:#f7f3ea;border-color:rgba(247,243,234,.4);background:rgba(247,243,234,.09)}
+.badge-form{color:#ff9ac7;border-color:rgba(232,69,138,.6);background:rgba(232,69,138,.15)}
+.badge-bio{color:#a8f0d6;border-color:rgba(62,207,142,.55);background:rgba(62,207,142,.14)}
+.flashcard.cat-pharm .term{color:var(--gold-l)}
+.flashcard.cat-rx .term{color:#fbf8f1}
+.flashcard.cat-form .term{color:#ff9ac7}
+.flashcard.cat-bio .term{color:#a8f0d6}
+.srcnote{max-width:760px;margin:16px auto 0;padding:0 6px;font-size:11px;color:#8b98b1;text-align:center;line-height:1.55}
+
+/* 다른 카드 링크 */
+.other-cards{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:7px 9px;max-width:760px;margin:0 auto 16px;padding:0 4px}
+.other-label{font-size:11px;font-weight:800;letter-spacing:.08em;color:#8b98b1;white-space:nowrap}
+.other-cards a{display:inline-flex;align-items:center;min-height:32px;padding:5px 12px;border-radius:999px;border:1px solid var(--line);background:rgba(201,166,93,.08);color:var(--gold-l);font-size:12.5px;font-weight:800;text-decoration:none;transition:background .18s ease,border-color .18s ease,color .18s ease;white-space:nowrap}
+.other-cards a:hover,.other-cards a:focus-visible{background:rgba(201,166,93,.2);border-color:var(--gold);color:#fbf8f1}
+.other-cards a:focus-visible{outline:2px solid var(--gold-l);outline-offset:2px}
+
+/* 퀴즈 — 예문 빈칸·긴 선택지 */
+.qprompt .qex{display:block;margin-top:8px;font-size:.84em;font-weight:700;line-height:1.5;letter-spacing:-.005em;color:#ffd0e6}
+.qprompt .qlead{display:block;font-size:.82em;font-weight:800;color:#c3cde0;letter-spacing:.01em}
+.qopt{align-items:flex-start;line-height:1.42}
+.qopt .kbd{margin-top:2px}
+.qopt span:last-child{min-width:0;overflow-wrap:anywhere}
+.qfeedback .fb-ans{display:block;line-height:1.5}
+.foot-links{display:inline-flex;flex-wrap:wrap;gap:6px 18px;justify-content:center}
+@media (max-width:640px){
+  .other-cards{margin-bottom:12px;gap:6px 7px}
+  .other-cards a{font-size:11.5px;padding:4px 10px;min-height:30px}
+  .srcnote{padding:0 4px}
+}
+
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <div class="brand"><span class="dot"></span>SOLLAB · APT MEMORY</div>
+    <div class="top-tools">
+      <a class="home-link" href="/">← 솔랩 홈으로</a>
+      <div class="top-right">PHARMACY · BIO · 80</div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>약대 · 바이오 <span class="gold">영어 암기 카드</span></h1>
+    <p class="sub">약리·작용기전 20 · 처방·복약지도 20 · 제형·성분 접두/접미사 20 · 바이오·생명과학 20 — 카드를 탭해 뜻과 예문을 확인하세요.</p>
+  </section>
+
+  <nav class="other-cards" aria-label="다른 무료 암기 카드">
+    <span class="other-label">다른 카드</span>
+    <a href="../medical/">의대 영어 핵심 100 →</a>
+    <a href="../naesin/">충남삼성고 내신 영어 45 →</a>
+    <a href="../law/">로스쿨 영어 핵심 60 →</a>
+  </nav>
+
+  <div class="tabs" role="tablist" aria-label="학습 모드">
+    <button class="tab active" data-tab="cards" role="tab" aria-selected="true" id="tabCards">암기 카드</button>
+    <button class="tab" data-tab="quiz" role="tab" aria-selected="false" id="tabQuiz">스피드 퀴즈</button>
+  </div>
+
+  <div class="progress-wrap" aria-label="외운 카드 진행률">
+    <div class="progress-top"><span>외운 카드</span><b id="masteredCount">0</b><span>/ 80</span><span class="pct" id="progressPct">0%</span></div>
+    <div class="meter"><div class="fill" id="meterFill"></div></div>
+  </div>
+
+  <div class="filters" id="filters" role="group" aria-label="카테고리 필터">
+    <button class="chip active" data-filter="all">전체 <b>80</b></button>
+    <button class="chip" data-filter="pharm">약리·작용기전 <b>20</b></button>
+    <button class="chip" data-filter="rx">처방·복약지도 <b>20</b></button>
+    <button class="chip" data-filter="form">제형·성분 접두/접미사 <b>20</b></button>
+    <button class="chip" data-filter="bio">바이오·생명과학 <b>20</b></button>
+  </div>
+
+  <!-- ───────────── 암기 카드 ───────────── -->
+  <main class="panel" id="panel-cards">
+    <div class="searchwrap">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#c3cde0" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.6-3.6"></path></svg>
+      <input id="search" type="search" inputmode="search" autocomplete="off" spellcheck="false" placeholder="영어 · 한글 · 예문 검색 (예: efficacy · BID · -mycin · CRISPR)" aria-label="카드 검색 — 영어, 한글, 예문으로 검색">
+      <button class="clear-btn" id="clearSearch" aria-label="검색어 지우기" type="button">✕</button>
+    </div>
+    <div class="statusrow">
+      <span class="counter" id="counter">1 / 80</span>
+      <span class="listnote" id="listNote">전체 80개</span>
+    </div>
+    <div class="stage">
+      <div class="flashcard" id="flashcard" tabindex="0" role="button" aria-pressed="false" aria-label="암기 카드 — 눌러서 뒤집기">
+        <div class="flip-inner">
+          <div class="face front" id="faceFront"></div>
+          <div class="face back" id="faceBack"></div>
+        </div>
+      </div>
+    </div>
+    <div class="controls">
+      <button class="btn ghost" id="prevBtn" type="button">← 이전</button>
+      <button class="btn primary" id="flipBtn" type="button">카드 뒤집기</button>
+      <button class="btn ghost" id="nextBtn" type="button">다음 →</button>
+      <button class="btn ghost" id="shuffleBtn" type="button">섞기</button>
+    </div>
+    <div class="mastered-row">
+      <button class="btn mastered" id="masteredBtn" type="button" aria-pressed="false">○ 외웠어요</button>
+      <span class="hint">Space 뒤집기 · ← → 카드 이동 · 1–4 퀴즈 정답</span>
+    </div>
+  </main>
+
+  <!-- ───────────── 스피드 퀴즈 ───────────── -->
+  <main class="panel hidden" id="panel-quiz">
+    <div class="quiz-stats">
+      <div class="qstat"><span>정답</span><b id="qCorrect">0</b></div>
+      <div class="qstat"><span>오답</span><b id="qWrong">0</b></div>
+      <div class="qstat"><span>연속 정답</span><b id="qStreak">0</b></div>
+      <div class="qstat"><span>문제</span><b id="qNum">1</b></div>
+    </div>
+    <div class="quiz-card">
+      <span class="qbadge">스피드 퀴즈 · 4지선다</span>
+      <h2 class="qprompt" id="qPrompt">문제를 준비하고 있어요…</h2>
+      <div class="qoptions" id="qOptions"></div>
+      <div class="qfeedback" id="qFeedback" hidden></div>
+      <button class="btn primary hidden" id="qNext" type="button">다음 문제 →</button>
+    </div>
+    <div class="quiz-foot">
+      <span class="hint" id="qScope">전체 80개에서 출제 중</span>
+      <button class="btn ghost" id="qRestart" type="button">퀴즈 다시 시작</button>
+    </div>
+  </main>
+
+  <p class="srcnote" style="margin-top:22px">공개된 약학·생명과학 기초 지식을 바탕으로 자체 정리한 학습용 카드입니다. 진단·처방·복약 지침이 아니며, 실제 투약은 의사·약사의 안내를 따르세요.</p>
+
+  <footer class="foot">SOLLAB · APT MEMORY — 약대 · 바이오 영어 암기 카드 80 · 약리·작용기전 20 · 처방·복약지도 20 · 제형·성분 접두/접미사 20 · 바이오·생명과학 20 · sollabsc.site<br><span class="foot-links"><a class="foot-link" href="/">← 솔랩 홈으로</a><a class="foot-link" href="../medical/">의대 영어 카드 →</a><a class="foot-link" href="../naesin/">충남삼성고 내신 영어 카드 →</a><a class="foot-link" href="../law/">로스쿨 영어 카드 →</a></span></footer>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+  var CARDS = [{"no": 1, "cat": "pharm", "catKo": "약리·작용기전", "subKo": "약력·효능", "term": "efficacy", "alt": "= effectiveness (효능)", "pron": "/ˈefɪkəsi/ 이피커시", "meaning": "효능 — 약이 최대 효과(maximal response)를 내는 능력", "example": "Efficacy measures how well a drug produces its intended therapeutic effect.", "breakdown": "e- 밖으로 + fic 만들다 + -acy 상태 → 밖으로 만들어 내는 힘 = 효능", "gloss": "바꿔 쓰기: efficacy = effectiveness / the ability to produce the desired effect · efficacy(효능) ↔ potency(효력의 세기)", "tip": "efficacy는 '최대로 얼마나', potency는 '얼마나 적은 양으로' — 최대효과가 같아도 potency는 다를 수 있어요.", "say": "efficacy"}, {"no": 2, "cat": "pharm", "catKo": "약리·작용기전", "subKo": "약력·효능", "term": "potency", "alt": "= strength (효력)", "pron": "/ˈpoʊtənsi/ 포우턴시", "meaning": "효력(역가) — 같은 효과를 내는 데 필요한 약물의 양·농도", "example": "A drug with higher potency requires a smaller dose to produce the same effect.", "breakdown": "poten(할 수 있는) + -cy 상태 → 효과를 낼 수 있는 세기 = 효력", "gloss": "바꿔 쓰기: potency = strength · high potency = a smaller dose gives the same effect", "tip": "potent(강력한)의 명사형 — EC50·ED50이 작을수록 potency가 높아요.", "say": "potency"}, {"no": 3, "cat": "pharm", "catKo": "약리·작용기전", "subKo": "대조·임상", "term": "placebo", "alt": "= sham treatment (위약)", "pron": "/pləˈsiːboʊ/ 플래시보우", "meaning": "위약 — 약효 성분이 없는 대조약; 'placebo effect'는 위약 효과", "example": "Half of the participants received a placebo, and the other half received the active drug.", "breakdown": "pla(기쁘게) + cebo(하겠다) → '기쁘게 해 드리겠습니다' → 환자를 만족시키는 가짜 약 = 위약", "gloss": "짝: placebo(위약) ↔ nocebo(노시보, 나쁜 예감이 만드는 부작용) · placebo-controlled trial", "tip": "라틴어 'placebo domine'의 첫 단어 — 쌍둥이 단어 nocebo('해를 끼치겠다')와 함께 기억하세요.", "say": "placebo"}, {"no": 4, "cat": "pharm", "catKo": "약리·작용기전", "subKo": "약동학(ADME)", "term": "bioavailability", "alt": "= F (생체이용률)", "pron": "/ˌbaɪoʊəveɪləˈbɪləti/ 바이오어베일러빌리티", "meaning": "생체이용률 — 투여한 약물 중 전신순환에 실제로 도달한 비율 (F)", "example": "Intravenous drugs have 100% bioavailability, while oral drugs are often much lower.", "breakdown": "bio 생체 + avail 이용할 수 있음 + -ability 능력 → 몸이 쓸 수 있게 순환에 들어온 비율", "gloss": "바꿔 쓰기: bioavailability = the fraction of a dose that reaches systemic circulation · 약어 F", "tip": "정맥(IV)은 F = 100%, 경구는 간 초회통과(first-pass) 때문에 F가 낮아져요.", "say": "bioavailability"}, {"no": 5, "cat": "pharm", "catKo": "약리·작용기전", "subKo": "약동학(ADME)", "term": "half-life", "alt": "= t½ (반감기)", "pron": "/ˈhæf laɪf/ 해프 라이프", "meaning": "반감기 — 혈중 약물 농도가 절반으로 줄어드는 데 걸리는 시간", "example": "A drug with a short half-life must be taken more frequently to keep steady blood levels.", "breakdown": "half(절반) + life(수명) → 농도가 절반이 되는 시간 = 반감기", "gloss": "바꿔 쓰기: half-life = t½ · about 5 half-lives to reach steady state(정상상태)", "tip": "대개 4~5 반감기면 정상상태(steady state)에 도달하고, 투여 간격 설계의 기준이 돼요.", "say": "half-life"}, {"no": 6, "cat": "pharm", "catKo": "약리·작용기전", "subKo": "약동학(ADME)", "term": "metabolism", "alt": "= biotransformation (대사)", "pron": "/məˈtæbəlɪzəm/ 머태벌리즘", "meaning": "대사 — 몸(주로 간)이 약물을 다른 물질로 바꾸는 과정", "example": "Many oral drugs undergo extensive metabolism in the liver before reaching the bloodstream.", "breakdown": "meta(넘어서) + bole(던지다) + -ism → 몸속에서 던져 바꾸는 변화 = 대사", "gloss": "바꿔 쓰기: metabolism = biotransformation · phase I(CYP450 산화) → phase II(포합 반응)", "tip": "간의 CYP450 효소가 대사의 핵심 — enzyme inducer/inhibitor가 상호작용의 원인이에요.", "say": "metabolism"}, {"no": 7, "cat": "pharm", "catKo": "약리·작용기전", "subKo": "약동학(ADME)", "term": "excretion", "alt": "= elimination (배설)", "pron": "/ɪkˈskriːʃn/ 익스크리션", "meaning": "배설 — 약물과 대사체가 몸 밖으로 빠져나가는 과정", "example": "Renal excretion is the main route by which this antibiotic leaves the body.", "breakdown": "ex 밖으로 + cret 걸러내다 + -ion → 몸 밖으로 걸러냄 = 배설", "gloss": "바꿔 쓰기: excretion = removal from the body · 주 경로 renal(신장) > biliary(담즙) · secrete(분비하다)와 어족", "tip": "신기능(creatinine clearance)이 떨어지면 신장 배설 약은 용량 조절이 필요해요.", "say": "excretion"}, {"no": 8, "cat": "pharm", "catKo": "약리·작용기전", "subKo": "수용체 약리", "term": "agonist", "alt": "↔ antagonist", "pron": "/ˈæɡənɪst/ 애거니스트", "meaning": "작동제(효능제) — 수용체에 결합해 반응을 일으키는 약물", "example": "Morphine is a potent agonist at the mu-opioid receptor.", "breakdown": "agon(겨루다·행동) + -ist → 수용체에서 먼저 행동하는 쪽 = 작동제", "gloss": "짝: agonist(작동제, 수용체를 켬) ↔ antagonist(길항제, 수용체를 막음) · full / partial agonist", "tip": "agonist는 반응을 '켜고', antagonist는 '끈다' — partial agonist는 반쯤 켜요(예: buprenorphine).", "say": "agonist"}, {"no": 9, "cat": "pharm", "catKo": "약리·작용기전", "subKo": "수용체 약리", "term": "antagonist", "alt": "↔ agonist", "pron": "/ænˈtæɡənɪst/ 앤태거니스트", "meaning": "길항제(차단제) — 수용체에 결합해 agonist의 작용을 막는 약물", "example": "Naloxone is an antagonist that rapidly reverses opioid overdose.", "breakdown": "ant(i) 맞서 + agon 겨루다 + -ist → 수용체에서 맞서 싸우는 쪽 = 길항제", "gloss": "바꿔 쓰기: antagonist = blocker · competitive(경쟁적) / noncompetitive(비경쟁적) antagonist", "tip": "경쟁적 길항제는 agonist 농도를 높이면 극복되지만, 비경쟁적은 최대효과까지 낮춰요.", "say": "antagonist"}, {"no": 10, "cat": "pharm", "catKo": "약리·작용기전", "subKo": "안전성", "term": "toxicity", "alt": "= harmful effect (독성)", "pron": "/tɑːkˈsɪsəti/ 탁시서티", "meaning": "독성 — 약물이 해로운 작용을 나타내는 성질·정도", "example": "High doses can cause liver toxicity and should be avoided.", "breakdown": "tox(독) + -ic + -ity → 독이 발현되는 성질 = 독성", "gloss": "바꿔 쓰기: toxicity = harmful effect · dose-related toxicity(용량 의존 독성) · nephrotoxic(신독성)", "tip": "tox = 독 → toxin(독소), toxicology(독성학), detox(해독)과 한 가족.", "say": "toxicity"}, {"no": 11, "cat": "pharm", "catKo": "약리·작용기전", "subKo": "안전성", "term": "adverse effect", "alt": "= side effect (이상반응)", "pron": "/ˈædvɜːrs ɪˈfekt/ 애드버스 이펙트", "meaning": "이상반응 — 치료 목적과 무관하게 생기는 해로운 반응", "example": "The most common adverse effect of the medication is drowsiness.", "breakdown": "ad 향하여 + verse 돌아서다 → 기대와 반대로 돌아선 효과 = 이상반응", "gloss": "바꿔 쓰기: adverse effect = side effect · adverse drug reaction(ADR, 약물이상반응)", "tip": "'side effect'보다 'adverse effect'가 해로운 쪽을 강조하는 공식 용어 — ADR 보고에 쓰여요.", "say": "adverse effect"}, {"no": 12, "cat": "pharm", "catKo": "약리·작용기전", "subKo": "안전성", "term": "contraindication", "alt": "↔ indication (금기)", "pron": "/ˌkɑːntrəˌɪndɪˈkeɪʃn/ 칸트러인디케이션", "meaning": "금기(증) — 이 상황에서는 그 약을 쓰면 안 되는 조건", "example": "Pregnancy is a contraindication for this drug because it can harm the fetus.", "breakdown": "contra(반대) + indication(적응증) → 적응에 반대되는 조건 = 금기", "gloss": "짝: contraindication(금기) ↔ indication(적응증) · 'contraindicated in pregnancy'(임신 시 금기)", "tip": "중증 신장애·알레르기 병력 등이 대표 금기 — 투약 전 반드시 확인하는 항목.", "say": "contraindication"}, {"no": 13, "cat": "pharm", "catKo": "약리·작용기전", "subKo": "병용·상호작용", "term": "synergy", "alt": "= 1+1 > 2 (상승작용)", "pron": "/ˈsɪnərdʒi/ 시너지", "meaning": "상승작용 — 두 약을 함께 쓸 때 효과가 각각의 합보다 커지는 것", "example": "The synergy between the two antibiotics made the combination more effective than either alone.", "breakdown": "syn(함께) + erg(일하다) + -y → 함께 일해서 더 큰 힘 = 상승작용", "gloss": "바꿔 쓰기: synergy = synergistic effect · 1+1 > 2 · 반대: antagonism(길항)", "tip": "syn = 함께 → synonym(동의어), synthesis(합성)와 어족 — '함께 일한다'.", "say": "synergy"}, {"no": 14, "cat": "pharm", "catKo": "약리·작용기전", "subKo": "내성", "term": "tolerance", "alt": "= reduced response (내성)", "pron": "/ˈtɑːlərəns/ 탈러런스", "meaning": "내성 — 같은 양을 계속 써도 반응이 점점 줄어드는 현상", "example": "Long-term use of the painkiller can lead to tolerance, requiring higher doses.", "breakdown": "toler(견디다) + -ance → 견뎌내게 됨 = 내성", "gloss": "바꿔 쓰기: tolerance = reduced response to the same dose · tachyphylaxis(급성 내성) · dependence(의존)", "tip": "내성(tolerance: 같은 양에 반응이 줄어듦)과 의존(dependence: 끊으면 증상)은 다른 개념 — 함께 출제돼요.", "say": "tolerance"}, {"no": 15, "cat": "pharm", "catKo": "약리·작용기전", "subKo": "약동학(ADME)", "term": "clearance", "alt": "= CL (청소율)", "pron": "/ˈklɪrəns/ 클리어런스", "meaning": "청소율 — 단위 시간에 약물이 완전히 제거되는 혈장의 양(부피)", "example": "Reduced renal clearance in elderly patients may require a lower dose.", "breakdown": "clear(깨끗이) + -ance → 맑게 비워내는 속도 = 청소율 (mL/min)", "gloss": "바꿔 쓰기: clearance = CL · Vd(분포용적)와 함께: t½ ≈ 0.693 × Vd / CL", "tip": "clearance는 '분당 몇 mL의 혈장을 맑게 하는가' — 신청소율 + 간청소율의 합이에요.", "say": "clearance"}, {"no": 16, "cat": "pharm", "catKo": "약리·작용기전", "subKo": "약동학(ADME)", "term": "absorption", "alt": "= 흡수 (A)", "pron": "/əbˈzɔːrpʃn/ 업조어프션", "meaning": "흡수 — 투여된 약물이 투여 부위에서 혈액으로 들어가는 과정", "example": "Food in the stomach can slow the absorption of the tablet.", "breakdown": "ab(안으로) + sorb(빨아들이다) + -tion → 몸 안으로 빨아들임 = 흡수", "gloss": "ADME의 A: Absorption(흡수) · Distribution(분포) · Metabolism(대사) · Excretion(배설)", "tip": "흡수 속도는 onset(발현)과, 흡수량은 bioavailability(F)와 연결해 기억하세요.", "say": "absorption"}, {"no": 17, "cat": "pharm", "catKo": "약리·작용기전", "subKo": "약동학(ADME)", "term": "distribution", "alt": "= 분포 (D)", "pron": "/ˌdɪstrɪˈbjuːʃn/ 디스트리뷰션", "meaning": "분포 — 흡수된 약물이 혈액에서 조직·장기로 퍼져 나가는 과정", "example": "Highly lipophilic drugs show wide distribution into fat tissue.", "breakdown": "dis(나누어) + tribut(주다) + -ion → 나누어 퍼 주기 = 분포", "gloss": "ADME의 D · Vd(분포용적, volume of distribution)로 표현 · blood-brain barrier, protein binding", "tip": "Vd가 크면 조직으로 많이 퍼진 약(지용성), 작으면 혈액·세포외액에 머무는 약이에요.", "say": "distribution"}, {"no": 18, "cat": "pharm", "catKo": "약리·작용기전", "subKo": "약효 분류", "term": "analgesic", "alt": "= pain reliever (진통제)", "pron": "/ˌænəlˈdʒiːzɪk/ 애널지지크", "meaning": "진통제 — 통증을 줄여 주는 약", "example": "Acetaminophen is a common analgesic used for mild to moderate pain.", "breakdown": "an(없이) + alges(통증) + -ic → 통증이 없게 = 진통제", "gloss": "바꿔 쓰기: analgesic = painkiller / pain reliever · opioid(마약성) vs non-opioid(비마약성) analgesic", "tip": "an- = 없음, alges = 통증 → '통증 없음' — 같은 어근이 neuralgia(신경통)에도 있어요.", "say": "analgesic"}, {"no": 19, "cat": "pharm", "catKo": "약리·작용기전", "subKo": "약효 분류", "term": "antipyretic", "alt": "= fever reducer (해열제)", "pron": "/ˌæntipaɪˈretɪk/ 안티파이레틱", "meaning": "해열제 — 열을 내려 주는 약", "example": "Ibuprofen has both analgesic and antipyretic effects.", "breakdown": "anti(반대) + pyret(열) + -ic → 열에 맞섬 = 해열제", "gloss": "바꿔 쓰기: antipyretic = fever reducer · pyrexia(발열), hyperpyrexia(고열)", "tip": "pyro = 불·열 → pyromania(방화광), pyrexia(발열)와 어족 — '열을 반대로'.", "say": "antipyretic"}, {"no": 20, "cat": "pharm", "catKo": "약리·작용기전", "subKo": "약효 분류", "term": "antibiotic", "alt": "= antibacterial (항생제)", "pron": "/ˌæntibaɪˈɑːtɪk/ 안티바이아틱", "meaning": "항생제 — 세균을 죽이거나 증식을 막는 약", "example": "The doctor prescribed an antibiotic for the bacterial infection, not the viral cold.", "breakdown": "anti(반대) + bio(생명) + -tic → 세균의 생명에 맞섬 = 항생제", "gloss": "바꿔 쓰기: antibiotic = antibacterial drug · bactericidal(살균성) vs bacteriostatic(정균성)", "tip": "감기 같은 바이러스 감염에는 antibiotic이 듣지 않아요 — '항생제 남용'이 내성의 원인.", "say": "antibiotic"}, {"no": 21, "cat": "rx", "catKo": "처방·복약지도", "subKo": "처방·조제", "term": "prescription", "alt": "= Rx (처방전)", "pron": "/prɪˈskrɪpʃn/ 프리스크립션", "meaning": "처방전 — 의사가 약의 종류·용량·용법을 적어 약사에게 내리는 문서", "example": "You need a prescription from a doctor to buy this medicine.", "breakdown": "pre(미리) + script(쓰다) + -ion → 미리 써서 내어 주는 것 = 처방전", "gloss": "바꿔 쓰기: prescription = Rx · 'fill a prescription'(조제하다) ↔ OTC(처방 없이 판매)", "tip": "script = 쓰다 → describe(서술하다), manuscript(원고)와 어족 — '미리 써 둔 약속'.", "say": "prescription"}, {"no": 22, "cat": "rx", "catKo": "처방·복약지도", "subKo": "용량·용법", "term": "dosage", "alt": "= dose (용량)", "pron": "/ˈdoʊsɪdʒ/ 도우시지", "meaning": "용량 — 한 번에 또는 일정 기간 동안 쓰는 약의 양", "example": "The dosage should be adjusted according to the patient's age and kidney function.", "breakdown": "dose(주다·투여량) + -age(총량) → 투여하는 양 = 용량", "gloss": "구분: dose(1회 투여량, 'take one dose') vs dosage(용량·용법 체계) · 'maximum daily dosage'", "tip": "'dosage form'(제형)은 정제·캡슐처럼 약의 형태 — 시험 단골 표현이에요.", "say": "dosage"}, {"no": 23, "cat": "rx", "catKo": "처방·복약지도", "subKo": "안전·중독", "term": "overdose", "alt": "= too much (과량)", "pron": "/ˈoʊvərdoʊs/ 오버도우스", "meaning": "과량 투여 — 약을 권장량보다 훨씬 많이 쓴 상태", "example": "Taking an overdose of acetaminophen can cause severe liver damage.", "breakdown": "over(너무) + dose(투여량) → 너무 많이 = 과량", "gloss": "바꿔 쓰기: overdose = an excessive dose · overdose on + 약물 · antidote(해독제)", "tip": "약물 과량의 대표 해독제: 아세트아미노펜 → N-acetylcysteine, 오피오이드 → naloxone.", "say": "overdose"}, {"no": 24, "cat": "rx", "catKo": "처방·복약지도", "subKo": "처방·조제", "term": "refill", "alt": "= repeat (재조제)", "pron": "/ˈriːfɪl/ 리필", "meaning": "재조제 — 같은 처방전으로 약을 다시 받는 것", "example": "You can ask for a refill at the pharmacy when your medicine runs out.", "breakdown": "re(다시) + fill(채우다) → 다시 채워 넣기 = 재조제", "gloss": "바꿔 쓰기: refill = repeat dispensing · 'no refills left'(재조제 불가) · 'refill a prescription'", "tip": "만성질환 약은 보통 30일분 + refill 횟수를 정해 두어요 — 남은 refill은 처방전에 표시돼요.", "say": "refill"}, {"no": 25, "cat": "rx", "catKo": "처방·복약지도", "subKo": "처방·조제", "term": "generic", "alt": "↔ brand (제네릭)", "pron": "/dʒəˈnerɪk/ 저네릭", "meaning": "제네릭(일반명 의약품) — 특허가 끝난 오리지널과 같은 성분의 약", "example": "The generic version contains the same active ingredient as the brand-name drug.", "breakdown": "gener(종류·일반) + -ic → 일반 성분 이름으로 판매 = 제네릭", "gloss": "짝: generic drug(제네릭) ↔ brand-name drug(오리지널) · generic name(일반명) vs trade name(상품명)", "tip": "같은 성분이면 efficacy는 같지만 excipient(부형제)는 다를 수 있어요.", "say": "generic"}, {"no": 26, "cat": "rx", "catKo": "처방·복약지도", "subKo": "처방·조제", "term": "over-the-counter", "alt": "OTC · 처방 없이 판매", "pron": "/ˌoʊvər ðə ˈkaʊntər/ 오버 더 카운터", "meaning": "일반의약품(OTC) — 처방전 없이 약국에서 바로 살 수 있는 약", "example": "Over-the-counter pain relievers are safe when used as directed.", "breakdown": "over(너머) + the counter(카운터) → 처방 카운터를 넘지 않고 사는 = 일반의약품", "gloss": "바꿔 쓰기: over-the-counter (OTC) drug = non-prescription drug ↔ prescription (Rx) drug", "tip": "OTC도 위장장애·상호작용이 있어요 — 'OTC drugs are not always safe' 문장 빈출.", "say": "over-the-counter"}, {"no": 27, "cat": "rx", "catKo": "처방·복약지도", "subKo": "적응증", "term": "indication", "alt": "↔ contraindication", "pron": "/ˌɪndɪˈkeɪʃn/ 인디케이션", "meaning": "적응증 — 이 약을 쓰는 것이 적절한 질환·상황", "example": "The indication for this drug is the treatment of high blood pressure.", "breakdown": "in(안으로) + dic(말하다) + -ation → '이 약을 쓸 만하다'고 가리켜 말함 = 적응증", "gloss": "짝: indication(적응증) ↔ contraindication(금기) · 'approved indication'(허가 적응증) · 'off-label use'(적응증 외 사용)", "tip": "라벨에 적힌 indication의 범위 안에서 쓰는 것이 'on-label' — 벗어나면 off-label.", "say": "indication"}, {"no": 28, "cat": "rx", "catKo": "처방·복약지도", "subKo": "복약지도", "term": "precaution", "alt": "= warning (주의사항)", "pron": "/prɪˈkɔːʃn/ 프리코션", "meaning": "주의사항 — 복용 전에 알고 있어야 할 경고·예방 조치", "example": "As a precaution, the nurse checked the patient's blood pressure before giving the drug.", "breakdown": "pre(미리) + caution(조심) → 미리 조심할 것 = 주의사항", "gloss": "바꿔 쓰기: precaution = warning / preventive measure · 'take precautions'(주의 조치를 취하다)", "tip": "'Warnings and precautions'(경고 및 주의사항)는 처방 정보의 표준 항목 이름이에요.", "say": "precaution"}, {"no": 29, "cat": "rx", "catKo": "처방·복약지도", "subKo": "복약지도", "term": "compliance", "alt": "≈ adherence (복약 순응)", "pron": "/kəmˈplaɪəns/ 컴플라이언스", "meaning": "복약 순응 — 환자가 처방대로 약을 꾸준히 복용하는 것", "example": "Poor compliance with the dosing schedule can lead to treatment failure.", "breakdown": "com(완전히) + ply(채우다) + -ance → 처방을 완전히 채움 = 순응", "gloss": "바꿔 쓰기: compliance = adherence = following the prescription · 'non-compliance'(불순응)", "tip": "요즘 임상에서는 'adherence'를 더 많이 쓰지만, 시험·복약지도에서는 compliance가 익숙한 표현.", "say": "compliance"}, {"no": 30, "cat": "rx", "catKo": "처방·복약지도", "subKo": "병용·상호작용", "term": "interaction", "alt": "= drug-drug interaction (상호작용)", "pron": "/ˌɪntərˈækʃn/ 인터액션", "meaning": "상호작용 — 약과 약(또는 음식)이 서로 영향을 주어 효과나 부작용이 달라지는 것", "example": "Grapefruit juice can cause a dangerous interaction with some cholesterol drugs.", "breakdown": "inter(서로) + act(작용) + -ion → 서로 작용함 = 상호작용", "gloss": "바꿔 쓰기: drug interaction = drug-drug interaction(DDI) · CYP450 inhibition/induction이 대표 기전", "tip": "자몽주스(CYP3A4 억제) + 스타틴 → 혈중 농도 상승 — 상호작용의 고전 예시.", "say": "interaction"}, {"no": 31, "cat": "rx", "catKo": "처방·복약지도", "subKo": "처방 약어", "term": "BID", "alt": "twice daily (하루 두 번)", "pron": "/biː aɪ ˈdiː/ 비아이디 · 라틴어 bis in die", "meaning": "하루 두 번 — 보통 아침·저녁 12시간 간격", "example": "Take one tablet BID with plenty of water.", "breakdown": "bis(두 번) + in(동안) + die(하루) → 하루에 두 번 = BID", "gloss": "처방 약어: QD(하루 1회) · BID(2회) · TID(3회) · QID(4회) · QHS(취침 전) · Q4H(4시간마다)", "tip": "빈도 약어는 라틴어에서 왔어요 — BID는 '12시간마다', TID는 '8시간마다'가 정확한 간격.", "say": "B I D, twice daily"}, {"no": 32, "cat": "rx", "catKo": "처방·복약지도", "subKo": "처방 약어", "term": "TID", "alt": "three times daily (하루 세 번)", "pron": "/tiː aɪ ˈdiː/ 티아이디 · 라틴어 ter in die", "meaning": "하루 세 번 — 보통 8시간 간격", "example": "The antibiotic should be taken TID for seven days.", "breakdown": "ter(세 번) + in(동안) + die(하루) → 하루에 세 번 = TID", "gloss": "처방 약어: TID(하루 3회) · TID AC(식전 3회) · TID PC(식후 3회)", "tip": "BID·TID·QID는 숫자가 아니라 라틴어 첫 글자 — 'bis, ter, quater'로 기억.", "say": "T I D, three times daily"}, {"no": 33, "cat": "rx", "catKo": "처방·복약지도", "subKo": "처방 약어", "term": "PRN", "alt": "as needed (필요 시)", "pron": "/piː ɑːr ˈen/ 피알엔 · 라틴어 pro re nata", "meaning": "필요할 때만 — 통증·불면 등 증상이 있을 때 복용", "example": "Take one tablet PRN for pain, not more than three times a day.", "breakdown": "pro(위해) + re(일) + nata(생긴) → 생긴 일을 위해 = 필요 시", "gloss": "처방 약어: PRN = as needed · 'PRN medication'(필요 시 복용약) ↔ scheduled(정기 복용)", "tip": "PRN에는 '최대 빈도'가 함께 적혀요 — 하루 최대 횟수를 넘기지 않도록 복약지도.", "say": "P R N, as needed"}, {"no": 34, "cat": "rx", "catKo": "처방·복약지도", "subKo": "처방 약어", "term": "AC", "alt": "before meals (식전)", "pron": "/eɪ ˈsiː/ 에이시 · 라틴어 ante cibum", "meaning": "식전 — 밥 먹기 전에 복용", "example": "Take this medicine AC, about 30 minutes before eating.", "breakdown": "ante(앞) + cibum(음식) → 음식 앞 = 식전", "gloss": "처방 약어: AC(식전) ↔ PC(식후) · 'AC and HS'(식전 및 취침 전)", "tip": "식전(AC) 약은 보통 식사 30분~1시간 전 — 흡수에 음식이 방해되는 약이 많아요.", "say": "A C, before meals"}, {"no": 35, "cat": "rx", "catKo": "처방·복약지도", "subKo": "처방 약어", "term": "PC", "alt": "after meals (식후)", "pron": "/piː ˈsiː/ 피시 · 라틴어 post cibum", "meaning": "식후 — 밥 먹은 뒤에 복용", "example": "Take one tablet PC to reduce stomach upset.", "breakdown": "post(뒤) + cibum(음식) → 음식 뒤 = 식후", "gloss": "처방 약어: PC(식후) ↔ AC(식전) · post- = '뒤' → postoperative(수술 후), postprandial(식후)", "tip": "위장장애가 있는 약은 PC(식후)로 — 복약지도의 기본 원칙.", "say": "P C, after meals"}, {"no": 36, "cat": "rx", "catKo": "처방·복약지도", "subKo": "투여 경로", "term": "PO", "alt": "by mouth (경구)", "pron": "/piː ˈoʊ/ 피오 · 라틴어 per os", "meaning": "경구 투여 — 입으로 먹는 투여 경로", "example": "The patient was switched from IV to PO antibiotics after two days.", "breakdown": "per(통하여) + os(입) → 입을 통하여 = 경구", "gloss": "투여 경로: PO(경구) · IV(정맥) · IM(근육) · SC(피하) · SL(설하) · PR(직장) · topical(국소)", "tip": "IV → PO 전환(iv-to-PO switch)은 퇴원 준비의 흔한 표현 — 'PO by mouth'는 동어 반복.", "say": "P O, by mouth"}, {"no": 37, "cat": "rx", "catKo": "처방·복약지도", "subKo": "투여 경로", "term": "sublingual", "alt": "= SL (설하)", "pron": "/ˌsʌbˈlɪŋɡwəl/ 서브링궈얼", "meaning": "설하(舌下) — 혀 밑에 두고 녹여 흡수시키는 투여 경로", "example": "Nitroglycerin tablets are placed under the tongue for sublingual absorption.", "breakdown": "sub(아래) + lingual(혀의) → 혀 아래 = 설하", "gloss": "바꿔 쓰기: sublingual (SL) · lingual = 혀의 → bilingual(두 언어의)와 어족", "tip": "설하는 간 초회통과를 피해 빨리 흡수 — 흉통 응급약(니트로글리세린)이 대표적.", "say": "sublingual"}, {"no": 38, "cat": "rx", "catKo": "처방·복약지도", "subKo": "투여 경로", "term": "topical", "alt": "= local (국소)", "pron": "/ˈtɑːpɪkl/ 타피컬", "meaning": "국소(외용) — 피부나 점막에 직접 바르는 투여 경로", "example": "Apply the topical cream to the affected area twice daily.", "breakdown": "top(표면·부위) + -ical → 그 부위의 표면에 = 국소", "gloss": "바꿔 쓰기: topical = applied to the skin · topical ointment(바르는 연고) · transdermal(경피)", "tip": "topical은 '그 부위에만' — 경피(transdermal)는 피부를 통해 전신으로 들어가요.", "say": "topical"}, {"no": 39, "cat": "rx", "catKo": "처방·복약지도", "subKo": "투여 경로", "term": "intramuscular", "alt": "= IM (근육 내)", "pron": "/ˌɪntrəˈmʌskjələr/ 인트러머스큘러", "meaning": "근육 내 주사 — 근육에 직접 주사하는 투여 경로", "example": "The vaccine is given by intramuscular injection into the upper arm.", "breakdown": "intra(안) + muscular(근육의) → 근육 안에 = 근육 내", "gloss": "투여 경로: intramuscular(IM) · intravenous(IV) · subcutaneous(SC/SQ) · intradermal(ID)", "tip": "intra- = 안 → intravenous(정맥 내), intrathecal(척수강 내)도 같은 틀.", "say": "intramuscular"}, {"no": 40, "cat": "rx", "catKo": "처방·복약지도", "subKo": "투여 경로", "term": "intravenous", "alt": "= IV (정맥 내)", "pron": "/ˌɪntrəˈviːnəs/ 인트러비너스", "meaning": "정맥 내 주사 — 정맥에 직접 넣어 100% 생체이용률을 얻는 투여 경로", "example": "Emergency drugs are often given by intravenous injection for a rapid effect.", "breakdown": "intra(안) + venous(정맥의) → 정맥 안에 = 정맥 내", "gloss": "바꿔 쓰기: intravenous (IV) · IV bolus(정맥 일시 주사) vs IV infusion(정맥 점적)", "tip": "IV는 즉시 100%가 혈중에 들어가 onset이 가장 빠름 — 대신 침습적이고 감염 위험.", "say": "intravenous"}, {"no": 41, "cat": "form", "catKo": "제형·성분 접두/접미사", "subKo": "경구 제형", "term": "tablet", "alt": "= pill (정제)", "pron": "/ˈtæblət/ 태블릿", "meaning": "정제 — 가루약을 눌러 만든 납작한 고체 제형", "example": "Swallow the tablet whole with a glass of water.", "breakdown": "table(판) + -et(작은 것) → 작은 판 = 정제", "gloss": "제형 구분: tablet(정제) · capsule(캡슐) · chewable tablet(씹는 정제) · enteric-coated(장용성)", "tip": "enteric-coated·SR(서방형) 정제는 부수지 말고 통째로 — 'Swallow whole' 문구 확인.", "say": "tablet"}, {"no": 42, "cat": "form", "catKo": "제형·성분 접두/접미사", "subKo": "경구 제형", "term": "capsule", "alt": "= cap (캡슐)", "pron": "/ˈkæpsl/ 캡슐", "meaning": "캡슐 — 약물을 젤라틴 껍질에 넣은 제형", "example": "Open the capsule and sprinkle the contents on soft food if you cannot swallow it.", "breakdown": "caps(상자) + -ule(작은 것) → 작은 상자 = 캡슐", "gloss": "제형 구분: capsule(캡슐) · soft capsule(연질 캡슐) · hard capsule(경질 캡슐) · sprinkles", "tip": "caps = 상자 → case(상자)와 어족 — '작은 상자'에 약을 담은 것.", "say": "capsule"}, {"no": 43, "cat": "form", "catKo": "제형·성분 접두/접미사", "subKo": "경구 제형", "term": "syrup", "alt": "= liquid (시럽제)", "pron": "/ˈsɪrəp/ 시럽", "meaning": "시럽제 — 고농도 설탕에 약물을 녹인 걸쭉한 액체 제형", "example": "Children often prefer the cough syrup because it tastes sweet.", "breakdown": "syrup ← 아랍어 sharab(마시는 것) → 마시는 달콤한 액 = 시럽제", "gloss": "액체 제형: syrup(시럽) · solution(용액) · suspension(현탁액) · elixir(엘릭서)", "tip": "어린이 약은 mg/kg로 용량을 계산 — 시럽의 '5 mL에 몇 mg인지'를 반드시 확인.", "say": "syrup"}, {"no": 44, "cat": "form", "catKo": "제형·성분 접두/접미사", "subKo": "외용 제형", "term": "ointment", "alt": "= salve (연고)", "pron": "/ˈɔɪntmənt/ 오인트먼트", "meaning": "연고 — 기름기 있는 기제에 약을 섞어 피부에 바르는 반고체 제형", "example": "Apply a thin layer of ointment to the rash three times a day.", "breakdown": "oint(바르다) + -ment → 피부에 바르는 것 = 연고", "gloss": "외용 제형: ointment(연고, 유성) · cream(크림, 수성) · gel(겔) · lotion(로션, 액상)", "tip": "ointment는 기름기↑(건조·진물), cream은 수분기↑(넓은 부위) — 'O'는 Oil, 'C'는 Cream.", "say": "ointment"}, {"no": 45, "cat": "form", "catKo": "제형·성분 접두/접미사", "subKo": "경구 제형", "term": "suspension", "alt": "= shake well (현탁액)", "pron": "/səˈspenʃn/ 서스펜션", "meaning": "현탁액 — 물에 녹지 않은 가루를 흩어 떠 있게 한 액체 제형", "example": "Shake the suspension well before measuring the dose.", "breakdown": "sus(아래) + pens(매달다) + -ion → 위에 매달려 떠 있음 = 현탁액", "gloss": "바꿔 쓰기: suspension = particles suspended in liquid · 'shake well before use' · solution(용액)과 구별", "tip": "현탁액은 가라앉으므로 'Shake well' — 용액(solution)은 흔들 필요 없어요.", "say": "suspension"}, {"no": 46, "cat": "form", "catKo": "제형·성분 접두/접미사", "subKo": "외용·주사 제형", "term": "emulsion", "alt": "= oil + water (유제)", "pron": "/ɪˈmʌlʃn/ 이멀션", "meaning": "유제 — 서로 섞이지 않는 기름과 물을 곱게 섞어 만든 제형", "example": "The lipid emulsion provides calories and essential fatty acids intravenously.", "breakdown": "e(밖으로) + muls(짜내다) + -ion → 젖처럼 곱게 섞음 = 유제", "gloss": "바꿔 쓰기: emulsion = oil-in-water / water-in-oil · emulsifier(유화제) · lipid emulsion(지질 유제)", "tip": "emulsion은 '물 + 기름' — 전신정맥영양(TPN)의 지질 유제, 로션도 유제의 일종.", "say": "emulsion"}, {"no": 47, "cat": "form", "catKo": "제형·성분 접두/접미사", "subKo": "직장·질 제형", "term": "suppository", "alt": "= rectal (좌제)", "pron": "/səˈpɑːzətɔːri/ 서파지토리", "meaning": "좌제 — 직장·질에 넣어 녹아서 약을 흡수시키는 고체 제형", "example": "The suppository is useful when the patient cannot swallow oral medicine.", "breakdown": "sup(아래) + posit(놓다) + -ory → 아래에 넣어 두는 것 = 좌제", "gloss": "바꿔 쓰기: suppository = rectal dosage form · 'insert a suppository'(좌제를 넣다)", "tip": "구토·의식 저하로 경구 복용이 어려울 때 사용 — 간 초회통과를 일부 피해요.", "say": "suppository"}, {"no": 48, "cat": "form", "catKo": "제형·성분 접두/접미사", "subKo": "경피 제형", "term": "transdermal patch", "alt": "= skin patch (경피 패치)", "pron": "/trænsˈdɜːrml pætʃ/ 트랜스더멀 패치", "meaning": "경피 패치 — 피부에 붙여 약물을 일정 속도로 흡수시키는 제형", "example": "Apply the transdermal patch to clean, dry skin and change it every 72 hours.", "breakdown": "trans(건너) + dermal(피부의) → 피부를 건너 = 경피", "gloss": "바꿔 쓰기: transdermal patch = skin patch · 'apply/remove a patch' · rotation site(부착 부위 순환)", "tip": "derm = 피부 → dermatology(피부과), intradermal(피내)와 어족 — 붙인 부위를 돌아가며 부착.", "say": "transdermal patch"}, {"no": 49, "cat": "form", "catKo": "제형·성분 접두/접미사", "subKo": "흡입 제형", "term": "inhaler", "alt": "= MDI (흡입제)", "pron": "/ɪnˈheɪlər/ 인헤일러", "meaning": "흡입제(흡입기) — 약을 숨으로 들이마셔 기도로 직접 보내는 제형", "example": "Use the inhaler with a spacer to get more medicine into the lungs.", "breakdown": "in(안으로) + hal(숨) + -er → 숨 안으로 = 흡입기", "gloss": "바꿔 쓰기: inhaler = metered-dose inhaler (MDI) · spacer(스페이서) · nebulizer(네뷸라이저)", "tip": "천식·COPD의 기본 제형 — 흡입 후 입을 헹구는 것이 스테로이드 흡입제의 복약지도.", "say": "inhaler"}, {"no": 50, "cat": "form", "catKo": "제형·성분 접두/접미사", "subKo": "첨가 성분", "term": "excipient", "alt": "= inactive ingredient (부형제)", "pron": "/ɪkˈsɪpiənt/ 익시피언트", "meaning": "부형제 — 약효 성분이 아닌, 제형을 만들고 안정화하는 첨가물", "example": "Lactose is a common excipient used to fill tablets.", "breakdown": "ex(밖) + cip(잡다) + -ent → 약을 받쳐 담는 것 = 부형제", "gloss": "바꿔 쓰기: excipient = inactive ingredient · binders, fillers, preservatives · active ingredient(유효성분)", "tip": "부형제 때문에 알레르기(예: 유당 불내증)가 생길 수 있어요 — 'same active ingredient ≠ same excipients'.", "say": "excipient"}, {"no": 51, "cat": "form", "catKo": "제형·성분 접두/접미사", "subKo": "항생제 접미사", "term": "-mycin", "alt": "항생제 계열 접미사", "pron": "/-ˈmaɪsɪn/ 마이신", "meaning": "항생제 계열 접미사 — 주로 아미노글리코사이드·마크로라이드계 항생제 이름에 붙음", "example": "The suffix -mycin appears in antibiotic names such as erythromycin and vancomycin.", "breakdown": "-mycin ← 그리스어 mykes(곰팡이)·Streptomyces에서 유래 → 항생제 이름 끝에 붙는 접미사", "gloss": "예: erythromycin, azithromycin(마크로라이드) · gentamicin, amikacin(아미노글리코사이드)", "tip": "-micin은 아미노글리코사이드(-amicin/-micin) 쪽 — '-mycin'은 항생제 계열을 가리키는 단서.", "say": "mycin"}, {"no": 52, "cat": "form", "catKo": "제형·성분 접두/접미사", "subKo": "페니실린 접미사", "term": "-cillin", "alt": "페니실린계 접미사", "pron": "/-ˈsɪlɪn/ 실린", "meaning": "페니실린계 접미사 — 페니실린(β-락탐) 계열 항생제 이름에 붙는 접미사", "example": "Amoxicillin and ampicillin both contain the -cillin ending of penicillin antibiotics.", "breakdown": "-cillin ← penicillin(페니실린) → 페니실린 계열 이름 끝 그대로", "gloss": "예: amoxicillin, ampicillin, dicloxacillin — 공통 골격은 β-lactam 고리", "tip": "-cillin = penicillin 계열 → 페니실린 알레르기 환자에게 금기 — 처방 전 알레르기 확인 필수.", "say": "cillin"}, {"no": 53, "cat": "form", "catKo": "제형·성분 접두/접미사", "subKo": "ACE 억제제", "term": "-pril", "alt": "ACE 억제제 접미사", "pron": "/-prɪl/ 프릴", "meaning": "ACE 억제제 접미사 — 안지오텐신 전환효소(ACE) 억제제 이름에 붙음", "example": "Lisinopril ends in -pril, which identifies it as an ACE inhibitor.", "breakdown": "-pril ← 국제일반명(INN) 어간 'ACE 억제제' → 약효 분류를 이름 끝에 표시", "gloss": "예: lisinopril, enalapril, ramipril — '-pril' = ACE inhibitor · '-sartan' = ARB", "tip": "이름 끝 '-pril'를 보면 ACE 억제제 — 마른기침·고칼륨혈증 부작용을 떠올리세요.", "say": "pril"}, {"no": 54, "cat": "form", "catKo": "제형·성분 접두/접미사", "subKo": "ARB 접미사", "term": "-sartan", "alt": "ARB 계열 접미사", "pron": "/-ˈsɑːrtən/ 사르탄", "meaning": "ARB(안지오텐신Ⅱ수용체 차단제) 접미사 — 이름 끝으로 계열을 구분", "example": "Losartan is an -sartan drug that lowers blood pressure by blocking angiotensin receptors.", "breakdown": "-sartan ← Angiotensin Receptor blocker의 'sartan' → 계열 이름 접미사", "gloss": "예: losartan, valsartan, candesartan — '-sartan' = ARB · '-pril' = ACE inhibitor", "tip": "ARB는 ACE 억제제와 달리 마른기침이 적은 것이 특징 — 임신 시는 둘 다 금기.", "say": "sartan"}, {"no": 55, "cat": "form", "catKo": "제형·성분 접두/접미사", "subKo": "스타틴 접미사", "term": "-statin", "alt": "지질저하제 접미사", "pron": "/-ˈstætɪn/ 스태틴", "meaning": "지질저하제 접미사 — HMG-CoA 환원효소 억제제(스타틴) 이름에 붙음", "example": "Atorvastatin ends in -statin, the ending shared by cholesterol-lowering drugs.", "breakdown": "-statin ← 국제일반명(INN) 어간 'HMG-CoA 환원효소 억제제' → 콜레스테롤 합성을 막는 계열", "gloss": "예: atorvastatin, simvastatin, rosuvastatin — 근육통(myopathy)이 대표 부작용", "tip": "-statin은 콜레스테롤 합성을 막아 LDL을 낮춤 — 자몽주스와 상호작용하는 스타틴이 있어요.", "say": "statin"}, {"no": 56, "cat": "form", "catKo": "제형·성분 접두/접미사", "subKo": "PPI 접미사", "term": "-prazole", "alt": "프로톤펌프억제제 접미사", "pron": "/-ˈpræzoʊl/ 프라졸", "meaning": "프로톤펌프억제제(PPI) 접미사 — 위산 분비를 줄이는 약 이름에 붙음", "example": "Omeprazole belongs to the -prazole class that blocks the proton pump in the stomach.", "breakdown": "-prazole ← 벤즈이미다졸(benzimidazole) 골격을 가진 PPI의 접미사", "gloss": "예: omeprazole, esomeprazole, pantoprazole — PPI(proton pump inhibitor) · 장기 복용 시 B12·Mg 저하", "tip": "PPI는 식전 30~60분 복용이 원칙 — '-prazole'를 보면 '식전'을 떠올리세요.", "say": "prazole"}, {"no": 57, "cat": "form", "catKo": "제형·성분 접두/접미사", "subKo": "베타차단제", "term": "-olol", "alt": "베타차단제 접미사", "pron": "/-əˈlɑːl/ 얼롤", "meaning": "베타차단제 접미사 — β-아드레날린 수용체를 막는 약 이름에 붙음", "example": "Propranolol and metoprolol are -olol drugs that slow the heart rate.", "breakdown": "-olol ← propranolol의 어미에서 나온 베타차단제 공통 접미사", "gloss": "예: propranolol, metoprolol, atenolol — 비선택적 / 선택적(β1) beta-blocker", "tip": "천식 환자에게는 비선택적 베타차단제가 금기(기관지 수축) — '-olol' = 베타차단제.", "say": "olol"}, {"no": 58, "cat": "form", "catKo": "제형·성분 접두/접미사", "subKo": "국소마취제", "term": "-caine", "alt": "국소마취제 접미사", "pron": "/-keɪn/ 케인", "meaning": "국소마취제 접미사 — 통증 전달 신경을 차단하는 약 이름에 붙음", "example": "Lidocaine is a -caine local anesthetic used before minor procedures.", "breakdown": "-caine ← cocaine(코카인)의 'caine' → 국소마취제 공통 어미", "gloss": "예: lidocaine, bupivacaine, procaine — Na+ channel 차단제", "tip": "'-caine' = 국소마취제 → '-caine'과 닮은 'caffeine'(카페인)을 혼동하지 말기!", "say": "caine"}, {"no": 59, "cat": "form", "catKo": "제형·성분 접두/접미사", "subKo": "항체 접미사", "term": "-mab", "alt": "단일클론항체 접미사", "pron": "/-mæb/ 맵", "meaning": "단일클론항체 접미사 — 생물학적제제(항체) 이름에 붙는 접미사", "example": "Trastuzumab is a -mab drug used in HER2-positive breast cancer.", "breakdown": "-mab ← monoclonal antibody의 머리글자 → 단일클론항체 접미사", "gloss": "예: trastuzumab, rituximab, adalimumab, pembrolizumab — '-mab' = monoclonal antibody", "tip": "WHO 공통 접미사(INN) — '-mab'은 항체, '-xi-' 키메라 · '-zu-' 인간화 · '-u-' 인간 항체.", "say": "mab"}, {"no": 60, "cat": "form", "catKo": "제형·성분 접두/접미사", "subKo": "성분 접두사", "term": "anti-", "alt": "~에 반대 · 항(抗)", "pron": "/ˈænti/ 앤티", "meaning": "항(抗)~ — '~에 맞서는'이라는 뜻의 접두사", "example": "Anti-inflammatory drugs reduce swelling and pain at the site of injury.", "breakdown": "anti(맞서) → ~에 맞서는 = 항(抗)", "gloss": "예: antibiotic(항생제) · anticoagulant(항응고제) · antihistamine(항히스타민제) · antidepressant(항우울제)", "tip": "anti-의 반대 접두사는 'pro-' — anti-inflammatory vs pro-inflammatory(염증 유발).", "say": "anti"}, {"no": 61, "cat": "bio", "catKo": "바이오·생명과학", "subKo": "생물학적제제", "term": "biologics", "alt": "= biological products (바이오의약품)", "pron": "/ˌbaɪəˈlɑːdʒɪks/ 바이얼라직스", "meaning": "생물학적제제 — 세포·생체에서 만든 단백질·항체 기반의 의약품", "example": "Biologics are produced in living cells and are often given by injection.", "breakdown": "bio(생명) + logy(학·연구) + -ics → 생물에서 만든 약 = 바이오의약품", "gloss": "바꿔 쓰기: biologics = biological products · biosimilar(바이오시밀러) · small-molecule drug(화학합성 저분자)", "tip": "biologics는 먹으면 소화로 분해돼 대개 주사로 투여 — 항체·백신·인슐린이 대표.", "say": "biologics"}, {"no": 62, "cat": "bio", "catKo": "바이오·생명과학", "subKo": "항체 의약", "term": "monoclonal antibody", "alt": "= mAb (단일클론항체)", "pron": "/ˌmɑːnəˈkloʊnl ˈæntɪbɑːdi/ 마노클로널 앤티바디", "meaning": "단일클론항체 — 하나의 클론이 만든, 특정 표적만 정확히 결합하는 항체", "example": "The monoclonal antibody binds specifically to the HER2 protein on cancer cells.", "breakdown": "mono(하나) + clonal(클론의) + antibody(항체) → 한 클론에서 나온 항체 = 단일클론항체", "gloss": "바꿔 쓰기: monoclonal antibody = mAb · '-mab' 접미사 · polyclonal antibody(다클론 항체)", "tip": "mono = 하나 → monoclonal(단일클론) ↔ polyclonal(다클론) — 표적이 하나라 부작용 관리가 핵심.", "say": "monoclonal antibody"}, {"no": 63, "cat": "bio", "catKo": "바이오·생명과학", "subKo": "유전공학", "term": "recombinant DNA", "alt": "= rDNA (재조합 DNA)", "pron": "/riːˈkɑːmbɪnənt diː en eɪ/ 리콤비넌트 디엔에이", "meaning": "재조합 DNA — 다른 생물의 유전자를 이어 붙여 만든 DNA", "example": "Recombinant DNA technology is used to produce human insulin in bacteria.", "breakdown": "re(다시) + combin(조합) + DNA → 다시 조합한 DNA = 재조합 DNA", "gloss": "바꿔 쓰기: recombinant DNA = rDNA · recombinant protein(재조합 단백질) · gene cloning", "tip": "인슐린·성장호르몬·백신이 모두 recombinant DNA 기술의 산물 — '유전자를 붙여 넣어 공장 세포에서 생산'.", "say": "recombinant DNA"}, {"no": 64, "cat": "bio", "catKo": "바이오·생명과학", "subKo": "생화학", "term": "enzyme", "alt": "= biological catalyst (효소)", "pron": "/ˈenzaɪm/ 엔자임", "meaning": "효소 — 생명체 안의 화학 반응을 빠르게 하는 단백질 촉매", "example": "Each enzyme works on a specific substrate, like a lock and key.", "breakdown": "en(안) + zyme(발효·누룩) → 몸 안의 발효 물질 = 효소", "gloss": "바꿔 쓰기: enzyme = biological catalyst · 효소 이름 접미사 '-ase'(kinase, protease, reductase)", "tip": "CYP450도 효소 — 약 대사를 담당하는 enzyme이고, 효소 결핍(예: G6PD)은 용혈 위험과 연결.", "say": "enzyme"}, {"no": 65, "cat": "bio", "catKo": "바이오·생명과학", "subKo": "생화학", "term": "substrate", "alt": "= target molecule (기질)", "pron": "/ˈsʌbstreɪt/ 서브스트레이트", "meaning": "기질 — 효소가 작용하는 대상 분자", "example": "The enzyme converts its substrate into two separate products.", "breakdown": "sub(아래) + stratum(놓인 것) → 효소 아래 놓여 있는 것 = 기질", "gloss": "바꿔 쓰기: substrate = the molecule an enzyme acts on · 'active site'(활성부위) · 'competitive inhibitor'(경쟁적 억제제)", "tip": "경쟁적 억제제는 substrate와 활성부위를 다툼 — 기질 농도를 높이면 극복돼요.", "say": "substrate"}, {"no": 66, "cat": "bio", "catKo": "바이오·생명과학", "subKo": "유전학", "term": "mutation", "alt": "= genetic change (돌연변이)", "pron": "/mjuːˈteɪʃn/ 뮤테이션", "meaning": "돌연변이 — DNA 염기서열에 생기는 변화", "example": "A single mutation in the gene can change how the protein functions.", "breakdown": "mut(바꾸다) + -ation → 염기서열이 바뀜 = 돌연변이", "gloss": "바꿔 쓰기: mutation = genetic change · missense(아미노산 변경) · nonsense(조기 종결) · frameshift(틀 이동)", "tip": "항생제 내성·종양 표적치료(EGFR 변이 등)의 핵심 개념 — 'mutation → resistance' 문장 빈출.", "say": "mutation"}, {"no": 67, "cat": "bio", "catKo": "바이오·생명과학", "subKo": "유전학", "term": "genome", "alt": "= all DNA (게놈)", "pron": "/ˈdʒiːnoʊm/ 지노움", "meaning": "게놈(유전체) — 한 생물이 가진 유전 정보 전체", "example": "The human genome contains about three billion base pairs.", "breakdown": "gene(유전자) + -ome(전체) → 유전자 전체 = 게놈", "gloss": "바꿔 쓰기: genome = the complete set of genetic material · genomics(유전체학) · 'whole-genome sequencing'(전장유전체 염기서열분석)", "tip": "gene(유전자, 하나) vs genome(게놈, 전체) — '-ome'은 '전체'라는 뜻이에요.", "say": "genome"}, {"no": 68, "cat": "bio", "catKo": "바이오·생명과학", "subKo": "분자생물학", "term": "transcription", "alt": "DNA → mRNA (전사)", "pron": "/trænˈskrɪpʃn/ 트랜스크립션", "meaning": "전사 — DNA를 주형으로 mRNA를 만드는 과정", "example": "Transcription of the gene begins when a transcription factor binds to the DNA.", "breakdown": "trans(건너) + script(쓰다) + -ion → DNA에서 mRNA로 옮겨 씀 = 전사", "gloss": "중심원리: DNA →(transcription)→ RNA →(translation)→ protein · transcription factor(전사인자)", "tip": "script = 쓰다 → transcript(전사체) — 세포핵에서 일어나요(DNA → mRNA).", "say": "transcription"}, {"no": 69, "cat": "bio", "catKo": "바이오·생명과학", "subKo": "분자생물학", "term": "translation", "alt": "mRNA → 단백질 (번역)", "pron": "/trænsˈleɪʃn/ 트랜슬레이션", "meaning": "번역 — mRNA의 정보를 읽어 단백질(아미노산 사슬)을 만드는 과정", "example": "Ribosomes carry out translation by reading mRNA codons.", "breakdown": "trans(건너) + lat(나르다) + -ion → mRNA의 언어를 단백질로 옮김 = 번역", "gloss": "중심원리: transcription(DNA→mRNA) → translation(mRNA→protein) · ribosome(리보솜) · codon(코돈)", "tip": "항생제 중에는 단백질 번역을 막는 것이 많아요(테트라사이클린·마크로라이드) — 세균 리보솜만 표적.", "say": "translation"}, {"no": 70, "cat": "bio", "catKo": "바이오·생명과학", "subKo": "세포신호", "term": "receptor", "alt": "= binding target (수용체)", "pron": "/rɪˈseptər/ 리셉터", "meaning": "수용체 — 신호 분자(약물·호르몬)를 받아 세포 반응을 일으키는 단백질", "example": "The drug blocks the receptor so the natural hormone cannot bind.", "breakdown": "re(다시) + cept(잡다) + -or → 신호를 받아 잡는 것 = 수용체", "gloss": "바꿔 쓰기: receptor = a protein that binds a signaling molecule · ligand(리간드) · agonist/antagonist가 작용하는 자리", "tip": "receptor에 결합하는 물질이 ligand — receptor를 '스위치'로 비유하면 agonist는 켜기, antagonist는 끄기.", "say": "receptor"}, {"no": 71, "cat": "bio", "catKo": "바이오·생명과학", "subKo": "진단·연구", "term": "biomarker", "alt": "= biological marker (바이오마커)", "pron": "/ˈbaɪoʊmɑːrkər/ 바이오마커", "meaning": "바이오마커 — 질병 상태·치료 반응을 나타내는 측정 가능한 표지", "example": "The biomarker helps doctors predict which patients will respond to the treatment.", "breakdown": "bio(생명) + marker(표지) → 생체 안의 표지 = 바이오마커", "gloss": "바꿔 쓰기: biomarker = biological marker · predictive(예측) · prognostic(예후) · diagnostic(진단) biomarker", "tip": "예: HbA1c(당뇨), PSA(전립선), HER2(유방암 표적) — 'surrogate endpoint'(대리지표)와 함께 출제.", "say": "biomarker"}, {"no": 72, "cat": "bio", "catKo": "바이오·생명과학", "subKo": "면역", "term": "cytokine", "alt": "= immune messenger (사이토카인)", "pron": "/ˈsaɪtəkaɪn/ 사이토카인", "meaning": "사이토카인 — 면역세포가 서로 신호를 주고받는 작은 단백질(인터루킨·인터페론 등)", "example": "The cytokine released by immune cells triggers inflammation.", "breakdown": "cyto(세포) + kine(움직이다) → 세포 사이를 움직이며 신호 = 사이토카인", "gloss": "바꿔 쓰기: cytokine = immune signaling protein · interleukins, interferons, TNF · cytokine storm(사이토카인 폭풍)", "tip": "cyto = 세포 → cytology(세포학), cytoplasm(세포질) — '세포를 움직이는 신호'.", "say": "cytokine"}, {"no": 73, "cat": "bio", "catKo": "바이오·생명과학", "subKo": "감염", "term": "pathogen", "alt": "= disease-causing agent (병원체)", "pron": "/ˈpæθədʒən/ 패서젠", "meaning": "병원체 — 질병을 일으키는 미생물(세균·바이러스·진균·기생충)", "example": "The pathogen enters the body through the respiratory tract.", "breakdown": "patho(병) + gen(생기게 하다) → 병을 만드는 것 = 병원체", "gloss": "바꿔 쓰기: pathogen = a disease-causing microorganism · pathogenic(병원성의) ↔ nonpathogenic · pathogenesis(발병기전)", "tip": "patho = 병 → pathology(병리학), pathogenesis — '병을 일으키는' 공통 어근.", "say": "pathogen"}, {"no": 74, "cat": "bio", "catKo": "바이오·생명과학", "subKo": "면역·예방", "term": "vaccine", "alt": "= immunization (백신)", "pron": "/vækˈsiːn/ 백신", "meaning": "백신 — 면역 기억을 만들어 질병을 예방하는 생물학적제제", "example": "The mRNA vaccine teaches the immune system to recognize the viral spike protein.", "breakdown": "vacca(소) + -ine → 우두(소의 천연두)에서 유래 = 백신", "gloss": "바꿔 쓰기: vaccine = immunization product · vaccination(접종) · immunity(면역) · booster(추가 접종)", "tip": "1796년 제너의 우두(vacca = 소)에서 이름이 유래 — 'vaccine'의 어원은 우두.", "say": "vaccine"}, {"no": 75, "cat": "bio", "catKo": "바이오·생명과학", "subKo": "임상시험", "term": "clinical trial", "alt": "= human study (임상시험)", "pron": "/ˈklɪnɪkl ˈtraɪəl/ 클리니컬 트라이얼", "meaning": "임상시험 — 사람을 대상으로 약의 안전성·유효성을 평가하는 연구", "example": "The new drug showed promising results in a phase 2 clinical trial.", "breakdown": "clinical(병상의·임상의) + trial(시험) → 사람에게 하는 시험 = 임상시험", "gloss": "단계: Phase 1(안전성) → Phase 2(효능·용량) → Phase 3(대규모 비교) → Phase 4(시판 후) · randomized controlled trial(RCT)", "tip": "Phase 1은 소수 건강한 지원자(안전성), Phase 3은 대규모 + 대조군 — 'double-blind, placebo-controlled'가 표준.", "say": "clinical trial"}, {"no": 76, "cat": "bio", "catKo": "바이오·생명과학", "subKo": "연구법", "term": "in vitro", "alt": "= in glass (시험관 내)", "pron": "/ɪn ˈviːtroʊ/ 인 비트로", "meaning": "시험관 내 — 살아 있는 생물 밖에서 세포·분자를 시험하는 방법", "example": "In vitro studies showed that the drug inhibits the enzyme.", "breakdown": "in(안) + vitro(유리) → 유리 그릇 안에서 = 시험관 내", "gloss": "짝: in vitro(시험관 내) ↔ in vivo(생체 내) · ex vivo(생체 밖) · 'in vitro fertilization'(체외수정)", "tip": "라틴어 vitro = 유리(glass) — 시험관(유리)에서 한 실험. 'in vitro ≠ in vivo' 결과가 다를 수 있어요.", "say": "in vitro"}, {"no": 77, "cat": "bio", "catKo": "바이오·생명과학", "subKo": "연구법", "term": "in vivo", "alt": "= in the living (생체 내)", "pron": "/ɪn ˈviːvoʊ/ 인 비보우", "meaning": "생체 내 — 살아 있는 생물체 안에서 일어나는 현상·시험", "example": "The compound was effective in vitro but failed in vivo because it was rapidly metabolized.", "breakdown": "in(안) + vivo(살아 있는) → 살아 있는 몸 안에서 = 생체 내", "gloss": "짝: in vivo(생체 내) ↔ in vitro(시험관 내) · viva voce(구두시험)의 vivo와 같은 '살다'", "tip": "in vitro에서 효과가 있어도 in vivo에서 대사·독성 때문에 실패하는 경우가 많아요 — 신약 개발의 고전적 함정.", "say": "in vivo"}, {"no": 78, "cat": "bio", "catKo": "바이오·생명과학", "subKo": "세포생물학", "term": "stem cell", "alt": "= undifferentiated cell (줄기세포)", "pron": "/ˈstem sel/ 스템 셀", "meaning": "줄기세포 — 자기 복제와 여러 세포로의 분화가 가능한 세포", "example": "A stem cell can divide and develop into many different types of cells.", "breakdown": "stem(줄기·뿌리) + cell(세포) → 모든 세포로 뻗어 나가는 줄기 = 줄기세포", "gloss": "바꿔 쓰기: stem cell = undifferentiated cell · embryonic(배아) / adult(성체) / induced pluripotent(iPS) stem cell", "tip": "줄기세포의 두 능력: 'self-renewal'(자기 복제) + 'differentiation'(분화) — 이 두 단어로 설명.", "say": "stem cell"}, {"no": 79, "cat": "bio", "catKo": "바이오·생명과학", "subKo": "유전자 편집", "term": "CRISPR", "alt": "= gene editing tool (크리스퍼)", "pron": "/ˈkrɪspər/ 크리스퍼", "meaning": "크리스퍼 — 표적 DNA 서열을 정밀하게 자르는 유전자 편집 기술", "example": "CRISPR allows scientists to edit genes with high precision.", "breakdown": "Clustered Regularly Interspaced Short Palindromic Repeats의 머리글자 → 세균의 면역 기억에서 나온 유전자 가위", "gloss": "바꿔 쓰기: CRISPR = a gene-editing tool(CRISPR-Cas9) · gene editing(유전자 편집) · Cas9(가위 효소)", "tip": "원래 세균이 바이러스 DNA를 기억해 자르는 면역 장치 — '분자 가위'로 비유.", "say": "CRISPR"}, {"no": 80, "cat": "bio", "catKo": "바이오·생명과학", "subKo": "면역·이식", "term": "immunosuppressant", "alt": "= immune suppressant (면역억제제)", "pron": "/ˌɪmjunoʊsəˈpresnt/ 이뮤노서프레슨트", "meaning": "면역억제제 — 면역 반응을 억제해 이식 거부·자가면역질환을 막는 약", "example": "Transplant patients must take an immunosuppressant to prevent organ rejection.", "breakdown": "immuno(면역) + suppress(억제) + -ant(하는 것) → 면역을 억제하는 약 = 면역억제제", "gloss": "바꿔 쓰기: immunosuppressant = immune suppressant · 예: tacrolimus, cyclosporine, corticosteroids · immunosuppression(면역억제)", "tip": "면역을 약하게 만들어 감염·암 위험 증가 — 'prevent rejection'과 'infection risk'를 한 쌍으로 기억.", "say": "immunosuppressant"}];
+  var CAT_KO = {pharm:'약리·작용기전', rx:'처방·복약지도', form:'제형·성분 접두/접미사', bio:'바이오·생명과학'};
+  var TOTAL = CARDS.length;
+  var MASTER_KEY = 'sollab-pharmacy-bio-english-mastered-v1';
+  var LBL = {
+    pharm: {frontHint:'카드를 탭하면 뜻·예문이 보여요', exLabel:'대표 예문', bdLabel:'어원·구조', tipLabel:'약리 TIP', backSpeak:'예문 듣기', t2m:'의 뜻으로 가장 알맞은 것은?', m2t:' — 이 뜻을 가진 약리 용어는?', e2t:'빈칸에 들어갈 말은?'},
+    rx:    {frontHint:'카드를 탭하면 뜻·예문이 보여요', exLabel:'대표 예문', bdLabel:'어원·구조', tipLabel:'복약 TIP', backSpeak:'예문 듣기', t2m:'의 뜻으로 가장 알맞은 것은?', m2t:' — 이 뜻을 가진 처방·복약 용어는?', e2t:'빈칸에 들어갈 말은?'},
+    form:  {frontHint:'카드를 탭하면 뜻·예문이 보여요', exLabel:'대표 예문', bdLabel:'어원·구조', tipLabel:'제형 TIP', backSpeak:'예문 듣기', t2m:'의 뜻으로 가장 알맞은 것은?', m2t:' — 이 뜻을 가진 제형·성분 용어는?', e2t:'빈칸에 들어갈 말은?'},
+    bio:   {frontHint:'카드를 탭하면 뜻·예문이 보여요', exLabel:'대표 예문', bdLabel:'어원·구조', tipLabel:'바이오 TIP', backSpeak:'예문 듣기', t2m:'의 뜻으로 가장 알맞은 것은?', m2t:' — 이 뜻을 가진 바이오 용어는?', e2t:'빈칸에 들어갈 말은?'}
+  };
+  var SPK = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4V5z"></path><path d="M15.5 8.5a5 5 0 0 1 0 7"></path><path d="M18.5 5.5a9 9 0 0 1 0 13"></path></svg>';
+
+  var state = {
+    tab: 'cards',
+    filter: 'all',
+    query: '',
+    list: [],
+    idx: 0,
+    mastered: new Set(loadMastered()),
+    quiz: { current:null, options:[], answered:false, correct:0, wrong:0, streak:0, lastType:'' }
+  };
+
+  var $ = function(id){ return document.getElementById(id); };
+  var flashcard = $('flashcard'), faceFront = $('faceFront'), faceBack = $('faceBack');
+  var searchInput = $('search');
+
+  function esc(s){
+    return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  }
+  function fmtBd(s){
+    return esc(s).replace(/ → /g, ' <span class="arr">→</span> ').replace(/ \+ /g, ' <span class="plus">+</span> ');
+  }
+  function norm(s){ return String(s).toLowerCase().replace(/[\s\/\-·,()~]/g,''); }
+  function shuffle(arr){
+    for (var i = arr.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var t = arr[i]; arr[i] = arr[j]; arr[j] = t;
+    }
+    return arr;
+  }
+  function textUnits(s){
+    var u = 0, arr = Array.from(String(s));
+    for (var i = 0; i < arr.length; i++) {
+      var ch = arr[i], cp = ch.codePointAt(0);
+      if (cp > 0x2E80) u += 1.0;
+      else if (ch === ' ') u += 0.3;
+      else if (ch === '~' || ch === '—' || ch === '↔') u += 0.8;
+      else u += 0.58;
+    }
+    return Math.max(1, u);
+  }
+
+  /* ── localStorage ── */
+  function loadMastered(){
+    try {
+      var raw = localStorage.getItem(MASTER_KEY);
+      var arr = raw ? JSON.parse(raw) : [];
+      if (!Array.isArray(arr)) return [];
+      return arr.filter(function(n){ return Number.isInteger(n) && n >= 1 && n <= TOTAL; });
+    } catch (e) { return []; }
+  }
+  function saveMastered(){
+    try { localStorage.setItem(MASTER_KEY, JSON.stringify(Array.from(state.mastered))); } catch (e) {}
+  }
+
+  /* ── 토스트 ── */
+  var toastTimer = null;
+  function toast(msg){
+    var t = $('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 2000);
+  }
+
+  /* ── 발음 듣기 (Web Speech API) ── */
+  function speak(text){
+    try {
+      if (!('speechSynthesis' in window) || !window.speechSynthesis || typeof SpeechSynthesisUtterance === 'undefined') {
+        toast('이 브라우저는 발음 듣기를 지원하지 않아요.');
+        return;
+      }
+      var synth = window.speechSynthesis;
+      synth.cancel();
+      var u = new SpeechSynthesisUtterance(text);
+      u.lang = 'en-US';
+      u.rate = 0.88;
+      u.pitch = 1.0;
+      var voices = synth.getVoices ? synth.getVoices() : [];
+      var pick = null;
+      for (var i = 0; i < voices.length; i++) { if (/^en[-_]US/i.test(voices[i].lang)) { pick = voices[i]; break; } }
+      if (!pick) { for (var k = 0; k < voices.length; k++) { if (/^en/i.test(voices[k].lang)) { pick = voices[k]; break; } } }
+      if (pick) u.voice = pick;
+      synth.speak(u);
+    } catch (e) {
+      toast('발음 듣기를 재생할 수 없어요.');
+    }
+  }
+
+  /* ── 목록 만들기 ── */
+  function buildList(resetIdx){
+    var q = norm(state.query);
+    var arr = CARDS.filter(function(c){ return state.filter === 'all' || c.cat === state.filter; });
+    if (q) {
+      arr = arr.filter(function(c){
+        var hay = norm([c.term, c.alt, c.pron, c.meaning, c.example, c.breakdown, c.gloss, c.tip, c.catKo, c.subKo].join(' '));
+        return hay.indexOf(q) !== -1;
+      });
+    }
+    state.list = arr;
+    if (resetIdx) state.idx = 0;
+    if (state.idx >= arr.length) state.idx = 0;
+    if (state.idx < 0) state.idx = 0;
+  }
+
+  function listLabel(){
+    var base = state.filter === 'all' ? '전체 ' + TOTAL + '개' : (CAT_KO[state.filter] + ' ' + state.list.length + '개');
+    if (state.query.trim()) return '검색 결과 ' + state.list.length + '개';
+    return base;
+  }
+
+  /* ── 카드 렌더 ── */
+  function fitTerm(el, text, maxPx){
+    var w = flashcard.clientWidth || 320;
+    var avail = Math.max(180, w - (window.innerWidth <= 640 ? 40 : 64));
+    var u = textUnits(text);
+    var size = Math.max(20, Math.min(maxPx, Math.floor(avail / u * 0.96)));
+    el.style.fontSize = size + 'px';
+    return size;
+  }
+
+  function emptyHTML(){
+    return '<div class="empty-face"><div class="emo">🔎</div><h3>검색 결과가 없어요</h3><p>다른 낱말로 검색하거나 필터를 “전체”로 바꿔 보세요.<br>예: efficacy · BID · -mycin · CRISPR</p></div>';
+  }
+
+  function renderCard(){
+    var empty = state.list.length === 0;
+    flashcard.classList.remove('flipped');
+    flashcard.setAttribute('aria-pressed', 'false');
+    flashcard.classList.remove('cat-pharm','cat-rx','cat-form','cat-bio');
+
+    if (empty) {
+      faceFront.innerHTML = emptyHTML();
+      faceBack.innerHTML = '';
+      $('counter').textContent = '0 / 0';
+      $('listNote').textContent = listLabel();
+      $('prevBtn').disabled = true; $('nextBtn').disabled = true; $('flipBtn').disabled = true; $('shuffleBtn').disabled = true; $('masteredBtn').disabled = true;
+      $('masteredBtn').classList.remove('on'); $('masteredBtn').setAttribute('aria-pressed','false'); $('masteredBtn').textContent = '○ 외웠어요';
+      return;
+    }
+
+    $('flipBtn').disabled = false; $('shuffleBtn').disabled = false; $('masteredBtn').disabled = false;
+    var c = state.list[state.idx];
+    var L = LBL[c.cat];
+    flashcard.classList.add('cat-' + c.cat);
+    var isDone = state.mastered.has(c.no);
+    var altFront = c.alt ? '<div class="term-alt" id="termAlt">' + esc(c.alt) + '</div>' : '';
+    faceFront.innerHTML =
+      '<div class="face-top">' +
+        '<span class="badge badge-' + c.cat + '">' + esc(c.catKo) + ' · ' + esc(c.subKo) + '</span>' +
+        '<span class="fno">No. ' + String(c.no).padStart(2,'0') + (isDone ? ' · ✓ 외움' : '') + '</span>' +
+      '</div>' +
+      '<div class="front-center">' +
+        '<div class="term" id="termMain">' + esc(c.term) + '</div>' + altFront +
+        '<div class="front-tap">' + L.frontHint + '</div>' +
+      '</div>' +
+      '<div class="face-bottom">' +
+        '<button class="speak" type="button" data-speak="' + esc(c.say) + '" aria-label="' + esc(c.term) + ' 발음 듣기">' + SPK + '발음 듣기</button>' +
+        '<span class="flip-hint">카드를 탭하면 뒤집혀요</span>' +
+      '</div>';
+
+    var termEl = $('termMain');
+    var size = fitTerm(termEl, c.term, 92);
+    var altEl = $('termAlt');
+    if (altEl) {
+      var availW = Math.max(180, (flashcard.clientWidth || 320) - (window.innerWidth <= 640 ? 44 : 68));
+      var altSize = Math.max(13, Math.min(24, Math.round(size * 0.42)));
+      var au = textUnits(c.alt);
+      var fit = Math.floor(availW / au * (window.innerWidth <= 640 ? 2.6 : 2.1));
+      altSize = Math.max(12.5, Math.min(altSize, fit));
+      altEl.style.fontSize = altSize + 'px';
+    }
+
+    var backSay = c.example;
+    faceBack.innerHTML =
+      '<div class="face-top">' +
+        '<span class="badge badge-' + c.cat + '">' + esc(c.catKo) + ' · ' + esc(c.subKo) + '</span>' +
+        '<span class="fno">No. ' + String(c.no).padStart(2,'0') + '</span>' +
+      '</div>' +
+      '<div class="back-main">' +
+        '<div class="back-termrow"><span class="bterm">' + esc(c.term) + '</span><span class="bpron">' + esc(c.pron) + '</span></div>' +
+        '<div class="bmeaning">' + esc(c.meaning) + '</div>' +
+        '<div class="bexample"><span class="blabel">' + L.exLabel + '</span><span class="bword">' + esc(c.example) + '</span></div>' +
+        '<div class="bbreak"><span class="blabel">' + L.bdLabel + '</span><span class="btxt">' + fmtBd(c.breakdown) + '</span></div>' +
+        '<div class="bgloss">' + esc(c.gloss) + '</div>' +
+        '<div class="btip"><span class="tippill">' + L.tipLabel + '</span><span>' + esc(c.tip) + '</span></div>' +
+      '</div>' +
+      '<div class="face-bottom">' +
+        '<button class="speak" type="button" data-speak="' + esc(backSay) + '" aria-label="' + L.backSpeak + '">' + SPK + L.backSpeak + '</button>' +
+        '<span class="flip-hint">탭해서 앞면으로</span>' +
+      '</div>';
+
+    $('counter').textContent = (state.idx + 1) + ' / ' + state.list.length;
+    $('listNote').textContent = listLabel();
+    $('prevBtn').disabled = state.idx === 0;
+    $('nextBtn').disabled = state.idx === state.list.length - 1;
+    updateMasteredUI();
+  }
+
+  function updateMasteredUI(){
+    var empty = state.list.length === 0;
+    var c = empty ? null : state.list[state.idx];
+    var btn = $('masteredBtn');
+    if (c) {
+      var on = state.mastered.has(c.no);
+      btn.classList.toggle('on', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '✓ 외웠어요' : '○ 외웠어요';
+    }
+    var n = state.mastered.size;
+    $('masteredCount').textContent = n;
+    var pct = Math.round(n / TOTAL * 100);
+    $('progressPct').textContent = pct + '%';
+    $('meterFill').style.width = pct + '%';
+  }
+
+  function toggleFlip(){
+    if (state.list.length === 0) return;
+    var on = !flashcard.classList.contains('flipped');
+    flashcard.classList.toggle('flipped', on);
+    flashcard.setAttribute('aria-pressed', on ? 'true' : 'false');
+  }
+  function go(delta){
+    if (state.list.length === 0) return;
+    var n = state.idx + delta;
+    if (n < 0 || n >= state.list.length) return;
+    state.idx = n;
+    renderCard();
+  }
+  function toggleMastered(){
+    if (state.list.length === 0) return;
+    var c = state.list[state.idx];
+    if (state.mastered.has(c.no)) {
+      state.mastered.delete(c.no);
+      toast('외움 체크를 해제했어요');
+    } else {
+      state.mastered.add(c.no);
+      toast('외웠어요! ✓ (' + state.mastered.size + ' / ' + TOTAL + ')');
+    }
+    saveMastered();
+    var flipped = flashcard.classList.contains('flipped');
+    renderCard();
+    if (flipped) { flashcard.classList.add('flipped'); flashcard.setAttribute('aria-pressed','true'); }
+  }
+
+  /* ── 퀴즈 ── */
+  function quizPool(){
+    return CARDS.filter(function(c){ return state.filter === 'all' || c.cat === state.filter; });
+  }
+  function updateQuizStats(){
+    $('qCorrect').textContent = state.quiz.correct;
+    $('qWrong').textContent = state.quiz.wrong;
+    $('qStreak').textContent = state.quiz.streak;
+    $('qNum').textContent = state.quiz.correct + state.quiz.wrong + 1;
+    var pool = quizPool();
+    $('qScope').textContent = (state.filter === 'all' ? '전체 ' + TOTAL + '개' : CAT_KO[state.filter] + ' ' + pool.length + '개') + '에서 출제 중';
+  }
+  function distractorValues(correct, pool, field){
+    var same = shuffle(pool.filter(function(c){ return c.cat === correct.cat && c[field] !== correct[field]; }).map(function(c){ return c[field]; }));
+    var diff = shuffle(pool.filter(function(c){ return c.cat !== correct.cat && c[field] !== correct[field]; }).map(function(c){ return c[field]; }));
+    var out = [];
+    function push(a){ for (var i = 0; i < a.length && out.length < 3; i++) { if (a[i] !== correct[field] && out.indexOf(a[i]) === -1) out.push(a[i]); } }
+    push(same); push(diff);
+    return out;
+  }
+  function clozeExample(ex, term){
+    try {
+      var t = String(term).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      return ex.replace(new RegExp(t, 'i'), '_____');
+    } catch (e) { return ex; }
+  }
+  function newQuestion(){
+    var pool = quizPool();
+    var q = state.quiz;
+    q.answered = false;
+    $('qFeedback').hidden = true;
+    $('qFeedback').className = 'qfeedback';
+    $('qNext').classList.add('hidden');
+    var correct = pool[Math.floor(Math.random() * pool.length)];
+    var L = LBL[correct.cat];
+    var types = ['term2meaning', 'meaning2term', 'example2term'];
+    var type = types[Math.floor(Math.random() * types.length)];
+    if (type === q.lastType && types.length > 1) {
+      type = types[(types.indexOf(type) + 1) % types.length];
+    }
+    q.lastType = type;
+    var promptHTML = '', values = [], correctText = '';
+
+    if (type === 'term2meaning') {
+      promptHTML = '<span class="qterm">' + esc(correct.term) + '</span>' + esc(L.t2m);
+      correctText = correct.meaning;
+      values = [correct.meaning].concat(distractorValues(correct, pool, 'meaning'));
+    } else if (type === 'meaning2term') {
+      promptHTML = '‘<b>' + esc(correct.meaning) + '</b>’' + esc(L.m2t);
+      correctText = correct.term;
+      values = [correct.term].concat(distractorValues(correct, pool, 'term'));
+    } else {
+      promptHTML = '<span class="qlead">' + esc(L.e2t) + '</span><span class="qex">' + esc(clozeExample(correct.example, correct.term)) + '</span>';
+      correctText = correct.term;
+      values = [correct.term].concat(distractorValues(correct, pool, 'term'));
+    }
+
+    values = shuffle(values.filter(function(v, i, a){ return a.indexOf(v) === i; }));
+    q.current = correct;
+    q.options = values.map(function(text){ return { text: text, ok: text === correctText }; });
+    $('qPrompt').innerHTML = promptHTML;
+
+    var wrap = $('qOptions');
+    wrap.innerHTML = '';
+    q.options.forEach(function(opt, i){
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'qopt';
+      b.innerHTML = '<span class="kbd">' + (i + 1) + '</span><span>' + esc(opt.text) + '</span>';
+      b.addEventListener('click', function(){ answerQuiz(i); });
+      wrap.appendChild(b);
+    });
+    updateQuizStats();
+  }
+
+  function answerQuiz(i){
+    var q = state.quiz;
+    if (q.answered || !q.current) return;
+    var opts = q.options;
+    if (!opts[i]) return;
+    q.answered = true;
+    var ok = !!opts[i].ok;
+    if (ok) { q.correct++; q.streak++; } else { q.wrong++; q.streak = 0; }
+    var btns = $('qOptions').querySelectorAll('.qopt');
+    for (var b = 0; b < btns.length; b++) {
+      btns[b].disabled = true;
+      if (opts[b].ok) btns[b].classList.add('correct');
+      else if (b === i) btns[b].classList.add('wrong');
+      else btns[b].classList.add('dim');
+    }
+    var c = q.current;
+    var fb = $('qFeedback');
+    if (ok) {
+      fb.className = 'qfeedback ok';
+      fb.innerHTML = '<span class="fb-title">정답! ✓</span>' +
+        '<span class="fb-ans"><b>' + esc(c.term) + '</b> — ' + esc(c.meaning) + '</span>' +
+        '<span class="fb-small">' + fmtBd(c.breakdown) + '<br>' + esc(c.gloss) + '</span>';
+    } else {
+      fb.className = 'qfeedback bad';
+      fb.innerHTML = '<span class="fb-title">아쉬워요!</span>' +
+        '<span class="fb-ans">정답은 <b>' + esc(c.term) + '</b> — ' + esc(c.meaning) + '</span>' +
+        '<span class="fb-small">' + fmtBd(c.breakdown) + '<br>💡 ' + esc(c.tip) + '</span>';
+    }
+    fb.hidden = false;
+    $('qNext').classList.remove('hidden');
+    updateQuizStats();
+    $('qNum').textContent = q.correct + q.wrong;
+    try { $('qNext').focus({ preventScroll: true }); } catch (e) {}
+  }
+
+  function startQuiz(reset){
+    var q = state.quiz;
+    if (reset) { q.correct = 0; q.wrong = 0; q.streak = 0; q.lastType = ''; }
+    updateQuizStats();
+    newQuestion();
+  }
+
+  /* ── 탭 / 필터 전환 ── */
+  function setTab(tab){
+    state.tab = tab;
+    var tabs = document.querySelectorAll('.tab');
+    for (var i = 0; i < tabs.length; i++) {
+      var on = tabs[i].getAttribute('data-tab') === tab;
+      tabs[i].classList.toggle('active', on);
+      tabs[i].setAttribute('aria-selected', on ? 'true' : 'false');
+    }
+    $('panel-cards').classList.toggle('hidden', tab !== 'cards');
+    $('panel-quiz').classList.toggle('hidden', tab !== 'quiz');
+    if (tab === 'quiz') startQuiz(true);
+    else renderCard();
+  }
+  function setFilter(f){
+    state.filter = f;
+    state.idx = 0;
+    buildList(true);
+    var chips = document.querySelectorAll('#filters .chip');
+    for (var i = 0; i < chips.length; i++) chips[i].classList.toggle('active', chips[i].getAttribute('data-filter') === f);
+    if (state.tab === 'quiz') startQuiz(true);
+    else renderCard();
+  }
+
+  /* ── 이벤트 연결 ── */
+  document.querySelectorAll('.tab').forEach(function(t){
+    t.addEventListener('click', function(){ setTab(t.getAttribute('data-tab')); });
+  });
+  document.querySelectorAll('#filters .chip').forEach(function(ch){
+    ch.addEventListener('click', function(){ setFilter(ch.getAttribute('data-filter')); });
+  });
+  searchInput.addEventListener('input', function(){
+    state.query = searchInput.value;
+    $('clearSearch').classList.toggle('show', !!state.query);
+    state.idx = 0;
+    buildList(true);
+    renderCard();
+  });
+  $('clearSearch').addEventListener('click', function(){
+    searchInput.value = ''; state.query = ''; state.idx = 0;
+    $('clearSearch').classList.remove('show');
+    buildList(true);
+    renderCard(); searchInput.focus();
+  });
+  flashcard.addEventListener('click', function(e){
+    if (e.target.closest && e.target.closest('button')) return;
+    toggleFlip();
+  });
+  document.addEventListener('click', function(e){
+    var sb = e.target.closest ? e.target.closest('.speak') : null;
+    if (sb) { e.stopPropagation(); speak(sb.getAttribute('data-speak')); }
+  });
+  $('prevBtn').addEventListener('click', function(){ go(-1); });
+  $('nextBtn').addEventListener('click', function(){ go(1); });
+  $('flipBtn').addEventListener('click', function(){ toggleFlip(); });
+  $('shuffleBtn').addEventListener('click', function(){
+    if (state.list.length === 0) return;
+    shuffle(state.list); state.idx = 0; renderCard();
+    toast('카드를 섞었어요!');
+  });
+  $('masteredBtn').addEventListener('click', toggleMastered);
+  $('qNext').addEventListener('click', function(){ newQuestion(); });
+  $('qRestart').addEventListener('click', function(){ startQuiz(true); toast('퀴즈를 다시 시작해요!'); });
+
+  document.addEventListener('keydown', function(e){
+    var tag = (e.target && e.target.tagName) ? e.target.tagName.toLowerCase() : '';
+    var typing = tag === 'input' || tag === 'textarea' || (e.target && e.target.isContentEditable);
+    if (typing) return;
+    if (state.tab === 'cards') {
+      if (e.key === ' ' || e.code === 'Space') {
+        var onButton = e.target && e.target.closest && e.target.closest('button');
+        if (!onButton) { e.preventDefault(); toggleFlip(); }
+      } else if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); }
+      else if (e.key === 'ArrowRight') { e.preventDefault(); go(1); }
+    } else if (state.tab === 'quiz') {
+      if (/^[1-4]$/.test(e.key) && !state.quiz.answered) { e.preventDefault(); answerQuiz(parseInt(e.key, 10) - 1); }
+      else if (e.key === 'Enter' && state.quiz.answered) { e.preventDefault(); newQuestion(); }
+    }
+  });
+
+  var resizeTimer = null;
+  window.addEventListener('resize', function(){
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(function(){
+      var t = $('termMain');
+      if (t && state.list.length) {
+        var c = state.list[state.idx];
+        var sz = fitTerm(t, c.term, 92);
+        var altEl = $('termAlt');
+        if (altEl) {
+          var availW = Math.max(180, (flashcard.clientWidth || 320) - (window.innerWidth <= 640 ? 44 : 68));
+          var altSize = Math.max(13, Math.min(24, Math.round(sz * 0.42)));
+          var fit = Math.floor(availW / textUnits(c.alt) * (window.innerWidth <= 640 ? 2.6 : 2.1));
+          altEl.style.fontSize = Math.max(12.5, Math.min(altSize, fit)) + 'px';
+        }
+      }
+    }, 120);
+  });
+
+  /* ── 시작 ── */
+  buildList(true);
+  renderCard();
+  updateMasteredUI();
+})();
+
+</script>
+</body>
+</html>
