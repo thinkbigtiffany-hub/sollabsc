@@ -43,7 +43,7 @@ button{font-family:inherit}
 .brand{display:flex;align-items:center;gap:8px;font-weight:800;font-size:12.5px;letter-spacing:.16em;color:var(--gold-l);white-space:nowrap}
 .brand .dot{width:8px;height:8px;border-radius:50%;background:var(--rose);display:inline-block;flex:0 0 auto}
 .top-right{font-size:11.5px;letter-spacing:.14em;color:rgba(233,201,138,.75);border:1px solid var(--line);padding:5px 10px;border-radius:999px;white-space:nowrap}
-.top-tools{display:flex;align-items:center;gap:8px}
+.top-tools{display:flex;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:wrap;min-width:0}
 .home-link{display:inline-flex;align-items:center;font-size:11.5px;font-weight:800;letter-spacing:.03em;color:var(--gold-l);border:1px solid var(--line);padding:5px 11px;border-radius:999px;text-decoration:none;white-space:nowrap;background:rgba(201,166,93,.09);transition:background .18s ease,border-color .18s ease,color .18s ease}
 .home-link:hover,.home-link:focus-visible{background:rgba(201,166,93,.22);border-color:var(--gold);color:#fbf8f1}
 .home-link:focus-visible{outline:2px solid var(--gold-l);outline-offset:2px}
@@ -297,6 +297,7 @@ button,a,.flashcard{touch-action:manipulation}
     <div class="brand"><span class="dot"></span>SOLLAB · APT MEMORY</div>
     <div class="top-tools">
       <a class="home-link" href="/">← 솔랩 홈으로</a>
+      <a class="home-link" href="../highschool/">고등 내신 영어 코너 →</a>
       <a class="home-link" href="../medical/">의대 영어 카드 →</a>
       <div class="top-right">CNSA · 내신 영어 · 45</div>
     </div>
@@ -399,6 +400,7 @@ button,a,.flashcard{touch-action:manipulation}
     <h2 id="ctaTitle">학교 시험 범위(교과서·리딩파워·모의고사·프린트)를 보내주시면 학생 맞춤 카드와 변형문제를 만들어 드립니다.</h2>
     <div class="ctabtns">
       <a class="cta-link primary" href="/#signup">시험 범위 보내고 맞춤 카드 받기 →</a>
+      <a class="cta-link" href="../highschool/">고등 내신 영어 코너 →</a>
       <a class="cta-link" href="../medical/">의대 영어 카드 →</a>
       <a class="cta-link" href="/">← 솔랩 홈으로</a>
     </div>
