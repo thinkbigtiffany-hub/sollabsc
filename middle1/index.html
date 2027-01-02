@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0e172a">
-<title>SOLLAB · APT MEMORY — 중1 영단어 1·2강 암기 카드 80</title>
-<meta name="description" content="중1 핵심 영단어 1강·2강 80장 — 1강 40 · 2강 40을 카드 뒤집기·음절 구분·발음 듣기·4지선다 스피드 퀴즈로 외우는 무료 암기 카드. SOLLAB · APT MEMORY">
+<title>SOLLAB · APT MEMORY — 중1 영단어 1·2강 무료 암기 카드 80 · 3·4강 유료</title>
+<meta name="description" content="중1 핵심 영단어 1강·2강 80장 무료 — 카드 뒤집기·음절 구분·발음 듣기·4지선다 스피드 퀴즈. 3·4강(각 40단어)은 유료 강좌로 1단어 100원 · 1강(40단어) 2,990원, 입장 비밀번호를 넣으면 유튜브 일부공개 재생목록이 열립니다. SOLLAB · APT MEMORY">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://sollabsc.site/middle1/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:site_name" content="솔랩 스터디카페 (SOLLAB)">
-<meta property="og:title" content="SOLLAB · APT MEMORY — 중1 영단어 1·2강 암기 카드 80">
-<meta property="og:description" content="lower · roof · hide · connect … 중1 영단어 1·2강 80장을 카드 뒤집기와 스피드 퀴즈로. 무료.">
+<meta property="og:title" content="SOLLAB · APT MEMORY — 중1 영단어 1·2강 무료 암기 카드 80 · 3·4강 유료">
+<meta property="og:description" content="lower · roof · hide · connect … 중1 영단어 1·2강 80장 무료 암기 카드. 3·4강은 유료(1단어 100원 · 1강 40단어 2,990원) — 입장 비밀번호로 열기.">
 <meta property="og:url" content="https://sollabsc.site/middle1/">
 <meta name="twitter:card" content="summary">
 <style>
@@ -287,6 +287,84 @@ button,a,.flashcard{touch-action:manipulation}
   .face-bottom{gap:8px}
 }
 @media (prefers-reduced-motion:reduce){.speak.is-playing svg{animation:none}}
+
+/* ── APT MEMORY · 중1 3·4강 유료 강좌 (잠금) ── */
+.paid-banner{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:7px 9px;max-width:760px;margin:0 auto 16px;padding:11px 14px;border-radius:16px;border:1px solid rgba(232,69,138,.5);background:linear-gradient(135deg,rgba(232,69,138,.17),rgba(201,166,93,.08));color:#ffd0e6;text-decoration:none;font-size:13px;font-weight:700;line-height:1.45;text-align:center;transition:border-color .18s ease,background .18s ease}
+.paid-banner:hover,.paid-banner:focus-visible{border-color:var(--rose-l);background:linear-gradient(135deg,rgba(232,69,138,.26),rgba(201,166,93,.12))}
+.paid-banner:focus-visible{outline:2px solid var(--rose-l);outline-offset:2px}
+.paid-banner .p-tag{font-size:11px;font-weight:900;letter-spacing:.08em;color:#fff;background:linear-gradient(135deg,#ff2e9a,#c2185b);padding:3px 9px;border-radius:999px;white-space:nowrap}
+.paid-banner b{color:#fff;font-weight:900}
+.paid-banner .p-go{color:var(--gold-l);font-weight:900;white-space:nowrap}
+#paid{scroll-margin-top:14px}
+.paid{position:relative;overflow:hidden;max-width:760px;margin:26px auto 0;padding:22px 16px 20px;border-radius:24px;border:1px solid rgba(232,69,138,.42);background:radial-gradient(520px 260px at 92% 0%, rgba(232,69,138,.16), transparent 62%),radial-gradient(420px 240px at 0% 100%, rgba(201,166,93,.10), transparent 60%),linear-gradient(155deg,#182742 0%,#0e172a 62%,#0b1425 100%);box-shadow:0 18px 46px rgba(0,0,0,.42)}
+.paid::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,var(--rose),rgba(232,69,138,.15))}
+.paid-head{text-align:center}
+.paid-eyebrow{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:999px;border:1px solid rgba(232,69,138,.55);background:rgba(232,69,138,.14);font-size:11.5px;font-weight:900;letter-spacing:.1em;color:var(--rose-l)}
+.paid-eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--rose);display:inline-block}
+.paid-title{margin:10px 0 0;font-size:clamp(22px,3.6vw,30px);font-weight:900;letter-spacing:-.02em;line-height:1.2;color:#fbf8f1}
+.paid-title .rose{color:var(--rose-l)}
+.paid-sub{margin:9px auto 0;max-width:580px;font-size:13px;color:#c3cde0;line-height:1.62}
+.paid-sub b{color:#fff;font-weight:800}
+.paid-pricetag{display:inline-block;margin:13px auto 0;padding:8px 16px;border-radius:22px;border:1px solid rgba(201,166,93,.55);background:rgba(201,166,93,.12);font-size:13px;font-weight:800;color:#e4e9f4;line-height:1.6}
+.paid-pricetag b{color:var(--gold-l);font-weight:900;font-size:1.1em}
+.paid-pricetag .pt-flag{display:inline-block;font-size:11px;font-weight:900;letter-spacing:.06em;color:#fff;background:linear-gradient(135deg,#ff2e9a,#c2185b);padding:2px 8px;border-radius:999px;margin-right:3px;vertical-align:1px}
+.paid-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:18px}
+.paid-card{display:flex;flex-direction:column;gap:9px;min-width:0;padding:15px 14px 14px;border-radius:18px;border:1px solid rgba(255,255,255,.13);background:radial-gradient(360px 200px at 100% 0%, rgba(232,69,138,.13), transparent 62%),linear-gradient(155deg,#1b2b49 0%,#111c32 70%,#0d1729 100%);transition:border-color .2s ease,box-shadow .2s ease}
+.paid-card.is-open{border-color:rgba(62,207,142,.55);box-shadow:0 0 0 1px rgba(62,207,142,.18) inset}
+.paid-card-head{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.paid-lecbadge{display:inline-flex;align-items:center;font-size:13px;font-weight:900;letter-spacing:.02em;color:#fff;background:linear-gradient(135deg,#ff2e9a,#c2185b);padding:4px 11px;border-radius:999px;box-shadow:0 6px 14px rgba(232,69,138,.28)}
+.paid-count{font-size:12px;font-weight:800;color:#ffd0e6;border:1px solid rgba(232,69,138,.5);background:rgba(232,69,138,.12);padding:3px 9px;border-radius:999px;white-space:nowrap}
+.paid-state{margin-left:auto;font-size:11.5px;font-weight:800;letter-spacing:.02em;color:#a9b6cd;white-space:nowrap}
+.paid-card.is-open .paid-state{color:#8ff0c6}
+.paid-price{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+.paid-price b{font-size:24px;font-weight:900;color:var(--gold-l);letter-spacing:-.01em;line-height:1.1}
+.paid-price span{font-size:11.5px;color:#93a0b9;font-weight:700}
+.paid-desc{margin:0;font-size:12.5px;color:#c3cde0;line-height:1.5}
+.paid-form{display:flex;flex-direction:column;gap:6px;margin-top:2px}
+.paid-label{font-size:11.5px;font-weight:800;letter-spacing:.06em;color:var(--gold-l)}
+.paid-input-row{display:flex;gap:7px}
+.paid-input{flex:1 1 auto;min-width:0;height:44px;border-radius:12px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:var(--ivory);font-size:16px;padding:0 12px;outline:none;font-family:inherit}
+.paid-input::placeholder{color:#7f8ba3;font-size:13px;letter-spacing:-.01em}
+.paid-input:focus{border-color:var(--rose-l);box-shadow:0 0 0 3px rgba(232,69,138,.2)}
+.paid-submit{flex:0 0 auto;height:44px;padding:0 15px;border-radius:12px;border:1px solid rgba(255,255,255,.24);background:linear-gradient(135deg,#ff2e9a 0%,#c2185b 100%);color:#fff;font-size:14px;font-weight:900;cursor:pointer;box-shadow:0 8px 18px rgba(232,69,138,.28);transition:filter .15s ease,transform .12s ease}
+.paid-submit:hover,.paid-submit:focus-visible{filter:brightness(1.08)}
+.paid-submit:active{transform:scale(.98)}
+.paid-submit:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.paid-help{margin:0;font-size:11.5px;color:#8b98b1;line-height:1.5}
+.paid-msg{margin:0;font-size:12.5px;font-weight:700;line-height:1.55;color:var(--rose-l)}
+.paid-msg:empty{display:none}
+.paid-msg.info{color:#c3cde0}
+.paid-msg.ok{color:#8ff0c6}
+.paid-msg a{color:var(--gold-l);font-weight:800;text-decoration:underline}
+.paid-open{display:flex;flex-direction:column;gap:9px}
+.paid-open-head{font-size:14px;font-weight:900;color:#8ff0c6}
+.paid-playlist{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 14px;border-radius:999px;background:linear-gradient(135deg,#ff2e9a 0%,#c2185b 100%);color:#fff;font-size:13px;font-weight:900;text-decoration:none;border:1px solid rgba(255,255,255,.28);box-shadow:0 8px 20px rgba(232,69,138,.3);text-align:center}
+.paid-open-note{margin:0;font-size:12px;color:#c3cde0;line-height:1.55}
+.paid-relock{align-self:flex-start;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.05);color:#b9c4da;font-size:12px;font-weight:800;padding:7px 12px;border-radius:999px;cursor:pointer}
+.paid-relock:hover{border-color:rgba(201,166,93,.5);color:var(--gold-l)}
+.paid-form[hidden],.paid-open[hidden],.paid-playlist[hidden]{display:none !important}
+.paid-how{margin-top:16px;padding:14px 15px 15px;border-radius:16px;border:1px dashed rgba(201,166,93,.42);background:rgba(201,166,93,.06)}
+.paid-how h3{margin:0 0 8px;font-size:14px;font-weight:900;color:var(--gold-l);letter-spacing:.01em}
+.paid-how ol{margin:0;padding:0 0 0 19px;display:flex;flex-direction:column;gap:5px;font-size:12.5px;color:#d7deec;line-height:1.6}
+.paid-how ol b{color:#fff;font-weight:800}
+.paid-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+.paid-sms{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 17px;border-radius:999px;background:linear-gradient(180deg,#e9c98a,#c9a65d);color:#12203b;font-weight:900;font-size:13.5px;text-decoration:none;box-shadow:0 8px 20px rgba(201,166,93,.24);text-align:center}
+.paid-sms:hover,.paid-sms:focus-visible{filter:brightness(1.05)}
+.paid-sms:focus-visible{outline:2px solid var(--gold-l);outline-offset:2px}
+.paid-upcoming{margin-top:14px;padding-top:12px;border-top:1px solid rgba(255,255,255,.08)}
+.paid-upcoming-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.paid-upcoming-label{font-size:11px;font-weight:800;letter-spacing:.08em;color:#8b98b1;margin-right:2px}
+.paid-next{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:800;color:#b9c4da;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.045);border-radius:999px;padding:5px 10px;white-space:nowrap}
+.paid-upcoming-note{margin:8px 0 0;font-size:12px;color:#93a0b9;line-height:1.55}
+.paid-note{margin:12px 0 0;font-size:11px;color:#8b98b1;line-height:1.65;text-align:center}
+.paid-note a{color:var(--gold-l);font-weight:800;text-decoration:underline}
+@media (max-width:640px){
+  .paid{margin-top:22px;padding:18px 13px 16px;border-radius:20px}
+  .paid-grid{grid-template-columns:1fr;gap:10px}
+  .paid-price b{font-size:22px}
+  .paid-pricetag{font-size:12.5px;padding:8px 13px}
+  .paid-banner{font-size:12.5px;padding:10px 12px}
+}
 </style>
 </head>
 <body>
@@ -295,15 +373,21 @@ button,a,.flashcard{touch-action:manipulation}
     <div class="brand"><span class="dot"></span>SOLLAB · APT MEMORY</div>
     <div class="top-tools">
       <a class="home-link" href="../#apt-memory">← APT MEMORY로 돌아가기</a>
-      <div class="top-right">APT MEMORY · 중1 1·2강</div>
+      <div class="top-right">1·2강 무료 · 3·4강 유료</div>
     </div>
   </header>
 
   <section class="hero">
-    <span class="apm-eyebrow"><span class="dot"></span>APT MEMORY · 중1 1·2강</span>
+    <span class="apm-eyebrow"><span class="dot"></span>APT MEMORY · 중1 1·2강 무료 · 3·4강 유료</span>
     <h1>중1 영단어 <span class="gold">1·2강 암기 카드</span></h1>
-    <p class="sub">1강 40 · 2강 40 — 카드를 탭해 음절·뜻·예문을 확인하고, 🎬 버튼으로 유튜브 쇼츠도 함께 보세요.</p>
+    <p class="sub">1강 40 · 2강 40은 무료 — 카드를 탭해 음절·뜻·예문을 확인하고, 🎬 버튼으로 유튜브 쇼츠도 함께 보세요. 3강부터는 유료 강좌예요.</p>
   </section>
+
+  <a class="paid-banner" href="#paid" aria-label="중1 3·4강 유료 강좌로 이동">
+    <span class="p-tag">유료</span>
+    <span><b>중1 3·4강</b>은 유료 강좌 · 1단어 100원 / 1강(40단어) <b>2,990원</b></span>
+    <span class="p-go">입장 비밀번호로 열기 ↓</span>
+  </a>
 
   <nav class="other-cards" aria-label="APT MEMORY 다른 무료 암기 카드">
     <span class="other-label">APT MEMORY 카드</span>
@@ -381,9 +465,105 @@ button,a,.flashcard{touch-action:manipulation}
     </div>
   </main>
 
-  <p class="srcnote" style="margin-top:22px">APT MEMORY · 중1 1·2강 — 교재에 실린 1강·2강 단어와 뜻을 바탕으로, 예문은 학습용으로 자체 작성한 무료 암기 카드입니다.</p>
+  <p class="srcnote" style="margin-top:22px">APT MEMORY · 중1 1·2강 — 교재에 실린 1강·2강 단어와 뜻을 바탕으로, 예문은 학습용으로 자체 작성한 무료 암기 카드입니다. 3·4강은 유료 강좌예요.</p>
 
-  <footer class="foot">SOLLAB · APT MEMORY — 중1 영단어 1·2강 암기 카드 80 · 1강 40 · 2강 40 · sollabsc.site<br><span class="foot-links"><a class="foot-link" href="../#apt-memory">← APT MEMORY로 돌아가기</a><a class="foot-link" href="../">솔랩 홈으로</a><a class="foot-link" href="../pharmacy/">약대·바이오 영어 카드 →</a></span></footer>
+  <!-- ───────────── 중1 3·4강 유료 강좌 (잠금 · 입장 비밀번호) ───────────── -->
+  <section class="paid" id="paid" aria-labelledby="paidTitle">
+    <div class="paid-head">
+      <span class="paid-eyebrow"><span class="dot"></span>APT MEMORY · 중1 3·4강 유료</span>
+      <h2 class="paid-title" id="paidTitle">중1 <span class="rose">3·4강</span> 유료 강좌</h2>
+      <p class="paid-sub">3강부터는 유료예요. <b>1단어 100원 · 1강(40단어) 2,990원</b>. 문자로 신청하고 입금 확인 후 받은 <b>입장 비밀번호</b>로 아래 잠금을 열면 <b>유튜브 일부공개 재생목록</b>으로 강의를 볼 수 있어요.</p>
+      <div class="paid-pricetag" aria-label="유료 가격: 1단어 100원, 1강 40단어 2,990원"><span class="pt-flag">유료</span> · 1단어 <b>100원</b> / 1강(40단어) <b>2,990원</b></div>
+    </div>
+
+    <div class="paid-grid">
+      <!-- 3강 -->
+      <article class="paid-card" id="card-lec3" data-lec="lec3" aria-labelledby="lec3Name">
+        <div class="paid-card-head">
+          <span class="paid-lecbadge" id="lec3Name">3강</span>
+          <span class="paid-count">40단어</span>
+          <span class="paid-state" data-state>🔒 잠금</span>
+        </div>
+        <div class="paid-price"><b>2,990원</b><span>1단어 100원 기준 · 40단어</span></div>
+        <p class="paid-desc">3강 영단어 40개 — 암기 카드 · 발음 · 스피드 퀴즈</p>
+
+        <form class="paid-form" data-form novalidate>
+          <label class="paid-label" for="pw-lec3">입장 비밀번호</label>
+          <div class="paid-input-row">
+            <input class="paid-input" id="pw-lec3" name="pw" type="text" inputmode="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="문자로 받은 비밀번호" aria-describedby="help-lec3">
+            <button class="paid-submit" type="submit">열기</button>
+          </div>
+          <p class="paid-help" id="help-lec3">010-2365-3961로 신청 → 입금 확인 후 문자로 보내 드려요.</p>
+          <p class="paid-msg" data-msg role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="paid-open" data-open hidden>
+          <div class="paid-open-head">🔓 3강 열림</div>
+          <a class="paid-playlist" data-playlist href="#" target="_blank" rel="noopener" hidden>▶ 3강 유튜브 일부공개 재생목록 보기</a>
+          <p class="paid-open-note" data-opennote></p>
+          <button class="paid-relock" type="button" data-relock>다시 잠그기</button>
+        </div>
+      </article>
+
+      <!-- 4강 -->
+      <article class="paid-card" id="card-lec4" data-lec="lec4" aria-labelledby="lec4Name">
+        <div class="paid-card-head">
+          <span class="paid-lecbadge" id="lec4Name">4강</span>
+          <span class="paid-count">40단어</span>
+          <span class="paid-state" data-state>🔒 잠금</span>
+        </div>
+        <div class="paid-price"><b>2,990원</b><span>1단어 100원 기준 · 40단어</span></div>
+        <p class="paid-desc">4강 영단어 40개 — 암기 카드 · 발음 · 스피드 퀴즈</p>
+
+        <form class="paid-form" data-form novalidate>
+          <label class="paid-label" for="pw-lec4">입장 비밀번호</label>
+          <div class="paid-input-row">
+            <input class="paid-input" id="pw-lec4" name="pw" type="text" inputmode="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="문자로 받은 비밀번호" aria-describedby="help-lec4">
+            <button class="paid-submit" type="submit">열기</button>
+          </div>
+          <p class="paid-help" id="help-lec4">010-2365-3961로 신청 → 입금 확인 후 문자로 보내 드려요.</p>
+          <p class="paid-msg" data-msg role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="paid-open" data-open hidden>
+          <div class="paid-open-head">🔓 4강 열림</div>
+          <a class="paid-playlist" data-playlist href="#" target="_blank" rel="noopener" hidden>▶ 4강 유튜브 일부공개 재생목록 보기</a>
+          <p class="paid-open-note" data-opennote></p>
+          <button class="paid-relock" type="button" data-relock>다시 잠그기</button>
+        </div>
+      </article>
+    </div>
+
+    <div class="paid-how">
+      <h3>유료 강좌 신청 방법</h3>
+      <ol>
+        <li><b>문자 신청</b> — 010-2365-3961로 “중1 3강 신청”처럼 강 이름과 학생 이름·학년을 보내 주세요.</li>
+        <li><b>입금 안내</b> — 결제 금액(1강 2,990원 · 낱개 1단어 100원)과 입금 계좌를 문자로 보내 드려요.</li>
+        <li><b>비밀번호·링크 발송</b> — 입금이 확인되면 입장 비밀번호와 유튜브 일부공개 재생목록 링크를 문자로 보내 드립니다.</li>
+        <li><b>잠금 열기</b> — 위 3·4강 카드에 입장 비밀번호를 넣으면 잠금이 열리고, 버튼을 눌러 재생목록으로 들어갑니다.</li>
+      </ol>
+      <div class="paid-actions">
+        <a class="paid-sms" href="sms:01023653961?body=%5B%EC%86%94%EB%9E%A9%20APT%20%EC%98%81%EC%96%B4%5D%20%EC%A4%911%20%EC%9C%A0%EB%A3%8C%20%EA%B0%95%EC%A2%8C%20%EC%8B%A0%EC%B2%AD%ED%95%A9%EB%8B%88%EB%8B%A4.%20%EA%B0%95%20%EC%9D%B4%EB%A6%84%28%EC%98%88%3A%203%EA%B0%95%29/%EC%9D%B4%EB%A6%84/%ED%95%99%EB%85%84%3A%20">💬 문자로 신청하기 · 010-2365-3961</a>
+      </div>
+    </div>
+
+    <div class="paid-upcoming">
+      <div class="paid-upcoming-row">
+        <span class="paid-upcoming-label">다음 강좌</span>
+        <span class="paid-next">🔒 5강</span>
+        <span class="paid-next">🔒 6강</span>
+        <span class="paid-next">🔒 7강</span>
+        <span class="paid-next">🔒 8강</span>
+        <span class="paid-next">🔒 9강</span>
+        <span class="paid-next">🔒 10강</span>
+      </div>
+      <p class="paid-upcoming-note">5~10강도 차례로 유료로 열립니다. 가격은 같은 기준(1단어 100원 · 1강 40단어 2,990원)이에요.</p>
+    </div>
+
+    <p class="paid-note">1·2강(80단어)은 지금처럼 무료예요. · 가격 기준은 <a href="../terms.html">이용약관</a> 요금표의 ‘낱개 1개 100원’과 같아요.</p>
+  </section>
+
+  <footer class="foot">SOLLAB · APT MEMORY — 중1 영단어 1·2강 무료 암기 카드 80 · 3·4강 유료 강좌 · sollabsc.site<br><span class="foot-links"><a class="foot-link" href="../#apt-memory">← APT MEMORY로 돌아가기</a><a class="foot-link" href="#paid">↑ 3·4강 유료 강좌</a><a class="foot-link" href="../">솔랩 홈으로</a><a class="foot-link" href="../pharmacy/">약대·바이오 영어 카드 →</a></span></footer>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
@@ -925,6 +1105,149 @@ button,a,.flashcard{touch-action:manipulation}
   updateMasteredUI();
 })();
 
+</script>
+
+<script>
+/* ══════════ APT MEMORY · 중1 3·4강 유료 강좌 — 입장 비밀번호 잠금 ══════════
+
+   강좌를 실제로 열 때는 아래 PAID.lectures 의 값만 채우면 됩니다.
+
+   · pwSalt   : 아무 문자열 (예: 'sollab-mid1-lec3-2027') — 비밀은 아니고 해시를 섞는 값
+   · pwHash   : SHA-256( pwSalt + ':' + 입장 비밀번호 ) 의 16진수 64자리
+                브라우저 콘솔에서:
+                crypto.subtle.digest('SHA-256', new TextEncoder().encode(PAID.lectures[0].pwSalt + ':' + '비밀번호')).then(function(b){ console.log(Array.prototype.map.call(new Uint8Array(b), function(x){ return ('0'+x.toString(16)).slice(-2); }).join('')); })
+   · playlist : 유튜브 일부공개 재생목록 URL (입금 확인 후 문자로 보내는 링크)
+
+   pwHash 가 비어 있으면 '아직 입장 비밀번호가 등록되지 않았어요' 안내만 보입니다.
+   ※ 정적 페이지라 화면을 가리는 수준의 잠금입니다.
+     유료 단어·연상·음성 원본은 이 공개 파일에 평문으로 넣지 않습니다. */
+var PAID = {
+  sms: '01023653961',
+  smsDisplay: '010-2365-3961',
+  storeKey: 'sollab-middle1-paid-unlocked-v1',
+  lectures: [
+    { id: 'lec3', name: '3강', count: 40, pwSalt: '', pwHash: '', playlist: '' },
+    { id: 'lec4', name: '4강', count: 40, pwSalt: '', pwHash: '', playlist: '' }
+  ]
+};
+
+(function(){
+  'use strict';
+  if (!PAID || !PAID.lectures) return;
+
+  function lsGet(){ try { return JSON.parse(localStorage.getItem(PAID.storeKey) || '{}') || {}; } catch (e) { return {}; } }
+  function lsSet(o){ try { localStorage.setItem(PAID.storeKey, JSON.stringify(o)); } catch (e) {} }
+
+  function hex(buf){
+    var b = new Uint8Array(buf), out = '';
+    for (var i = 0; i < b.length; i++) out += ('0' + b[i].toString(16)).slice(-2);
+    return out;
+  }
+  function sha256(str){
+    return new Promise(function(resolve, reject){
+      try {
+        if (!(window.crypto && window.crypto.subtle && window.TextEncoder)) { reject(new Error('NO_CRYPTO')); return; }
+        window.crypto.subtle.digest('SHA-256', new TextEncoder().encode(str)).then(function(buf){ resolve(hex(buf)); }, reject);
+      } catch (e) { reject(e); }
+    });
+  }
+  function smsHref(text){ return 'sms:' + PAID.sms + '?body=' + encodeURIComponent(text); }
+  function smsLink(text){ return '<a href="' + smsHref(text) + '">' + PAID.smsDisplay + '</a>'; }
+
+  var unlocked = lsGet();
+  var attempts = {};
+
+  function cardOf(id){ return document.getElementById('card-' + id); }
+
+  function setMsg(card, kind, html){
+    var el = card.querySelector('[data-msg]');
+    if (!el) return;
+    el.className = 'paid-msg' + (kind ? ' ' + kind : '');
+    el.innerHTML = html || '';
+  }
+
+  function applyState(cfg){
+    var card = cardOf(cfg.id);
+    if (!card) return;
+    var open = !!unlocked[cfg.id];
+    var form = card.querySelector('[data-form]');
+    var openBox = card.querySelector('[data-open]');
+    var stateEl = card.querySelector('[data-state]');
+    var link = card.querySelector('[data-playlist]');
+    var note = card.querySelector('[data-opennote]');
+    card.classList.toggle('is-open', open);
+    if (form) form.hidden = open;
+    if (openBox) openBox.hidden = !open;
+    if (stateEl) stateEl.textContent = open ? '🔓 열림' : '🔒 잠금';
+    if (!open) return;
+    if (link) {
+      if (cfg.playlist) { link.hidden = false; link.href = cfg.playlist; link.textContent = '▶ ' + cfg.name + ' 유튜브 일부공개 재생목록 보기'; }
+      else { link.hidden = true; link.removeAttribute('href'); }
+    }
+    if (note) note.textContent = cfg.playlist
+      ? '문자로 보낸 링크와 같은 주소예요. 유튜브 ‘일부 공개’ 재생목록이라 링크를 아는 사람만 볼 수 있어요.'
+      : cfg.name + ' 잠금이 열렸어요. 유료 강의 영상(유튜브 일부공개 재생목록)과 암기 카드는 준비 중이에요. 입금 확인 후 문자로 받은 링크를 확인해 주세요.';
+  }
+
+  function unlock(cfg){
+    unlocked[cfg.id] = true;
+    lsSet(unlocked);
+    applyState(cfg);
+  }
+  function relock(cfg){
+    delete unlocked[cfg.id];
+    lsSet(unlocked);
+    applyState(cfg);
+    var card = cardOf(cfg.id);
+    if (card) {
+      setMsg(card, '', '');
+      var input = card.querySelector('.paid-input');
+      if (input) input.value = '';
+    }
+  }
+
+  PAID.lectures.forEach(function(cfg){
+    var card = cardOf(cfg.id);
+    if (!card) return;
+    var form = card.querySelector('[data-form]');
+    var input = card.querySelector('.paid-input');
+    var relockBtn = card.querySelector('[data-relock]');
+
+    applyState(cfg);
+
+    if (form) form.addEventListener('submit', function(ev){
+      ev.preventDefault();
+      var value = (input && input.value ? input.value : '').trim();
+      if (!value) {
+        setMsg(card, 'info', '입장 비밀번호를 입력해 주세요.');
+        if (input) input.focus();
+        return;
+      }
+      if (!String(cfg.pwHash || '').trim()) {
+        setMsg(card, 'info', '아직 ' + cfg.name + ' 입장 비밀번호가 등록되지 않았어요. ' + smsLink('[솔랩 APT 영어] 중1 ' + cfg.name + ' 유료 강좌 문의합니다. ') + '로 문자 주시면 입금 확인 후 바로 보내 드립니다.');
+        return;
+      }
+      setMsg(card, 'info', '비밀번호를 확인하고 있어요…');
+      sha256(String(cfg.pwSalt || '') + ':' + value).then(function(h){
+        if (h === String(cfg.pwHash).trim().toLowerCase()) {
+          attempts[cfg.id] = 0;
+          unlock(cfg);
+        } else {
+          attempts[cfg.id] = (attempts[cfg.id] || 0) + 1;
+          var extra = attempts[cfg.id] >= 3
+            ? ' <a href="' + smsHref('[솔랩 APT 영어] 중1 ' + cfg.name + ' 입장 비밀번호 문의합니다. ') + '">' + PAID.smsDisplay + '</a>로 문자 주세요.'
+            : '';
+          setMsg(card, 'bad', '비밀번호가 맞지 않아요. 문자로 받은 입장 비밀번호를 다시 확인해 주세요.' + extra);
+          if (input) { try { input.select(); } catch (e) {} input.focus(); }
+        }
+      }).catch(function(){
+        setMsg(card, 'bad', '이 브라우저에서는 비밀번호 확인이 안 돼요. 최신 브라우저나 카카오톡 밖에서 다시 열어 주세요.');
+      });
+    });
+
+    if (relockBtn) relockBtn.addEventListener('click', function(){ relock(cfg); });
+  });
+})();
 </script>
 </body>
 </html>
