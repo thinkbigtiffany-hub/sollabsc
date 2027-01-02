@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0e172a">
-<title>SOLLAB · APT MEMORY — 중1 영단어 1·2강 무료 암기 카드 80 · 3·4강 유료</title>
-<meta name="description" content="중1 핵심 영단어 1강·2강 80장 무료 — 카드 뒤집기·음절 구분·발음 듣기·4지선다 스피드 퀴즈. 3·4강(각 40단어)은 유료 강좌로 1단어 100원 · 1강(40단어) 2,990원, 입장 비밀번호를 넣으면 유튜브 일부공개 재생목록이 열립니다. SOLLAB · APT MEMORY">
+<title>SOLLAB · APT MEMORY — 중1 영단어 1·2강 무료 암기 카드 80 · 3·4·9·10강 유료</title>
+<meta name="description" content="중1 핵심 영단어 1강·2강 80장 무료 — 카드 뒤집기·음절 구분·발음 듣기·4지선다 스피드 퀴즈. 3·4강(각 40단어)과 9·10강(40·30단어)은 유료 강좌로 1단어 100원 · 1강(40단어) 2,990원, 입장 비밀번호를 넣으면 유튜브 일부공개 재생목록(3·4강)과 일부공개 쇼츠 14편(9·10강)이 열립니다. 9강 1번 honest·10강 1번 vacation은 무료 맛보기. SOLLAB · APT MEMORY">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://sollabsc.site/middle1/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:site_name" content="솔랩 스터디카페 (SOLLAB)">
-<meta property="og:title" content="SOLLAB · APT MEMORY — 중1 영단어 1·2강 무료 암기 카드 80 · 3·4강 유료">
-<meta property="og:description" content="lower · roof · hide · connect … 중1 영단어 1·2강 80장 무료 암기 카드. 3·4강은 유료(1단어 100원 · 1강 40단어 2,990원) — 입장 비밀번호로 열기.">
+<meta property="og:title" content="SOLLAB · APT MEMORY — 중1 영단어 1·2강 무료 암기 카드 80 · 3·4·9·10강 유료">
+<meta property="og:description" content="lower · roof · hide · connect … 중1 영단어 1·2강 80장 무료 암기 카드. 3·4·9·10강은 유료(1단어 100원 · 1강 40단어 2,990원) — 입장 비밀번호로 열기. 9·10강 첫 단어는 무료 맛보기.">
 <meta property="og:url" content="https://sollabsc.site/middle1/">
 <meta name="twitter:card" content="summary">
 <style>
@@ -365,6 +365,33 @@ button,a,.flashcard{touch-action:manipulation}
   .paid-pricetag{font-size:12.5px;padding:8px 13px}
   .paid-banner{font-size:12.5px;padding:10px 12px}
 }
+/* ── APT MEMORY · 9·10강 무료 맛보기 & 유료 쇼츠 목록 ── */
+.free-peek{max-width:760px;margin:0 auto 16px;padding:16px 14px 15px;border-radius:20px;border:1px solid var(--line);background:radial-gradient(420px 220px at 0% 0%, rgba(201,166,93,.14), transparent 62%),radial-gradient(360px 220px at 100% 100%, rgba(232,69,138,.12), transparent 60%),linear-gradient(155deg,#182742 0%,#0e172a 62%,#0b1425 100%);box-shadow:0 12px 30px rgba(0,0,0,.3);text-align:center}
+.free-peek-head{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap}
+.free-peek-tag{display:inline-flex;align-items:center;font-size:11px;font-weight:900;letter-spacing:.08em;color:#12203b;background:linear-gradient(180deg,#e9c98a,#c9a65d);padding:3px 10px;border-radius:999px;white-space:nowrap}
+.free-peek-title{margin:0;font-size:clamp(17px,2.6vw,21px);font-weight:900;letter-spacing:-.01em;color:#fbf8f1}
+.free-peek-sub{margin:8px auto 12px;max-width:580px;font-size:12.5px;color:#c3cde0;line-height:1.6}
+.free-peek-sub b{color:#fff;font-weight:800}
+.free-peek-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.free-peek-btn{display:flex;align-items:center;gap:8px;flex-wrap:wrap;min-height:48px;padding:10px 13px;border-radius:14px;border:1px solid rgba(232,69,138,.5);background:rgba(232,69,138,.12);color:#fff;text-decoration:none;font-size:13px;line-height:1.35;text-align:left;transition:background .18s ease,border-color .18s ease}
+.free-peek-btn:hover,.free-peek-btn:focus-visible{background:rgba(232,69,138,.22);border-color:var(--rose-l)}
+.free-peek-btn:focus-visible{outline:2px solid var(--rose-l);outline-offset:2px}
+.free-peek-btn .fp-no{font-size:11px;font-weight:900;letter-spacing:.04em;color:#ffd0e6;border:1px solid rgba(232,69,138,.55);background:rgba(232,69,138,.16);padding:2px 8px;border-radius:999px;white-space:nowrap}
+.free-peek-btn b{font-size:15px;font-weight:900;color:#fff;letter-spacing:-.01em}
+.free-peek-btn .fp-mean{font-size:12px;color:#c3cde0;font-weight:700}
+.free-peek-btn .fp-go{margin-left:auto;font-size:12px;font-weight:900;color:var(--gold-l);white-space:nowrap}
+.paid-videos{display:grid;grid-template-columns:1fr;gap:7px}
+.paid-videos[hidden]{display:none !important}
+.paid-video{display:flex;align-items:center;gap:8px;min-height:44px;padding:9px 12px;border-radius:12px;border:1px solid rgba(232,69,138,.5);background:rgba(232,69,138,.12);color:#fff;font-size:12.5px;font-weight:800;text-decoration:none;line-height:1.35;transition:background .18s ease,border-color .18s ease}
+.paid-video:hover,.paid-video:focus-visible{background:rgba(232,69,138,.24);border-color:var(--rose-l)}
+.paid-video:focus-visible{outline:2px solid var(--rose-l);outline-offset:2px}
+.paid-video .pv-range{flex:0 0 auto;font-size:11.5px;font-weight:900;color:#ffd0e6;border:1px solid rgba(232,69,138,.55);background:rgba(232,69,138,.16);padding:2px 8px;border-radius:999px;white-space:nowrap}
+.paid-video .pv-words{flex:1 1 auto;min-width:0;color:#d7deec;font-weight:700;overflow-wrap:anywhere}
+.paid-video .pv-go{flex:0 0 auto;color:var(--gold-l);font-weight:900;white-space:nowrap}
+@media (max-width:640px){
+  .free-peek{padding:14px 12px 13px;border-radius:18px;margin-bottom:14px}
+  .free-peek-links{grid-template-columns:1fr}
+}
 </style>
 </head>
 <body>
@@ -373,21 +400,38 @@ button,a,.flashcard{touch-action:manipulation}
     <div class="brand"><span class="dot"></span>SOLLAB · APT MEMORY</div>
     <div class="top-tools">
       <a class="home-link" href="../#apt-memory">← APT MEMORY로 돌아가기</a>
-      <div class="top-right">1·2강 무료 · 3·4강 유료</div>
+      <div class="top-right">1·2강 무료 · 3·4·9·10강 유료</div>
     </div>
   </header>
 
   <section class="hero">
-    <span class="apm-eyebrow"><span class="dot"></span>APT MEMORY · 중1 1·2강 무료 · 3·4강 유료</span>
+    <span class="apm-eyebrow"><span class="dot"></span>APT MEMORY · 중1 1·2강 무료 · 3·4·9·10강 유료</span>
     <h1>중1 영단어 <span class="gold">1·2강 암기 카드</span></h1>
-    <p class="sub">1강 40 · 2강 40은 무료 — 카드를 탭해 음절·뜻·예문을 확인하고, 🎬 버튼으로 유튜브 쇼츠도 함께 보세요. 3강부터는 유료 강좌예요.</p>
+    <p class="sub">1강 40 · 2강 40은 무료 — 카드를 탭해 음절·뜻·예문을 확인하고, 🎬 버튼으로 유튜브 쇼츠도 함께 보세요. 3·4강과 9·10강은 유료 강좌예요.</p>
   </section>
 
-  <a class="paid-banner" href="#paid" aria-label="중1 3·4강 유료 강좌로 이동">
+  <a class="paid-banner" href="#paid" aria-label="중1 3·4·9·10강 유료 강좌로 이동">
     <span class="p-tag">유료</span>
-    <span><b>중1 3·4강</b>은 유료 강좌 · 1단어 100원 / 1강(40단어) <b>2,990원</b></span>
+    <span><b>중1 3·4·9·10강</b>은 유료 강좌 · 1단어 100원 / 1강(40단어) <b>2,990원</b></span>
     <span class="p-go">입장 비밀번호로 열기 ↓</span>
   </a>
+
+  <!-- ───────────── 9·10강 무료 맛보기 (1번 단어) ───────────── -->
+  <section class="free-peek" aria-labelledby="freePeekTitle">
+    <div class="free-peek-head">
+      <span class="free-peek-tag">무료 맛보기</span>
+      <h2 class="free-peek-title" id="freePeekTitle">9·10강 첫 단어는 누구나 무료!</h2>
+    </div>
+    <p class="free-peek-sub">9강 1번 <b>honest</b> · 10강 1번 <b>vacation</b> — 유튜브 쇼츠로 연상 암기법을 먼저 맛보세요. 나머지 9·10강 단어는 유료 강좌의 <b>유튜브 일부 공개 쇼츠 14편</b>(5단어씩 묶음)으로 볼 수 있어요.</p>
+    <div class="free-peek-links">
+      <a class="free-peek-btn" href="https://youtube.com/shorts/wQg5GYrC7GM" target="_blank" rel="noopener">
+        <span class="fp-no">9강 1번</span><b>honest</b><span class="fp-mean">정직한</span><span class="fp-go">🎬 쇼츠 보기 →</span>
+      </a>
+      <a class="free-peek-btn" href="https://youtube.com/shorts/az1tNvDSxsE" target="_blank" rel="noopener">
+        <span class="fp-no">10강 1번</span><b>vacation</b><span class="fp-mean">휴가</span><span class="fp-go">🎬 쇼츠 보기 →</span>
+      </a>
+    </div>
+  </section>
 
   <nav class="other-cards" aria-label="APT MEMORY 다른 무료 암기 카드">
     <span class="other-label">APT MEMORY 카드</span>
@@ -465,14 +509,14 @@ button,a,.flashcard{touch-action:manipulation}
     </div>
   </main>
 
-  <p class="srcnote" style="margin-top:22px">APT MEMORY · 중1 1·2강 — 교재에 실린 1강·2강 단어와 뜻을 바탕으로, 예문은 학습용으로 자체 작성한 무료 암기 카드입니다. 3·4강은 유료 강좌예요.</p>
+  <p class="srcnote" style="margin-top:22px">APT MEMORY · 중1 1·2강 — 교재에 실린 1강·2강 단어와 뜻을 바탕으로, 예문은 학습용으로 자체 작성한 무료 암기 카드입니다. 3·4강과 9·10강은 유료 강좌예요.</p>
 
-  <!-- ───────────── 중1 3·4강 유료 강좌 (잠금 · 입장 비밀번호) ───────────── -->
+  <!-- ───────────── 중1 3·4·9·10강 유료 강좌 (잠금 · 입장 비밀번호) ───────────── -->
   <section class="paid" id="paid" aria-labelledby="paidTitle">
     <div class="paid-head">
-      <span class="paid-eyebrow"><span class="dot"></span>APT MEMORY · 중1 3·4강 유료</span>
-      <h2 class="paid-title" id="paidTitle">중1 <span class="rose">3·4강</span> 유료 강좌</h2>
-      <p class="paid-sub">3강부터는 유료예요. <b>1단어 100원 · 1강(40단어) 2,990원</b>. 문자로 신청하고 입금 확인 후 받은 <b>입장 비밀번호</b>로 아래 잠금을 열면 <b>유튜브 일부공개 재생목록</b>으로 강의를 볼 수 있어요.</p>
+      <span class="paid-eyebrow"><span class="dot"></span>APT MEMORY · 중1 3·4·9·10강 유료</span>
+      <h2 class="paid-title" id="paidTitle">중1 <span class="rose">3·4·9·10강</span> 유료 강좌</h2>
+      <p class="paid-sub">3강부터는 유료예요. <b>1단어 100원 · 1강(40단어) 2,990원</b>. 문자로 신청하고 입금 확인 후 받은 <b>입장 비밀번호</b>로 아래 잠금을 열면 3·4강은 <b>유튜브 일부공개 재생목록</b>, 9·10강은 <b>유튜브 일부공개 쇼츠 14편</b>(5단어씩 묶음)으로 강의를 볼 수 있어요.</p>
       <div class="paid-pricetag" aria-label="유료 가격: 1단어 100원, 1강 40단어 2,990원"><span class="pt-flag">유료</span> · 1단어 <b>100원</b> / 1강(40단어) <b>2,990원</b></div>
     </div>
 
@@ -532,6 +576,62 @@ button,a,.flashcard{touch-action:manipulation}
           <button class="paid-relock" type="button" data-relock>다시 잠그기</button>
         </div>
       </article>
+
+      <!-- 9강 -->
+      <article class="paid-card" id="card-lec9" data-lec="lec9" aria-labelledby="lec9Name">
+        <div class="paid-card-head">
+          <span class="paid-lecbadge" id="lec9Name">9강</span>
+          <span class="paid-count">40단어</span>
+          <span class="paid-state" data-state>🔒 잠금</span>
+        </div>
+        <div class="paid-price"><b>2,990원</b><span>1단어 100원 기준 · 40단어</span></div>
+        <p class="paid-desc">9강 영단어 40개 — 유튜브 일부공개 쇼츠 8편(5단어씩 묶음). 1번 honest는 무료 맛보기로 공개!</p>
+
+        <form class="paid-form" data-form novalidate>
+          <label class="paid-label" for="pw-lec9">입장 비밀번호</label>
+          <div class="paid-input-row">
+            <input class="paid-input" id="pw-lec9" name="pw" type="text" inputmode="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="문자로 받은 비밀번호" aria-describedby="help-lec9">
+            <button class="paid-submit" type="submit">열기</button>
+          </div>
+          <p class="paid-help" id="help-lec9">010-2365-3961로 신청 → 입금 확인 후 문자로 보내 드려요.</p>
+          <p class="paid-msg" data-msg role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="paid-open" data-open hidden>
+          <div class="paid-open-head">🔓 9강 열림</div>
+          <div class="paid-videos" data-videos hidden></div>
+          <p class="paid-open-note" data-opennote></p>
+          <button class="paid-relock" type="button" data-relock>다시 잠그기</button>
+        </div>
+      </article>
+
+      <!-- 10강 -->
+      <article class="paid-card" id="card-lec10" data-lec="lec10" aria-labelledby="lec10Name">
+        <div class="paid-card-head">
+          <span class="paid-lecbadge" id="lec10Name">10강</span>
+          <span class="paid-count">30단어</span>
+          <span class="paid-state" data-state>🔒 잠금</span>
+        </div>
+        <div class="paid-price"><b>1단어 100원</b><span>30단어 · 강 묶음 가격은 문자 안내</span></div>
+        <p class="paid-desc">10강 영단어 30개 — 유튜브 일부공개 쇼츠 6편(5단어씩 묶음). 1번 vacation은 무료 맛보기로 공개!</p>
+
+        <form class="paid-form" data-form novalidate>
+          <label class="paid-label" for="pw-lec10">입장 비밀번호</label>
+          <div class="paid-input-row">
+            <input class="paid-input" id="pw-lec10" name="pw" type="text" inputmode="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="문자로 받은 비밀번호" aria-describedby="help-lec10">
+            <button class="paid-submit" type="submit">열기</button>
+          </div>
+          <p class="paid-help" id="help-lec10">010-2365-3961로 신청 → 입금 확인 후 문자로 보내 드려요.</p>
+          <p class="paid-msg" data-msg role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="paid-open" data-open hidden>
+          <div class="paid-open-head">🔓 10강 열림</div>
+          <div class="paid-videos" data-videos hidden></div>
+          <p class="paid-open-note" data-opennote></p>
+          <button class="paid-relock" type="button" data-relock>다시 잠그기</button>
+        </div>
+      </article>
     </div>
 
     <div class="paid-how">
@@ -539,8 +639,8 @@ button,a,.flashcard{touch-action:manipulation}
       <ol>
         <li><b>문자 신청</b> — 010-2365-3961로 “중1 3강 신청”처럼 강 이름과 학생 이름·학년을 보내 주세요.</li>
         <li><b>입금 안내</b> — 결제 금액(1강 2,990원 · 낱개 1단어 100원)과 입금 계좌를 문자로 보내 드려요.</li>
-        <li><b>비밀번호·링크 발송</b> — 입금이 확인되면 입장 비밀번호와 유튜브 일부공개 재생목록 링크를 문자로 보내 드립니다.</li>
-        <li><b>잠금 열기</b> — 위 3·4강 카드에 입장 비밀번호를 넣으면 잠금이 열리고, 버튼을 눌러 재생목록으로 들어갑니다.</li>
+        <li><b>비밀번호·링크 발송</b> — 입금이 확인되면 입장 비밀번호와 유튜브 일부공개 링크(3·4강 재생목록 · 9·10강 쇼츠 14편)를 문자로 보내 드립니다.</li>
+        <li><b>잠금 열기</b> — 위 3·4·9·10강 카드에 입장 비밀번호를 넣으면 잠금이 열리고, 버튼을 눌러 영상으로 들어갑니다.</li>
       </ol>
       <div class="paid-actions">
         <a class="paid-sms" href="sms:01023653961?body=%5B%EC%86%94%EB%9E%A9%20APT%20%EC%98%81%EC%96%B4%5D%20%EC%A4%911%20%EC%9C%A0%EB%A3%8C%20%EA%B0%95%EC%A2%8C%20%EC%8B%A0%EC%B2%AD%ED%95%A9%EB%8B%88%EB%8B%A4.%20%EA%B0%95%20%EC%9D%B4%EB%A6%84%28%EC%98%88%3A%203%EA%B0%95%29/%EC%9D%B4%EB%A6%84/%ED%95%99%EB%85%84%3A%20">💬 문자로 신청하기 · 010-2365-3961</a>
@@ -554,16 +654,14 @@ button,a,.flashcard{touch-action:manipulation}
         <span class="paid-next">🔒 6강</span>
         <span class="paid-next">🔒 7강</span>
         <span class="paid-next">🔒 8강</span>
-        <span class="paid-next">🔒 9강</span>
-        <span class="paid-next">🔒 10강</span>
       </div>
-      <p class="paid-upcoming-note">5~10강도 차례로 유료로 열립니다. 가격은 같은 기준(1단어 100원 · 1강 40단어 2,990원)이에요.</p>
+      <p class="paid-upcoming-note">5~8강도 차례로 유료로 열립니다. 가격은 같은 기준(1단어 100원 · 1강 40단어 2,990원)이에요.</p>
     </div>
 
     <p class="paid-note">1·2강(80단어)은 지금처럼 무료예요. · 가격 기준은 <a href="../terms.html">이용약관</a> 요금표의 ‘낱개 1개 100원’과 같아요.</p>
   </section>
 
-  <footer class="foot">SOLLAB · APT MEMORY — 중1 영단어 1·2강 무료 암기 카드 80 · 3·4강 유료 강좌 · sollabsc.site<br><span class="foot-links"><a class="foot-link" href="../#apt-memory">← APT MEMORY로 돌아가기</a><a class="foot-link" href="#paid">↑ 3·4강 유료 강좌</a><a class="foot-link" href="../">솔랩 홈으로</a><a class="foot-link" href="../pharmacy/">약대·바이오 영어 카드 →</a></span></footer>
+  <footer class="foot">SOLLAB · APT MEMORY — 중1 영단어 1·2강 무료 암기 카드 80 · 3·4·9·10강 유료 강좌 · sollabsc.site<br><span class="foot-links"><a class="foot-link" href="../#apt-memory">← APT MEMORY로 돌아가기</a><a class="foot-link" href="#paid">↑ 3·4·9·10강 유료 강좌</a><a class="foot-link" href="../">솔랩 홈으로</a><a class="foot-link" href="../pharmacy/">약대·바이오 영어 카드 →</a></span></footer>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
@@ -1127,7 +1225,29 @@ var PAID = {
   storeKey: 'sollab-middle1-paid-unlocked-v1',
   lectures: [
     { id: 'lec3', name: '3강', count: 40, pwSalt: '', pwHash: '', playlist: '' },
-    { id: 'lec4', name: '4강', count: 40, pwSalt: '', pwHash: '', playlist: '' }
+    { id: 'lec4', name: '4강', count: 40, pwSalt: '', pwHash: '', playlist: '' },
+    /* 9강 — 유튜브 일부공개 쇼츠 8편(5단어씩 묶음). 1번 honest는 무료 공개(wQg5GYrC7GM). */
+    { id: 'lec9', name: '9강', count: 40, pwSalt: 'sollab-mid1-lec9-2027', pwHash: '5aeaad1d4998df0c24a0aa76068084d6d510964c6edcdd9d9b259dc0734dcd2b', playlist: '',
+      links: [
+        { range: '1~5번', words: 'honest ~ tower', url: 'https://youtube.com/shorts/7UWqn9VARyw' },
+        { range: '6~10번', words: 'life ~ age', url: 'https://youtube.com/shorts/0PDvdmNSo_c' },
+        { range: '11~15번', words: 'clothes ~ pain', url: 'https://youtube.com/shorts/2BUC1_WriJo' },
+        { range: '16~20번', words: 'past ~ bald', url: 'https://youtube.com/shorts/lB4hnf1Gii8' },
+        { range: '21~25번', words: 'bright ~ taste', url: 'https://youtube.com/shorts/65RZtp-JJvg' },
+        { range: '26~30번', words: 'pretty ~ forest', url: 'https://youtube.com/shorts/4AemwvSzT5Q' },
+        { range: '31~35번', words: 'metal ~ trash', url: 'https://youtube.com/shorts/ceE0ytgI0lQ' },
+        { range: '36~40번', words: 'lie ~ area', url: 'https://youtube.com/shorts/bvkNWxEfD-c' }
+      ] },
+    /* 10강 — 유튜브 일부공개 쇼츠 6편(5단어씩 묶음). 1번 vacation은 무료 공개(az1tNvDSxsE). */
+    { id: 'lec10', name: '10강', count: 30, pwSalt: 'sollab-mid1-lec10-2027', pwHash: 'f89aa68b81809d4816c20d2adedcd0fee6dbbb87b2f227a416ffacedd6e1c07d', playlist: '',
+      links: [
+        { range: '1~5번', words: 'vacation ~ bottle', url: 'https://youtube.com/shorts/gVSfpBhsbHo' },
+        { range: '6~10번', words: 'wild ~ plan', url: 'https://youtube.com/shorts/YnJqWPoJajg' },
+        { range: '11~15번', words: 'center ~ send', url: 'https://youtube.com/shorts/Zi8hnhlQHlM' },
+        { range: '16~20번', words: 'web ~ sick', url: 'https://youtube.com/shorts/O0Wb_GYI2Es' },
+        { range: '21~25번', words: 'land ~ jaw', url: 'https://youtube.com/shorts/KHsYhZ-1SrY' },
+        { range: '26~30번', words: 'tongue ~ join', url: 'https://youtube.com/shorts/kr_gAAP58Ks' }
+      ] }
   ]
 };
 
@@ -1184,9 +1304,29 @@ var PAID = {
       if (cfg.playlist) { link.hidden = false; link.href = cfg.playlist; link.textContent = '▶ ' + cfg.name + ' 유튜브 일부공개 재생목록 보기'; }
       else { link.hidden = true; link.removeAttribute('href'); }
     }
-    if (note) note.textContent = cfg.playlist
-      ? '문자로 보낸 링크와 같은 주소예요. 유튜브 ‘일부 공개’ 재생목록이라 링크를 아는 사람만 볼 수 있어요.'
-      : cfg.name + ' 잠금이 열렸어요. 유료 강의 영상(유튜브 일부공개 재생목록)과 암기 카드는 준비 중이에요. 입금 확인 후 문자로 받은 링크를 확인해 주세요.';
+    var vbox = card.querySelector('[data-videos]');
+    var vlist = cfg.links || [];
+    if (vbox) {
+      vbox.innerHTML = '';
+      for (var i = 0; i < vlist.length; i++) {
+        var a = document.createElement('a');
+        a.className = 'paid-video';
+        a.href = vlist[i].url;
+        a.target = '_blank';
+        a.rel = 'noopener';
+        var rg = document.createElement('span'); rg.className = 'pv-range'; rg.textContent = vlist[i].range;
+        var wd = document.createElement('span'); wd.className = 'pv-words'; wd.textContent = vlist[i].words;
+        var go = document.createElement('span'); go.className = 'pv-go'; go.textContent = '▶ 보기';
+        a.appendChild(rg); a.appendChild(wd); a.appendChild(go);
+        vbox.appendChild(a);
+      }
+      vbox.hidden = vlist.length === 0;
+    }
+    if (note) note.textContent = vlist.length
+      ? cfg.name + ' 잠금이 열렸어요. 유튜브 ‘일부 공개’ 쇼츠라 링크를 아는 사람만 볼 수 있어요. 위에서 5단어씩 묶인 쇼츠를 눌러 보세요.'
+      : (cfg.playlist
+        ? '문자로 보낸 링크와 같은 주소예요. 유튜브 ‘일부 공개’ 재생목록이라 링크를 아는 사람만 볼 수 있어요.'
+        : cfg.name + ' 잠금이 열렸어요. 유료 강의 영상(유튜브 일부공개 재생목록)과 암기 카드는 준비 중이에요. 입금 확인 후 문자로 받은 링크를 확인해 주세요.');
   }
 
   function unlock(cfg){
